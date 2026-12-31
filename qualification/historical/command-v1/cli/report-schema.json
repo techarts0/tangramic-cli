@@ -1,0 +1,211 @@
+{
+  "command": "agent",
+  "schema": {
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "additionalProperties": false,
+    "properties": {
+      "diagnostics": {
+        "items": {
+          "additionalProperties": false,
+          "properties": {
+            "code": {
+              "type": "string"
+            },
+            "details": {
+              "type": "object"
+            },
+            "entity": {
+              "type": "string"
+            },
+            "location": {},
+            "message": {
+              "type": "string"
+            },
+            "phase": {
+              "type": "string"
+            },
+            "severity": {
+              "enum": [
+                "error",
+                "warning",
+                "info"
+              ]
+            },
+            "stage": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "phase",
+            "code",
+            "severity",
+            "message"
+          ],
+          "type": "object"
+        },
+        "type": "array"
+      },
+      "evidence": {
+        "additionalProperties": false,
+        "properties": {
+          "artifacts": {
+            "items": {
+              "additionalProperties": false,
+              "properties": {
+                "kind": {
+                  "type": "string"
+                },
+                "path": {
+                  "type": "string"
+                },
+                "sha256": {
+                  "pattern": "^[a-f0-9]{64}$",
+                  "type": "string"
+                }
+              },
+              "required": [
+                "kind",
+                "path"
+              ],
+              "type": "object"
+            },
+            "type": "array"
+          },
+          "checks": {
+            "type": [
+              "object",
+              "null"
+            ]
+          },
+          "coverage": {
+            "type": [
+              "object",
+              "null"
+            ]
+          },
+          "executions": {
+            "items": {
+              "additionalProperties": false,
+              "properties": {
+                "exitCode": {
+                  "type": [
+                    "integer",
+                    "null"
+                  ]
+                },
+                "source": {
+                  "enum": [
+                    "current",
+                    "recorded"
+                  ]
+                },
+                "stage": {
+                  "type": "string"
+                },
+                "status": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "stage",
+                "status",
+                "exitCode",
+                "source"
+              ],
+              "type": "object"
+            },
+            "type": "array"
+          },
+          "inputs": {
+            "items": {
+              "additionalProperties": false,
+              "properties": {
+                "path": {
+                  "type": "string"
+                },
+                "sha256": {
+                  "pattern": "^[a-f0-9]{64}$",
+                  "type": "string"
+                }
+              },
+              "required": [
+                "path",
+                "sha256"
+              ],
+              "type": "object"
+            },
+            "type": "array"
+          },
+          "quality": {
+            "type": [
+              "object",
+              "null"
+            ]
+          }
+        },
+        "required": [
+          "checks",
+          "coverage",
+          "quality",
+          "executions",
+          "inputs",
+          "artifacts"
+        ],
+        "type": "object"
+      },
+      "exitCode": {
+        "enum": [
+          0,
+          1,
+          2,
+          3,
+          124
+        ]
+      },
+      "schemaVersion": {
+        "const": 1
+      },
+      "stages": {
+        "items": {
+          "additionalProperties": false,
+          "properties": {
+            "name": {
+              "type": "string"
+            },
+            "status": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "name",
+            "status"
+          ],
+          "type": "object"
+        },
+        "type": "array"
+      },
+      "status": {
+        "enum": [
+          "passed",
+          "completed",
+          "failed",
+          "error",
+          "unchecked",
+          "timeout"
+        ]
+      }
+    },
+    "required": [
+      "schemaVersion",
+      "status",
+      "exitCode",
+      "diagnostics",
+      "evidence",
+      "stages"
+    ],
+    "title": "Tangramic engineering report v1",
+    "type": "object"
+  },
+  "schemaVersion": 1,
+  "status": "completed"
+}

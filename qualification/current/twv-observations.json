@@ -1,15 +1,15 @@
 {
-  "profile": "phase-wave-testbench-closeout-local-windows-r1",
-  "cliSha256": "d4523c854f191c4c4f699c15b62521c7b1639cb7736a11690e949868c8b1603e",
+  "profile": "phase-cli-contract-v2-local-windows-r1",
+  "cliSha256": "15cd17b55ac176c67ad3c5614332d75188fb5134633308b22b77bc2d151043aa",
   "bindingSha256": "b9e49385af2250c07a69347fb266f642260b2348986c4480eec50443fd90bd20",
   "rows": [
     {
       "fixture": "case01.twv",
       "sha256": "aa1e668dfb0fb45fcd2da52e77e82d986ff2180124cba33d1be5a159d831c2bd",
       "args": [
+        "run",
         "wave",
-        "analyze",
-        "--wave",
+        "--file",
         "case01.twv",
         "--binding",
         "binding.json"
@@ -25,9 +25,9 @@
       "fixture": "case02.twv",
       "sha256": "1da1abb97694d9a823a4554a8dcc00290c67b8b2a0a79546203cbb3f0b5981de",
       "args": [
+        "run",
         "wave",
-        "analyze",
-        "--wave",
+        "--file",
         "case02.twv",
         "--binding",
         "binding.json"
@@ -43,9 +43,9 @@
       "fixture": "case03.twv",
       "sha256": "bf8f1b13e624d8b7ff3f1a8eb7e10a1d050a4c8e89eb49122e74a3f83a9aa320",
       "args": [
+        "run",
         "wave",
-        "analyze",
-        "--wave",
+        "--file",
         "case03.twv",
         "--binding",
         "binding.json"
@@ -67,9 +67,9 @@
       "fixture": "case04.twv",
       "sha256": "c63da326a3b255916ad8fbae50e186ca88c8b017218c5a57eff2533ab6890581",
       "args": [
+        "run",
         "wave",
-        "analyze",
-        "--wave",
+        "--file",
         "case04.twv",
         "--binding",
         "binding.json"

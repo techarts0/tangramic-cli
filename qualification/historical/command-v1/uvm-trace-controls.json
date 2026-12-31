@@ -1,0 +1,78 @@
+{
+  "scope": "separate actual trace-enabled generated-UVM qualification, not arbitrary generated HDL or direct execution of every Native-delivered UVM asset",
+  "originalReceiptSha256": "3404c098fbcff3d7825d1aecd31360c62e1e48d9e78072f6fafc496c8426491b",
+  "generatedUvmSha256": "b6f0e0534b0aa2c350f05ee866decaacbd84009850c8b865dae51defa11b65d8",
+  "rtlSha256": "aacfdf63ef343670f25662d0c7945fb29444f2d84086b90b20be517898507d5a",
+  "dslSha256": "5de95db247e1290c7e5275b7c23739bb76aaae1a76dc30a71c8223735dbe8fbc",
+  "uvmSource": "IEEE 1800.2-2020.3.2 retained local source",
+  "verilator": "5.053 devel v5.052-404-g555f59e8f",
+  "gnu": "Ubuntu 22.04 g++ 11.4.0",
+  "modelGenerationExit": 0,
+  "linkExit": 0,
+  "executableSha256": "3f8eb6491d85463453bf6642861ebcbfbe7e150d7808e99672bb775d3c87b602",
+  "runs": {
+    "valid_wait": {
+      "testClass": "m_test_0",
+      "exit": 0,
+      "attempted": 1,
+      "failed": 0,
+      "scenarioCount": 1,
+      "frameworkWarnings": 0,
+      "frameworkErrors": 0,
+      "frameworkFatals": 0,
+      "endPass": true,
+      "uncheckedFatal": false,
+      "runLogSha256": "6dc9c41ab74614262d61b2b701267c9a778a3ee13a4d10e8b431a25eac020bcd",
+      "assertionMarkers": [
+        "TANGRAM_ASSERT|1|0|0|q|00000010|PASS"
+      ]
+    },
+    "literal_only": {
+      "testClass": "m_test_1",
+      "exit": 1,
+      "attempted": 1,
+      "failed": 0,
+      "scenarioCount": 1,
+      "frameworkWarnings": 0,
+      "frameworkErrors": 0,
+      "frameworkFatals": 0,
+      "endPass": false,
+      "uncheckedFatal": true,
+      "runLogSha256": "d0b623e8c89d3e596c2251a1838645b34e6e3e65d629de5bd2d3f51ddc6cf07d",
+      "assertionMarkers": [
+        "TANGRAM_ASSERT|1|0|0|-|1|PASS"
+      ]
+    },
+    "empty": {
+      "testClass": "m_test_2",
+      "exit": 1,
+      "attempted": 0,
+      "failed": 0,
+      "scenarioCount": 1,
+      "frameworkWarnings": 0,
+      "frameworkErrors": 0,
+      "frameworkFatals": 0,
+      "endPass": false,
+      "uncheckedFatal": true,
+      "runLogSha256": "1b2c0328d69597a58cf077a43cb9381d816ac4cdc74138b1ba0a304cb824717f",
+      "assertionMarkers": []
+    },
+    "master": {
+      "testClass": "m_base_test",
+      "exit": 1,
+      "attempted": 2,
+      "failed": 0,
+      "scenarioCount": 3,
+      "frameworkWarnings": 0,
+      "frameworkErrors": 0,
+      "frameworkFatals": 0,
+      "endPass": false,
+      "uncheckedFatal": true,
+      "runLogSha256": "7443eae4e18e2c26808b4ab7b3299e3bf49fe23f15f45e386f53bd00e1ea701c",
+      "assertionMarkers": [
+        "TANGRAM_ASSERT|1|0|0|q|00000010|PASS",
+        "TANGRAM_ASSERT|1|1|0|-|1|PASS"
+      ]
+    }
+  }
+}

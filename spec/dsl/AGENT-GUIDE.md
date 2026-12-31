@@ -6,7 +6,7 @@ JS-DSL is a restricted JavaScript verification language executed by the bundled 
 2. Write a restricted bench with literal signal names and self-checks. Avoid untrusted arbitrary JS and unsupported host access.
 3. Create an isolated project from a synthetic example as in [examples](../../examples/README.md), then run:
 ```text
-tangramic check testbench --input testbench/smoke.js
+tangramic run testbench --check testbench/smoke.js
 tangramic run testbench --solution . --tb smoke --flow rtl
 tangramic run testbench --solution . --tb smoke --flow netlist
 ```

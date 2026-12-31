@@ -1,48 +1,80 @@
-# Command and result reference
+# Command and result reference — v2
 
-The canonical discovery entry points for the documented Windows Native candidate are:
+The public CLI has four groups: **run** (engineering operations), **project** (workspace, delivery and sync), **list** (read-only discovery), **auth** (account/session). Older spellings are not accepted by v2. Use the [actual help](../spec/cli/help.txt), [command catalog](../spec/cli/agent-list.json), [version](../spec/cli/version.json) and [qualification info](../spec/cli/qualification-info.json).
 
-- [Actual help](../spec/cli/help.txt), [version](../spec/cli/version.json), [qualification info](../spec/cli/qualification-info.json)
-- [Agent list](../spec/cli/agent-list.json), [capabilities](../spec/cli/capabilities.json), [schemas](../spec/README.md)
+## Run
 
-| Route | Scope |
-| --- | --- |
-| `project --new --out-dir NEW_CHILD [--template ID]` | Create project |
-| `templates list`, `templates show --template ID` | Catalog discovery |
-| `library components`, `library show --module NAME` | Component discovery |
-| `check testbench --input FILE.js` | DSL syntax only |
-| `run lint --solution DIR` | Local checks; domain analysis via supported capability |
-| `run testbench --solution DIR --tb NAME --flow rtl` | JS-DSL RTL execution |
-| `run synth --solution DIR --out NEW.json` | Generic synthesis |
-| `run testbench --solution DIR --tb NAME --flow netlist` | Supported paired gate checks |
-| `chipgate formalEquiv --request FILE.json` | Bounded formal equivalence diagnostic |
-| `run package --generated-only --out NEW.zip` | Generate standard verification assets; no execution claim |
-| `run all --solution DIR --tb NAME --out NEW.zip` | Multiple observed lanes; not all qualification |
-| `wave analyze --wave FILE.twv --binding FILE.json` | Supported sampled protocol observations |
-| `pdk inspect`, `pdk select`, `pdk status`, `pdk check` | Explicit local PDK identity and checks |
-| `sta map`, `sta analyze` | Bounded map and pre-layout timing |
-| `handoff timing/formal/external-log/check` | Separate observed evidence lanes and gate |
-| `login`, `project --push/--pull`, `evidence submit` | Explicit authorized synchronization; preview |
+| Command | Scope |
+|---|---|
+| `run all --out NEW.zip` | Applicable local checks, scoped evidence bundle |
+| `run lint` | Current local project lint |
+| `run lint --request FILE.json` | Typed engine lint |
+| `run domain-analysis --request FILE.json` | Bounded domain diagnostics |
+| `run ppa --request FILE.json` | Bounded PPA estimate |
+| `run testbench --check FILE.js` | Syntax-only validation |
+| `run testbench --tb NAME --flow rtl\|netlist` | RTL or paired gate verification |
+| `run synth --out NEW.json` | Generic project synthesis |
+| `run synth --request FILE.json` | Typed synthesis |
+| `run replay --request FILE.json` | Typed RTL/gate replay |
+| `run formal-equiv --request FILE.json` | Formal equivalence |
+| `run formal-cover --request FILE.json` | Bounded cover |
+| `run formal-induct --request FILE.json` | Bounded induction |
+| `run bmc --request FILE.json` | Bounded model checking |
+| `run bmc-assuming --request FILE.json` | BMC with assumptions |
+| `run formal-cover-assuming --request FILE.json` | Cover with assumptions |
+| `run sta --map ...` / `run sta --analyze ...` | Explicit technology mapping and pre-layout STA |
+| `run wave --file FILE.twv --binding FILE.json` | Sampled protocol observation |
+| `run handoff --timing ...` / `--formal ...` / `--external-log ...` / `--check ...` | Observe/import/check bound local evidence |
 
-See exact help for required arguments and selected profile. A command advertised in help is not automatically qualified for every input.
+Use project-local working directory. The supported solution selection is the current project (`--solution .` or applicable manifest). Typed requests preserve the engine operation strings (`formalEquiv`, `domainAnalysis`, `estimatePpa`, etc.) and typed JSON schema; CLI vocabulary is kebab-case. Do not mix `--request` with project options. Mode flags are exclusive and immediately follow the action; for example `run testbench --check FILE.js` has no execution options.
 
-Native JSON includes top-level `schemaVersion` and `status` for structured responses. Applicable reports have distinct shapes; nested reports are not universal.
+## Project
+
+| Command | Scope |
+|---|---|
+| `project new --out-dir NEW_CHILD [--template NAME]` | Create project |
+| `project package --tb NAME --out NEW.zip` | Strict scoped package and fresh checks |
+| `project package --generated-only --out NEW.zip` | Standard verification assets, no execution |
+| `project pdk --status` / `--inspect` / `--select` / `--check` | Explicit PDK identity |
+| `project pull ...` / `project push ...` | Authorized synchronization |
+| `project baseline ...` / `project intent ...` | Bound baseline and accepted-plan receipt |
+| `project evidence --submit ...` / `project handoff --submit ...` | Explicit authorized evidence submission |
+
+`run all` and full `project package` both perform the existing checked local flow with a scoped ZIP output; neither represents human approval or final physical signoff. Generated-only is explicitly separate. Use new output file names; the candidate refuses unsafe paths/overwrites. Cloud operations remain governed by exact identity, workspace, project and explicit authorized intent.
+
+## List and auth
+
+| Command | Scope |
+|---|---|
+| `list template --all` / `list template NAME` | Template catalog/detail |
+| `list library --all [--query TEXT]` | Component catalog entries |
+| `list library --modules [--query TEXT]` | Unique module catalog |
+| `list library --module NAME` | Module detail |
+| `list command --all` | Versioned canonical command catalog |
+| `list capability --all` | Actual engine capability metadata |
+| `list schema component\|manifest\|report\|quality\|pdk\|sta` | Machine-readable contracts |
+| `auth login --server ORIGIN --email EMAIL --password-stdin` | Explicit authentication |
+| `auth status` / `auth logout` | Identity/session operations |
+
+Global `--help`, `--version`, `--qualification-info`, and group help such as `run --help` are available. Native MCP stdio is not supported. Discover actual installed capabilities, not assumptions from historical documents.
+
+## Result contract
+
+The CLI grammar version is separate from the underlying JSON report schema. The operation/result fields retain existing semantic tags and scopes even where the command vocabulary changed. Read top-level status and process exit; applicable nested report shapes differ.
 
 | Status | Typical exit | Meaning |
 |---|---:|---|
-| passed | 0 | Scoped verification passed |
-| completed | 0 | Operation completed, not necessarily a verification pass |
-| failed | 1 | Failed observed check |
-| error | 2 | Invalid input or execution error |
-| unchecked | 3 | Unsupported, unresolved or not checked |
-| timeout | 124 | Deadline exceeded |
+| passed | 0 | Scoped check passed |
+| completed | 0 | Operation completed, not necessarily verification |
+| failed | 1 | Observed failure |
+| error | 2 | Invalid request or execution error; old syntax and conflicting modes reject |
+| unchecked | 3 | Unsupported or unresolved check |
+| timeout | 124 or route-specific | Deadline exceeded; inspect actual status |
 
-Abnormal exits or internal child statuses may differ. Read diagnostics, scope, comparisons, unknowns, coverage and qualification instead of inferring pass from exit code alone.
+Abnormal child/route exits may differ. Use stage-specific diagnostics, observed comparison counts, coverage and qualification. Never infer pass solely from exit or generated assets.
 
-### PDK and timing
+## PDK and timing
 
-Use `pdk status` first. If a local project has Liberty data, inspect it and select the intended corner. Otherwise ask which pinned reference library to use: nangate45, sky130 or asap7. Use `pdk select --reference NAME` or `pdk select --lib pdk/CELL.lib --corner LABEL` as applicable. Catalog selection does not imply all libraries have complete mapping and timing support. Preserve explicit SDC and PDK hashes, map profile, timing coverage and unsupported checks. Pre-layout estimates with ideal clock and zero RC do not replace extracted physical STA.
+Use `project pdk --status` first. If user provides Liberty, inspect with `project pdk --inspect --lib pdk/CELL.lib`, then explicitly select corner with `project pdk --select --lib pdk/CELL.lib --corner LABEL`. Otherwise ask which of nangate45, sky130, asap7 to select using `project pdk --select --reference NAME`. Preserve project-bound PDK/config and SDC hashes. Bound project map/analyze routes do not silently override libraries. Pre-layout estimates with zero RC and ideal clock are not physical signoff.
 
-### MCP
-
-Native stdio MCP does not currently qualify: see [MCP status](../mcp/README.md). Use the direct structured CLI instead.
+See [actual help](../spec/cli/help.txt) for arguments and profile limits, [MCP status](../mcp/README.md), and [qualification](../qualification/README.md). [Archived v1 evidence](../qualification/historical/command-v1/README.md) is not a compatible command surface.

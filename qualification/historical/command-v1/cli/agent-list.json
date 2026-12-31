@@ -1,0 +1,493 @@
+{
+  "approval": "human Web action only; no CLI approval",
+  "command": "agent",
+  "commands": [
+    {
+      "argv": [
+        "tangramic",
+        "--help"
+      ],
+      "purpose": "Human command contract"
+    },
+    {
+      "argv": [
+        "tangramic",
+        "--qualification-info"
+      ],
+      "purpose": "Release/profile boundaries"
+    },
+    {
+      "argv": [
+        "tangramic",
+        "agent",
+        "schema"
+      ],
+      "purpose": "Versioned JSON schema"
+    },
+    {
+      "argv": [
+        "tangramic",
+        "project",
+        "--new"
+      ],
+      "purpose": "Create local project"
+    },
+    {
+      "argv": [
+        "tangramic",
+        "templates",
+        "list"
+      ],
+      "purpose": "Template catalog"
+    },
+    {
+      "argv": [
+        "tangramic",
+        "templates",
+        "show"
+      ],
+      "purpose": "Template detail"
+    },
+    {
+      "argv": [
+        "tangramic",
+        "library",
+        "list"
+      ],
+      "purpose": "Reusable library"
+    },
+    {
+      "argv": [
+        "tangramic",
+        "library",
+        "components"
+      ],
+      "purpose": "Component catalog"
+    },
+    {
+      "argv": [
+        "tangramic",
+        "library",
+        "show"
+      ],
+      "purpose": "Module detail"
+    },
+    {
+      "argv": [
+        "tangramic",
+        "login"
+      ],
+      "purpose": "Explicit selected server; password via stdin"
+    },
+    {
+      "argv": [
+        "tangramic",
+        "whoami"
+      ],
+      "purpose": "Authenticated session status"
+    },
+    {
+      "argv": [
+        "tangramic",
+        "logout"
+      ],
+      "purpose": "Remove local credential"
+    },
+    {
+      "argv": [
+        "tangramic",
+        "project",
+        "--push"
+      ],
+      "purpose": "Revision checked sync"
+    },
+    {
+      "argv": [
+        "tangramic",
+        "project",
+        "--pull"
+      ],
+      "purpose": "Pull into new workspace"
+    },
+    {
+      "argv": [
+        "tangramic",
+        "project",
+        "baseline"
+      ],
+      "purpose": "Pin human-approved baseline"
+    },
+    {
+      "argv": [
+        "tangramic",
+        "project",
+        "intent"
+      ],
+      "purpose": "Download exact canonical accepted plan; no approval"
+    },
+    {
+      "argv": [
+        "tangramic",
+        "run",
+        "testbench"
+      ],
+      "purpose": "Bounded JS-DSL execution"
+    },
+    {
+      "argv": [
+        "tangramic",
+        "run",
+        "simulate"
+      ],
+      "purpose": "Bounded RTL or paired gates"
+    },
+    {
+      "argv": [
+        "tangramic",
+        "run",
+        "lint"
+      ],
+      "purpose": "Local lint"
+    },
+    {
+      "argv": [
+        "tangramic",
+        "run",
+        "synth"
+      ],
+      "purpose": "Local synthesis"
+    },
+    {
+      "argv": [
+        "tangramic",
+        "run",
+        "all"
+      ],
+      "purpose": "Local checks and explicitly scoped delivery"
+    },
+    {
+      "argv": [
+        "tangramic",
+        "run",
+        "package"
+      ],
+      "purpose": "Local delivery"
+    },
+    {
+      "argv": [
+        "tangramic",
+        "check",
+        "testbench"
+      ],
+      "purpose": "JS-DSL syntax check"
+    },
+    {
+      "argv": [
+        "tangramic",
+        "chipgate",
+        "capabilities"
+      ],
+      "purpose": "Native engine operations and constraints"
+    },
+    {
+      "argv": [
+        "tangramic",
+        "wave",
+        "analyze"
+      ],
+      "purpose": "Local TWV observation"
+    },
+    {
+      "argv": [
+        "tangramic",
+        "evidence",
+        "submit"
+      ],
+      "purpose": "Self-attested report with optional observed failure defect"
+    }
+  ],
+  "componentTypes": [
+    "ahb2apbBridge",
+    "ahbLiteInterconnect1x4",
+    "ahbLiteRamEndpoint",
+    "alu",
+    "and",
+    "apb4Decoder1x4",
+    "apb4HandshakeRegAdapter",
+    "apb4RegAdapter",
+    "asyncFifo",
+    "axi4LiteCrossbar1x4",
+    "axi4LiteMaster",
+    "axi4LiteRamSubordinate",
+    "axi4LiteRegSlave",
+    "axi4LiteToApb4",
+    "axi5ReadyCrossbar1x4",
+    "axi5ReadyCrossbar2x4",
+    "axi5ReadyHighConcurrency2x4",
+    "axi5ReadyRamSubordinate32",
+    "axi5ReadyToApb4",
+    "bcdTo7Seg",
+    "bitExtender",
+    "blackbox",
+    "buffer",
+    "bufz",
+    "busAdder",
+    "busAnd",
+    "busArbiter",
+    "busInput",
+    "busInterconnect",
+    "busJoiner",
+    "busNand",
+    "busNor",
+    "busNot",
+    "busOr",
+    "busOutput",
+    "busSplitter",
+    "busXnor",
+    "busXor",
+    "cicDecimator",
+    "clock",
+    "clockDivider",
+    "comparator",
+    "counter",
+    "crcEngine",
+    "decoderNtoM",
+    "dff",
+    "diode",
+    "dlatch",
+    "dmaController",
+    "dmaNativeMmioToAhbLite",
+    "dmaNativeMmioToAxi4Lite",
+    "dmaNativeMmioToNative",
+    "edgeDetector",
+    "forwardingUnit",
+    "fpInput",
+    "fpOutput",
+    "fpu32",
+    "fsm",
+    "fullAdder",
+    "gnd",
+    "hazardUnit",
+    "hexDisplay",
+    "i2cController",
+    "i2cTarget",
+    "i3cHotJoin",
+    "i3cSdrEngine",
+    "input",
+    "inputPort",
+    "joiner",
+    "multiplier",
+    "muxNto1",
+    "nand",
+    "nativeBusCdcBridge",
+    "nativeMmioArbiter2x1",
+    "nativeMmioToAhbLite",
+    "nativeMmioToAxi4Lite",
+    "nativeMmioToAxi5Ready",
+    "nativeRam",
+    "nativeRom",
+    "nmos",
+    "nor",
+    "not",
+    "or",
+    "output",
+    "outputPort",
+    "piezoEventDetector",
+    "piezoRmsWindow",
+    "pmos",
+    "priorityEncoder",
+    "pullDown",
+    "pullUp",
+    "pushButton",
+    "ram",
+    "register",
+    "registerFile",
+    "resetSynchronizer",
+    "riscvAlu",
+    "riscvCoreM",
+    "riscvCoreP",
+    "riscvCoreS",
+    "riscvCsr",
+    "riscvGpio",
+    "riscvGpioReady",
+    "riscvI2c",
+    "riscvPlic",
+    "riscvPwm",
+    "riscvSpi",
+    "riscvTimer",
+    "riscvUart",
+    "roicScanController",
+    "rom",
+    "rv32iDecoder",
+    "sensorEventAggregator",
+    "sensorFrameDecoder",
+    "sensorFrameGuard",
+    "sensorTimeout",
+    "sensorTimestamp",
+    "sevenSegment",
+    "shiftRegister",
+    "shifter",
+    "splitter",
+    "submodule",
+    "switch",
+    "syncFifo",
+    "synchronizer",
+    "systolicArray4x4",
+    "systolicPe",
+    "tinyNpuAxiWriteBurst",
+    "tinyNpuDescriptor",
+    "tinyNpuReadBurst",
+    "vcc",
+    "virtualDipSwitches",
+    "virtualFpgaBoard",
+    "virtualI2cEeprom",
+    "virtualKeypad",
+    "virtualLedBar",
+    "virtualNixieTube",
+    "virtualRgbLed",
+    "virtualSpiFlash",
+    "virtualVgaDisplay",
+    "xnor",
+    "xor"
+  ],
+  "pdk": {
+    "commands": [
+      "pdk status",
+      "pdk select",
+      "pdk check",
+      "pdk inspect"
+    ],
+    "schema": "agent schema pdk",
+    "scope": "explicit selection, local-only, fixed reference assets or user Liberty, no auto fallback",
+    "status": "local-preview"
+  },
+  "qualification": "unchecked",
+  "rtlModules": [
+    "tangram_ahb2apbBridge",
+    "tangram_ahbLiteInterconnect1x4",
+    "tangram_ahbLiteRamEndpoint",
+    "tangram_alu",
+    "tangram_and",
+    "tangram_apb4Decoder1x4",
+    "tangram_apb4HandshakeRegAdapter",
+    "tangram_apb4RegAdapter",
+    "tangram_asyncFifo",
+    "tangram_axi4LiteCrossbar1x4",
+    "tangram_axi4LiteCrossbarCore",
+    "tangram_axi4LiteMaster",
+    "tangram_axi4LiteRamSubordinate",
+    "tangram_axi4LiteRegSlave",
+    "tangram_axi4LiteToApb4",
+    "tangram_axi5ReadyCrossbar1x4",
+    "tangram_axi5ReadyCrossbar2x4",
+    "tangram_axi5ReadyCrossbarCore1x4",
+    "tangram_axi5ReadyHighConcurrency2x4",
+    "tangram_axi5ReadyRamSubordinate32",
+    "tangram_axi5ReadyReadArbiter2x1",
+    "tangram_axi5ReadyToApb4",
+    "tangram_axi5ReadyWriteArbiter2x1",
+    "tangram_bitExtender",
+    "tangram_blackbox",
+    "tangram_buffer",
+    "tangram_bufz",
+    "tangram_busAdder",
+    "tangram_busArbiter",
+    "tangram_busInterconnect",
+    "tangram_busJoiner",
+    "tangram_busSplitter",
+    "tangram_cicDecimator",
+    "tangram_clockDivider",
+    "tangram_comparator",
+    "tangram_corePAxi5ReadyBurstManager",
+    "tangram_corePCacheSram1r1w",
+    "tangram_corePMemoryHierarchy",
+    "tangram_counter",
+    "tangram_crcEngine",
+    "tangram_decoderNtoM",
+    "tangram_dff",
+    "tangram_dlatch",
+    "tangram_dmaController",
+    "tangram_dmaGuarded",
+    "tangram_dmaNativeMmioToAhbLite",
+    "tangram_dmaNativeMmioToAxi4Lite",
+    "tangram_dmaNativeMmioToNative",
+    "tangram_edgeDetector",
+    "tangram_fpu32",
+    "tangram_fpu32_cell",
+    "tangram_fpu32_iter",
+    "tangram_fullAdder",
+    "tangram_gnd",
+    "tangram_i2cController",
+    "tangram_i2cTarget",
+    "tangram_i3cHotJoin",
+    "tangram_i3cSdrEngine",
+    "tangram_memoryArray1r1w",
+    "tangram_multiplier",
+    "tangram_muxNto1",
+    "tangram_nand",
+    "tangram_nativeBusCdcBridge",
+    "tangram_nativeMemory",
+    "tangram_nativeMmioArbiter2x1",
+    "tangram_nativeMmioToAhbLite",
+    "tangram_nativeMmioToAxi4Lite",
+    "tangram_nativeMmioToAxi5Ready",
+    "tangram_nativeRam",
+    "tangram_nativeRom",
+    "tangram_nor",
+    "tangram_not",
+    "tangram_or",
+    "tangram_piezoEventDetector",
+    "tangram_piezoRmsWindow",
+    "tangram_priorityEncoder",
+    "tangram_ram",
+    "tangram_register",
+    "tangram_registerFile",
+    "tangram_resetSynchronizer",
+    "tangram_riscvCoreM",
+    "tangram_riscvCoreP",
+    "tangram_riscvCoreS",
+    "tangram_riscvGpio",
+    "tangram_riscvGpioReady",
+    "tangram_riscvI2c",
+    "tangram_riscvPlic",
+    "tangram_riscvPwm",
+    "tangram_riscvSpi",
+    "tangram_riscvTimer",
+    "tangram_riscvUart",
+    "tangram_roicScanController",
+    "tangram_rom",
+    "tangram_rv32c_expander",
+    "tangram_rv32m_unit",
+    "tangram_sensorEventAggregator",
+    "tangram_sensorFrameDecoder",
+    "tangram_sensorFrameGuard",
+    "tangram_sensorTimeoutMonitor",
+    "tangram_sensorTimestamp",
+    "tangram_shiftRegister",
+    "tangram_shifter",
+    "tangram_syncFifo",
+    "tangram_synchronizer",
+    "tangram_systolicArray4x4",
+    "tangram_tinyNpuAxiRead",
+    "tangram_tinyNpuAxiWriteBurst",
+    "tangram_tinyNpuDescriptor",
+    "tangram_tinyNpuReadBurst",
+    "tangram_vcc",
+    "tangram_xnor",
+    "tangram_xor"
+  ],
+  "schemaVersion": 1,
+  "scope": "native-local-functional-preview",
+  "sta": {
+    "commands": [
+      "sta map",
+      "sta analyze"
+    ],
+    "runtimeExternalToolsRequired": false,
+    "schema": "agent schema sta",
+    "scope": "Nangate45 baseline one-to-one binding, bounded pre-layout STA; no signoff",
+    "status": "local-preview"
+  },
+  "status": "completed",
+  "toolVersion": "0.1.0"
+}

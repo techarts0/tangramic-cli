@@ -1,0 +1,239 @@
+{
+  "scope": "Actual selected V1 versus V2 command results (compared engineering views, excludes run IDs/process timing); not exhaustive tool qualification",
+  "summary": {
+    "primaryInvocations": 135,
+    "primaryComparisons": 43,
+    "rejectedOldOrAmbiguous": 41,
+    "engineRouteComparisons": 52,
+    "typedFormalComparisons": 31,
+    "dslControls": 8,
+    "generatedSvIndependentCases": 7,
+    "standardAssetsByteIdentical": 140,
+    "pairedIcarusComparisonsPerLane": 7,
+    "publicTwvTraces": 4,
+    "crossRuntimeTwvControls": 4,
+    "realCloudMutations": 0,
+    "supplementalExternalComparisons": 2
+  },
+  "rows": [
+    {
+      "case": "report-schema",
+      "engineeringValuesEqual": true,
+      "viewSha256": "09f1aa32338a65cd08d3d0ea075fab3e7aef740345b2183a4820577adc545f1d"
+    },
+    {
+      "case": "pdk-schema",
+      "engineeringValuesEqual": true,
+      "viewSha256": "26ebaf665eb664beb612f6ef29171c180f0e190d0f2461c002cd531291d75c7c"
+    },
+    {
+      "case": "sta-schema",
+      "engineeringValuesEqual": true,
+      "viewSha256": "7d69c28efbd1ec538a4bcde5aa95f2ced0d63912088496a71cd77febe8d100c1"
+    },
+    {
+      "case": "manifest-schema",
+      "engineeringValuesEqual": true,
+      "viewSha256": "0bbf6dc2c57a80559945face6166ddbe5bad774fafe39970462f8770f969814f"
+    },
+    {
+      "case": "component-schema",
+      "engineeringValuesEqual": true,
+      "viewSha256": "6c9b192bddef1664af089a19e77641b2c5e9383fcd04783bfc3fc5a418aeca2d"
+    },
+    {
+      "case": "quality-schema",
+      "engineeringValuesEqual": true,
+      "viewSha256": "65ffe7939c4fb7e0bd8ee7011e0e8ef50e56bb5759abab00073e2d0c881c4ad7"
+    },
+    {
+      "case": "capabilities",
+      "engineeringValuesEqual": true,
+      "viewSha256": "388d98df2b38d823a0203b28be747acf343e12ef8131b863d936d54660eee301"
+    },
+    {
+      "case": "templates",
+      "engineeringValuesEqual": true,
+      "viewSha256": "881f6eac60bc092daa5d71d753a099c93a0a4d32b525feb4a5e607aeff8cf9ca"
+    },
+    {
+      "case": "template-detail",
+      "engineeringValuesEqual": true,
+      "viewSha256": "13f544c6f91ead47f8978164213eaa979cc5a179d0fb54dd8f7d86c12eeaf1f1"
+    },
+    {
+      "case": "components",
+      "engineeringValuesEqual": true,
+      "viewSha256": "279ad1f41cbe5d652baeeea5472e57db808288da0acd552ac4a03d64005c1365"
+    },
+    {
+      "case": "modules",
+      "engineeringValuesEqual": true,
+      "viewSha256": "d5c065159773f2ce51cfb26105b4977ef3864b579838ec4117c62951c8733059"
+    },
+    {
+      "case": "module-detail",
+      "engineeringValuesEqual": true,
+      "viewSha256": "c7337d247497e048902aa2c37ea92cdd7cecc03242e97a23a752736126e8ba31"
+    },
+    {
+      "case": "cloud-invalid-0",
+      "engineeringValuesEqual": true,
+      "viewSha256": "7158b4666be07b00b89f35b5b3e2f644d07cffdb28a5bfc54e0fced7fc47b1f0"
+    },
+    {
+      "case": "cloud-invalid-1",
+      "engineeringValuesEqual": true,
+      "viewSha256": "605c537860e1b1d384ef1f4b2e502b539cdc8a1820f1603b3781c0a08eacf13a"
+    },
+    {
+      "case": "cloud-invalid-2",
+      "engineeringValuesEqual": true,
+      "viewSha256": "605c537860e1b1d384ef1f4b2e502b539cdc8a1820f1603b3781c0a08eacf13a"
+    },
+    {
+      "case": "cloud-invalid-3",
+      "engineeringValuesEqual": true,
+      "viewSha256": "69ab563a5f6517493da7f9717c9ec075efb89a1367f0b40d2bc3f074cf8c08ff"
+    },
+    {
+      "case": "cloud-invalid-4",
+      "engineeringValuesEqual": true,
+      "viewSha256": "69ab563a5f6517493da7f9717c9ec075efb89a1367f0b40d2bc3f074cf8c08ff"
+    },
+    {
+      "case": "cloud-invalid-5",
+      "engineeringValuesEqual": true,
+      "viewSha256": "5c5c8a2863a585e9996a92d081e6260ba3035430ed53960ee8ce546d1ed11ccf"
+    },
+    {
+      "case": "cloud-invalid-6",
+      "engineeringValuesEqual": true,
+      "viewSha256": "5c5c8a2863a585e9996a92d081e6260ba3035430ed53960ee8ce546d1ed11ccf"
+    },
+    {
+      "case": "cloud-invalid-7",
+      "engineeringValuesEqual": true,
+      "viewSha256": "5c5c8a2863a585e9996a92d081e6260ba3035430ed53960ee8ce546d1ed11ccf"
+    },
+    {
+      "case": "cloud-invalid-8",
+      "engineeringValuesEqual": true,
+      "viewSha256": "77607ce1c63560826f00f56d414af9e043a7662c4547ce798f3f4fbfae57e839"
+    },
+    {
+      "case": "project-new",
+      "engineeringValuesEqual": true,
+      "files": {
+        ".gitignore": "6cd2f23569d2d4fc72a69756bc2a17601d38872be65b751d211d935bfb81e447",
+        "solution.json": "74ef5067de15a5e19586dd2e9698d9e291ec1bfc77ef56d5e87838df0c351b67",
+        "rtl/design.sv": "8d8c23ea551b5a5ade519ca5b371ba12acc45c8c733d85fda96d84330fe7052d"
+      }
+    },
+    {
+      "case": "01-combinational-check",
+      "engineeringValuesEqual": true,
+      "viewSha256": "f4d041ecfb0cfbab267f3b0417b1b9565689c40e0d30c769129df985b85b0a80"
+    },
+    {
+      "case": "01-combinational-rtl",
+      "engineeringValuesEqual": true,
+      "viewSha256": "b0ecc87f4aff86500dd336fd066138d1c71934ec0fd8918834d9f2c28051109a"
+    },
+    {
+      "case": "01-combinational-netlist",
+      "engineeringValuesEqual": true,
+      "viewSha256": "5f0b6ca6101e0453a81712418cc41d117bf442a994096f8e9cae8772d1392b17"
+    },
+    {
+      "case": "01-combinational-lint",
+      "engineeringValuesEqual": true,
+      "viewSha256": "0d32341bed700c70b5dd5130780a5a060b731fa85589347ea3e898d004d1eb31"
+    },
+    {
+      "case": "01-combinational-synth",
+      "engineeringValuesEqual": true,
+      "viewSha256": "50b4a25765cd9487b1aa4ecf8dd402968ea550e7dbebb521599f3e523613399e"
+    },
+    {
+      "case": "02-capture-check",
+      "engineeringValuesEqual": true,
+      "viewSha256": "e90ea126c69a7ff8856b59f6757f9bbf1e7ce1a78d415db94f85d78ca434ca1b"
+    },
+    {
+      "case": "02-capture-rtl",
+      "engineeringValuesEqual": true,
+      "viewSha256": "618be0df222ff8276d73505bd2a6d13714739916f173b196d52a6453a3668463"
+    },
+    {
+      "case": "02-capture-netlist",
+      "engineeringValuesEqual": true,
+      "viewSha256": "789f6bff5f1de7e48ca24dd2b498ab8bc0dab490b740c740c210a3f7c3e0c147"
+    },
+    {
+      "case": "03-seeded-coverage-check",
+      "engineeringValuesEqual": true,
+      "viewSha256": "e1b9d51d682de455731628db82a9a35a5c148ba88cd8f9170a0ea5b0a06e066c"
+    },
+    {
+      "case": "03-seeded-coverage-rtl",
+      "engineeringValuesEqual": true,
+      "viewSha256": "ba78d375e448fb2e6d425edb7813eab735b2990f6775b6a7c113068a2cb5c636"
+    },
+    {
+      "case": "03-seeded-coverage-netlist",
+      "engineeringValuesEqual": true,
+      "viewSha256": "ba78d375e448fb2e6d425edb7813eab735b2990f6775b6a7c113068a2cb5c636"
+    },
+    {
+      "case": "04-negative-control-check",
+      "engineeringValuesEqual": true,
+      "viewSha256": "02fd49d1d09e8caeb5fceb6d9b8449e04e727ed2ca698da3dbeb9ca6c62055e0"
+    },
+    {
+      "case": "04-negative-control-rtl",
+      "engineeringValuesEqual": true,
+      "viewSha256": "61470936e26e16a75285aeabc403d0a50e8ae8625ac052be9b2298ed38b50955"
+    },
+    {
+      "case": "04-negative-control-netlist",
+      "engineeringValuesEqual": true,
+      "viewSha256": "61470936e26e16a75285aeabc403d0a50e8ae8625ac052be9b2298ed38b50955"
+    },
+    {
+      "case": "05-unchecked-suite-check",
+      "engineeringValuesEqual": true,
+      "viewSha256": "47a94c8e5810a08417f75923bcce4b223892b836d00628292bcf621335ee539a"
+    },
+    {
+      "case": "05-unchecked-suite-rtl",
+      "engineeringValuesEqual": true,
+      "viewSha256": "46a5e45fc74c2ba0641768f80939a2af4e2ef4f419a2d4738fc7c5cbdd5dada8"
+    },
+    {
+      "case": "05-unchecked-suite-netlist",
+      "engineeringValuesEqual": true,
+      "viewSha256": "46a5e45fc74c2ba0641768f80939a2af4e2ef4f419a2d4738fc7c5cbdd5dada8"
+    },
+    {
+      "case": "twv-case01.twv",
+      "engineeringValuesEqual": true,
+      "viewSha256": "7e30597010a76dcdfc441b2c4081e6855f475d12ed3f2c0d25b4645ed5aedce6"
+    },
+    {
+      "case": "twv-case02.twv",
+      "engineeringValuesEqual": true,
+      "viewSha256": "325696f659e0328326485b222f44ee6c98904a901f0dd8d16e7e1e2545604169"
+    },
+    {
+      "case": "twv-case03.twv",
+      "engineeringValuesEqual": true,
+      "viewSha256": "f71de6fc7bb06e47079cd1484589837654fc59f4d1f59a5d87f3a75b5fc7d302"
+    },
+    {
+      "case": "twv-case04.twv",
+      "engineeringValuesEqual": true,
+      "viewSha256": "06b69af1afe1c78fefdcba886bef99802bf6e66cc12e440c733f6f4f1d9a1725"
+    }
+  ]
+}

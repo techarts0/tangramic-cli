@@ -1,6 +1,6 @@
 {
-  "profile": "phase-wave-testbench-closeout-local-windows-r1",
-  "cliSha256": "d4523c854f191c4c4f699c15b62521c7b1639cb7736a11690e949868c8b1603e",
+  "profile": "phase-cli-contract-v2-local-windows-r1",
+  "cliSha256": "15cd17b55ac176c67ad3c5614332d75188fb5134633308b22b77bc2d151043aa",
   "rows": [
     {
       "case": "01-combinational",

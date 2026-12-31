@@ -1,0 +1,538 @@
+{
+  "profile": "phase-wave-testbench-closeout-local-windows-r1",
+  "cliSha256": "d4523c854f191c4c4f699c15b62521c7b1639cb7736a11690e949868c8b1603e",
+  "rows": [
+    {
+      "case": "01-combinational",
+      "lane": "rtl",
+      "exit": 0,
+      "status": "passed",
+      "projectInputs": {
+        "solution.json": "38de9139dbc2a35b8fcb61253f29b1337032846935ba084f7486fecc19444b27",
+        "rtl/design.sv": "778f0375c19d835b22be9e774096fd64b01d5ad2e31a713d58fa0f68b4da590f",
+        "testbench/smoke.js": "eb09f3e43dea143ea54c6bdfa37b489cd75c24c113a6b057fca8b45b045e2644"
+      },
+      "runnerChecks": {
+        "attempted": 4,
+        "failed": 0,
+        "nonConstant": 4,
+        "passed": 4
+      },
+      "suite": {
+        "executed": 1,
+        "notRun": [],
+        "registered": 1,
+        "unchecked": 0
+      },
+      "assertions": [
+        {
+          "actual": "0",
+          "expected": "0",
+          "pass": true,
+          "signal": "q",
+          "site": "5:3",
+          "tick": 1
+        },
+        {
+          "actual": "1",
+          "expected": "1",
+          "pass": true,
+          "signal": "q",
+          "site": "7:3",
+          "tick": 1
+        },
+        {
+          "actual": "0",
+          "expected": "0",
+          "pass": true,
+          "signal": "q",
+          "site": "9:3",
+          "tick": 1
+        },
+        {
+          "actual": "1",
+          "expected": "1",
+          "pass": true,
+          "signal": "q",
+          "site": "11:3",
+          "tick": 1
+        }
+      ],
+      "hostBoundQualifiedKnownConstantOutput": 4
+    },
+    {
+      "case": "01-combinational",
+      "lane": "netlist",
+      "exit": 0,
+      "status": "passed",
+      "projectInputs": {
+        "solution.json": "38de9139dbc2a35b8fcb61253f29b1337032846935ba084f7486fecc19444b27",
+        "rtl/design.sv": "778f0375c19d835b22be9e774096fd64b01d5ad2e31a713d58fa0f68b4da590f",
+        "testbench/smoke.js": "eb09f3e43dea143ea54c6bdfa37b489cd75c24c113a6b057fca8b45b045e2644"
+      },
+      "runnerChecks": {
+        "attempted": 4,
+        "failed": 0,
+        "nonConstant": 4,
+        "passed": 4
+      },
+      "suite": {
+        "executed": 1,
+        "notRun": [],
+        "registered": 1,
+        "unchecked": 0
+      },
+      "assertions": [
+        {
+          "actual": "0",
+          "expected": "0",
+          "pass": true,
+          "signal": "q",
+          "site": "5:3",
+          "tick": 1
+        },
+        {
+          "actual": "1",
+          "expected": "1",
+          "pass": true,
+          "signal": "q",
+          "site": "7:3",
+          "tick": 1
+        },
+        {
+          "actual": "0",
+          "expected": "0",
+          "pass": true,
+          "signal": "q",
+          "site": "9:3",
+          "tick": 1
+        },
+        {
+          "actual": "1",
+          "expected": "1",
+          "pass": true,
+          "signal": "q",
+          "site": "11:3",
+          "tick": 1
+        }
+      ],
+      "hostBoundQualifiedKnownConstantOutput": 4
+    },
+    {
+      "case": "02-capture",
+      "lane": "rtl",
+      "exit": 0,
+      "status": "passed",
+      "projectInputs": {
+        "solution.json": "78ba70a18b449423c8dd204f985ce19b867be7a7333e08b2739f20e305575039",
+        "rtl/design.sv": "26df22af8237e7be54674370a0549fe7ccaf25d20a41f8e5e40f086e6908c381",
+        "testbench/smoke.js": "423d860a28653adc8f417116d47aaadf6ac86a83ddc6c18cb5de3c85e3dddff3"
+      },
+      "runnerChecks": {
+        "attempted": 3,
+        "failed": 0,
+        "nonConstant": 3,
+        "passed": 3
+      },
+      "suite": {
+        "executed": 1,
+        "notRun": [],
+        "registered": 1,
+        "unchecked": 0
+      },
+      "assertions": [
+        {
+          "actual": "0",
+          "expected": "0",
+          "pass": true,
+          "signal": "q",
+          "site": "7:3",
+          "tick": 2
+        },
+        {
+          "actual": "1",
+          "expected": "1",
+          "pass": true,
+          "signal": "q",
+          "site": "10:3",
+          "tick": 6
+        },
+        {
+          "actual": "0",
+          "expected": "0",
+          "pass": true,
+          "signal": "q",
+          "site": "13:3",
+          "tick": 10
+        }
+      ],
+      "hostBoundQualifiedKnownConstantOutput": 3
+    },
+    {
+      "case": "02-capture",
+      "lane": "netlist",
+      "exit": 0,
+      "status": "passed",
+      "projectInputs": {
+        "solution.json": "78ba70a18b449423c8dd204f985ce19b867be7a7333e08b2739f20e305575039",
+        "rtl/design.sv": "26df22af8237e7be54674370a0549fe7ccaf25d20a41f8e5e40f086e6908c381",
+        "testbench/smoke.js": "423d860a28653adc8f417116d47aaadf6ac86a83ddc6c18cb5de3c85e3dddff3"
+      },
+      "runnerChecks": {
+        "attempted": 3,
+        "failed": 0,
+        "nonConstant": 3,
+        "passed": 3
+      },
+      "suite": {
+        "executed": 1,
+        "notRun": [],
+        "registered": 1,
+        "unchecked": 0
+      },
+      "assertions": [
+        {
+          "actual": "0",
+          "expected": "0",
+          "pass": true,
+          "signal": "q",
+          "site": "7:3",
+          "tick": 2
+        },
+        {
+          "actual": "1",
+          "expected": "1",
+          "pass": true,
+          "signal": "q",
+          "site": "10:3",
+          "tick": 6
+        },
+        {
+          "actual": "0",
+          "expected": "0",
+          "pass": true,
+          "signal": "q",
+          "site": "13:3",
+          "tick": 10
+        }
+      ],
+      "hostBoundQualifiedKnownConstantOutput": 3
+    },
+    {
+      "case": "03-seeded-coverage",
+      "lane": "rtl",
+      "exit": 3,
+      "status": "unchecked",
+      "projectInputs": {
+        "solution.json": "14cb0efaeb827ef1b36b3a82637982dc3584df3032c44e59433efd4fee09de70",
+        "rtl/design.sv": "62a93c0f2fbe25f5bd4f2f163a73ff63ed480e2a3a642527d0a34e4ab1ac7b0e",
+        "testbench/smoke.js": "d06f9202f27c76c0d5f3ca9d7774b3b2d31b8ccfaf796f58adb6d1db9e41566b"
+      },
+      "runnerChecks": {
+        "attempted": 8,
+        "failed": 0,
+        "nonConstant": 8,
+        "passed": 8
+      },
+      "suite": {
+        "executed": 1,
+        "notRun": [],
+        "registered": 1,
+        "unchecked": 0
+      },
+      "assertions": [
+        {
+          "actual": "1",
+          "expected": "1",
+          "pass": true,
+          "signal": "q",
+          "site": "10:5",
+          "tick": 1
+        },
+        {
+          "actual": "0",
+          "expected": "0",
+          "pass": true,
+          "signal": "q",
+          "site": "10:5",
+          "tick": 2
+        },
+        {
+          "actual": "1",
+          "expected": "1",
+          "pass": true,
+          "signal": "q",
+          "site": "10:5",
+          "tick": 3
+        },
+        {
+          "actual": "1",
+          "expected": "1",
+          "pass": true,
+          "signal": "q",
+          "site": "10:5",
+          "tick": 4
+        },
+        {
+          "actual": "1",
+          "expected": "1",
+          "pass": true,
+          "signal": "q",
+          "site": "10:5",
+          "tick": 5
+        },
+        {
+          "actual": "0",
+          "expected": "0",
+          "pass": true,
+          "signal": "q",
+          "site": "10:5",
+          "tick": 6
+        },
+        {
+          "actual": "1",
+          "expected": "1",
+          "pass": true,
+          "signal": "q",
+          "site": "10:5",
+          "tick": 7
+        },
+        {
+          "actual": "1",
+          "expected": "1",
+          "pass": true,
+          "signal": "q",
+          "site": "10:5",
+          "tick": 8
+        }
+      ],
+      "hostBoundQualifiedKnownConstantOutput": 0
+    },
+    {
+      "case": "03-seeded-coverage",
+      "lane": "netlist",
+      "exit": 3,
+      "status": "unchecked",
+      "projectInputs": {
+        "solution.json": "14cb0efaeb827ef1b36b3a82637982dc3584df3032c44e59433efd4fee09de70",
+        "rtl/design.sv": "62a93c0f2fbe25f5bd4f2f163a73ff63ed480e2a3a642527d0a34e4ab1ac7b0e",
+        "testbench/smoke.js": "d06f9202f27c76c0d5f3ca9d7774b3b2d31b8ccfaf796f58adb6d1db9e41566b"
+      },
+      "runnerChecks": {
+        "attempted": 8,
+        "failed": 0,
+        "nonConstant": 8,
+        "passed": 8
+      },
+      "suite": {
+        "executed": 1,
+        "notRun": [],
+        "registered": 1,
+        "unchecked": 0
+      },
+      "assertions": [
+        {
+          "actual": "1",
+          "expected": "1",
+          "pass": true,
+          "signal": "q",
+          "site": "10:5",
+          "tick": 1
+        },
+        {
+          "actual": "0",
+          "expected": "0",
+          "pass": true,
+          "signal": "q",
+          "site": "10:5",
+          "tick": 2
+        },
+        {
+          "actual": "1",
+          "expected": "1",
+          "pass": true,
+          "signal": "q",
+          "site": "10:5",
+          "tick": 3
+        },
+        {
+          "actual": "1",
+          "expected": "1",
+          "pass": true,
+          "signal": "q",
+          "site": "10:5",
+          "tick": 4
+        },
+        {
+          "actual": "1",
+          "expected": "1",
+          "pass": true,
+          "signal": "q",
+          "site": "10:5",
+          "tick": 5
+        },
+        {
+          "actual": "0",
+          "expected": "0",
+          "pass": true,
+          "signal": "q",
+          "site": "10:5",
+          "tick": 6
+        },
+        {
+          "actual": "1",
+          "expected": "1",
+          "pass": true,
+          "signal": "q",
+          "site": "10:5",
+          "tick": 7
+        },
+        {
+          "actual": "1",
+          "expected": "1",
+          "pass": true,
+          "signal": "q",
+          "site": "10:5",
+          "tick": 8
+        }
+      ],
+      "hostBoundQualifiedKnownConstantOutput": 0
+    },
+    {
+      "case": "04-negative-control",
+      "lane": "rtl",
+      "exit": 1,
+      "status": "failed",
+      "projectInputs": {
+        "solution.json": "05a8988095c5b483e79a2a5422287e57f883b4d42749ca303a3763b271f9b0ca",
+        "rtl/design.sv": "778f0375c19d835b22be9e774096fd64b01d5ad2e31a713d58fa0f68b4da590f",
+        "testbench/smoke.js": "27a9e428c6b9fe4586c2ba3de28539d43ee2f9dec8c0433fe5137439c41b568c"
+      },
+      "runnerChecks": {
+        "attempted": 1,
+        "failed": 1,
+        "nonConstant": 1,
+        "passed": 0
+      },
+      "suite": {
+        "executed": 1,
+        "notRun": [],
+        "registered": 1,
+        "unchecked": 0
+      },
+      "assertions": [
+        {
+          "actual": "0",
+          "expected": "1",
+          "pass": false,
+          "signal": "q",
+          "site": "1:88",
+          "tick": 0
+        }
+      ],
+      "hostBoundQualifiedKnownConstantOutput": 0
+    },
+    {
+      "case": "04-negative-control",
+      "lane": "netlist",
+      "exit": 1,
+      "status": "failed",
+      "projectInputs": {
+        "solution.json": "05a8988095c5b483e79a2a5422287e57f883b4d42749ca303a3763b271f9b0ca",
+        "rtl/design.sv": "778f0375c19d835b22be9e774096fd64b01d5ad2e31a713d58fa0f68b4da590f",
+        "testbench/smoke.js": "27a9e428c6b9fe4586c2ba3de28539d43ee2f9dec8c0433fe5137439c41b568c"
+      },
+      "runnerChecks": {
+        "attempted": 1,
+        "failed": 1,
+        "nonConstant": 1,
+        "passed": 0
+      },
+      "suite": {
+        "executed": 1,
+        "notRun": [],
+        "registered": 1,
+        "unchecked": 0
+      },
+      "assertions": [
+        {
+          "actual": "0",
+          "expected": "1",
+          "pass": false,
+          "signal": "q",
+          "site": "1:88",
+          "tick": 0
+        }
+      ],
+      "hostBoundQualifiedKnownConstantOutput": 0
+    },
+    {
+      "case": "05-unchecked-suite",
+      "lane": "rtl",
+      "exit": 3,
+      "status": "unchecked",
+      "projectInputs": {
+        "solution.json": "4e07bd7520b09737970decb0eb13610dbf40326cda89ba4c2b80f067f610736c",
+        "rtl/design.sv": "778f0375c19d835b22be9e774096fd64b01d5ad2e31a713d58fa0f68b4da590f",
+        "testbench/smoke.js": "8757c30f96b7ae2ac9e5993184ce30eb2f8003fc6557d9f137d1a2fc55f1da87"
+      },
+      "runnerChecks": {
+        "attempted": 1,
+        "failed": 0,
+        "nonConstant": 1,
+        "passed": 1
+      },
+      "suite": {
+        "executed": 2,
+        "notRun": [],
+        "registered": 2,
+        "unchecked": 1
+      },
+      "assertions": [
+        {
+          "actual": "0",
+          "expected": "0",
+          "pass": true,
+          "signal": "q",
+          "site": "1:72",
+          "tick": 0
+        }
+      ],
+      "hostBoundQualifiedKnownConstantOutput": 1
+    },
+    {
+      "case": "05-unchecked-suite",
+      "lane": "netlist",
+      "exit": 3,
+      "status": "unchecked",
+      "projectInputs": {
+        "solution.json": "4e07bd7520b09737970decb0eb13610dbf40326cda89ba4c2b80f067f610736c",
+        "rtl/design.sv": "778f0375c19d835b22be9e774096fd64b01d5ad2e31a713d58fa0f68b4da590f",
+        "testbench/smoke.js": "8757c30f96b7ae2ac9e5993184ce30eb2f8003fc6557d9f137d1a2fc55f1da87"
+      },
+      "runnerChecks": {
+        "attempted": 1,
+        "failed": 0,
+        "nonConstant": 1,
+        "passed": 1
+      },
+      "suite": {
+        "executed": 2,
+        "notRun": [],
+        "registered": 2,
+        "unchecked": 1
+      },
+      "assertions": [
+        {
+          "actual": "0",
+          "expected": "0",
+          "pass": true,
+          "signal": "q",
+          "site": "1:72",
+          "tick": 0
+        }
+      ],
+      "hostBoundQualifiedKnownConstantOutput": 1
+    }
+  ]
+}

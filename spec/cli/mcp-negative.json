@@ -1,6 +1,11 @@
 {
-  "diagnostic": "LOCAL_ROUTE_UNQUALIFIED:See --help for this Native qualification profile",
-  "qualification": "unchecked",
+  "diagnostics": [
+    {
+      "code": "CLI_SYNTAX",
+      "message": "Use tangramic --help for command contract v2",
+      "phase": "cli"
+    }
+  ],
   "schemaVersion": 1,
-  "status": "unchecked"
+  "status": "error"
 }

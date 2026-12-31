@@ -1,9 +1,14 @@
 # Release notes
 
-## Development preview evidence snapshot — 2026-12-31
+## Command contract v2 — local Windows development preview
 
-This documentation snapshot is scoped to version `0.1.0-native-local-qualification`, profile `phase-wave-testbench-closeout-local-windows-r1`, exact [artifact pin](../qualification/current/release-pin.json). It documents the Deno-free Windows x64 candidate and its actual small public-cohort replay. It is not a binary release announcement.
+Version `0.2.0-native-local-qualification`; profile `phase-cli-contract-v2-local-windows-r1`. [Exact artifact identity](../qualification/current/release-pin.json).
 
-Notable quality changes: strict per-case assertion adequacy (mixed checked and unchecked test suites cannot silently pass); consistent generated verification status and rejection behavior; strict ambiguous legacy TWV payload rejection; bounded protocol diagnostics. Native MCP stdio is not qualified; Linux and broader cross-platform qualification and physical signoff are not claimed.
+- Four canonical groups: run, project, list, auth; no old aliases.
+- Mutually exclusive modes and typed-request versus project routes; old spellings and ambiguous input reject.
+- Kebab-case CLI names; typed operation strings and existing engineering result protocol retained.
+- Same pinned engine, isolated JS runner, export helper and reference Liberty bytes as V1. Actual V1/V2 comparison and independent selected replay recorded in [qualification](../qualification/README.md). This is a local bounded preview and not a binary release or production-signoff announcement.
 
-Future versions must carry distinct artifact identities and refreshed public observations. Historical evidence remains versioned.
+## Command contract v1 — 2026-12-31
+
+Earlier `0.1.0-native-local-qualification` / `phase-wave-testbench-closeout-local-windows-r1` evidence is [archived unchanged](../qualification/historical/command-v1/README.md). Do not use its legacy command syntax with V2. Prior strict per-case adequacy, generated verification and TWV ambiguity controls remain meaningful historical observations, not a blanket qualification claim.

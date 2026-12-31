@@ -1,5 +1,6 @@
 {
   "cloud": "native-auth-sync-intent-evidence-preview",
+  "commandContractVersion": 2,
   "denoRequired": false,
   "formal": "typed-local-preview",
   "localProfile": "plain-ordered-rtl-known-constant-output-evidence-preview-v1",
@@ -9,7 +10,7 @@
     "exportHelper"
   ],
   "pdk": "explicit-local-project-selection-preview",
-  "preview": "phase-wave-testbench-closeout-local-windows-r1",
+  "preview": "phase-cli-contract-v2-local-windows-r1",
   "productionReady": false,
   "schemaVersion": 1,
   "sta": "bounded-pre-layout-local-preview",

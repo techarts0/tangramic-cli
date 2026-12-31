@@ -1,6 +1,7 @@
 {
+  "commandContractVersion": 2,
   "productionReady": false,
   "schemaVersion": 1,
   "status": "completed",
-  "toolVersion": "0.1.0-native-local-qualification"
+  "toolVersion": "0.2.0-native-local-qualification"
 }

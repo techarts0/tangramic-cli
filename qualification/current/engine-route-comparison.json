@@ -1,0 +1,778 @@
+[
+  {
+    "case": "typed-domain-cdc",
+    "newArgv": [
+      "run",
+      "domain-analysis",
+      "--request",
+      "domain-cdc.json"
+    ],
+    "oldExit": 3,
+    "newExit": 3,
+    "status": "unchecked",
+    "engineeringValuesEqual": true,
+    "comparisonSha256": "0eb800d73d16c609376d01a600dffb729eec3f54cdd46f3d80220ddaa4ececd8"
+  },
+  {
+    "case": "typed-domain-undriven",
+    "newArgv": [
+      "run",
+      "domain-analysis",
+      "--request",
+      "domain-undriven.json"
+    ],
+    "oldExit": 3,
+    "newExit": 3,
+    "status": "unchecked",
+    "engineeringValuesEqual": true,
+    "comparisonSha256": "70896c4246a42d7df4b6f720d32356523924fd9d72adc6970b08b5b11484d261"
+  },
+  {
+    "case": "typed-ppa-and",
+    "newArgv": [
+      "run",
+      "ppa",
+      "--request",
+      "ppa-and.json"
+    ],
+    "oldExit": 0,
+    "newExit": 0,
+    "status": "completed",
+    "engineeringValuesEqual": true,
+    "comparisonSha256": "27ace682bf5deb48c87f9291d8762b4f26bcc8228527eb570b3b3b7dde85f042"
+  },
+  {
+    "case": "typed-ppa-or-mutant",
+    "newArgv": [
+      "run",
+      "ppa",
+      "--request",
+      "ppa-or-mutant.json"
+    ],
+    "oldExit": 3,
+    "newExit": 3,
+    "status": "unchecked",
+    "engineeringValuesEqual": true,
+    "comparisonSha256": "dd67891bd469d1f37c9378db167b6e973292ad2a55bb9c4a0560d3c8fde0cdde"
+  },
+  {
+    "case": "typed-ppa-malformed",
+    "newArgv": [
+      "run",
+      "ppa",
+      "--request",
+      "ppa-malformed.json"
+    ],
+    "oldExit": 2,
+    "newExit": 2,
+    "status": "error",
+    "engineeringValuesEqual": true,
+    "comparisonSha256": "5de8e405886713916cdc08a6900d52f42a3ffc7809304f5c5a467d74f73d142d"
+  },
+  {
+    "case": "typed-synthesis-xor",
+    "newArgv": [
+      "run",
+      "synth",
+      "--request",
+      "synthesis-xor.json"
+    ],
+    "oldExit": 0,
+    "newExit": 0,
+    "status": "completed",
+    "engineeringValuesEqual": true,
+    "comparisonSha256": "bf0eea4e4e7cfd57ceac629ade264ab27773bcb504aef2b57fae324766d12a92"
+  },
+  {
+    "case": "typed-replay-xor",
+    "newArgv": [
+      "run",
+      "replay",
+      "--request",
+      "replay-xor.json"
+    ],
+    "oldExit": 0,
+    "newExit": 0,
+    "status": "passed",
+    "engineeringValuesEqual": true,
+    "comparisonSha256": "1ec3735889dff51f3ace5ca9ea317c6a5456e4cdeb24fa22da5d49e970fb7ba8"
+  },
+  {
+    "case": "typed-lint",
+    "newArgv": [
+      "run",
+      "lint",
+      "--request",
+      "lint.json"
+    ],
+    "oldExit": 3,
+    "newExit": 3,
+    "status": "unchecked",
+    "engineeringValuesEqual": true,
+    "comparisonSha256": "96da04ad2e37fc351212214959f0e187322e03dce9faa8a7f2c44587958926d3"
+  },
+  {
+    "case": "formal-assume-clock",
+    "newArgv": [
+      "run",
+      "bmc-assuming",
+      "--request",
+      "assume-clock.request.json"
+    ],
+    "oldExit": 2,
+    "newExit": 2,
+    "status": "error",
+    "engineeringValuesEqual": true,
+    "comparisonSha256": "4f427da78fe9d921fdfacebd5a2182f0d5bcb6385354749c525e2d51bb43a914"
+  },
+  {
+    "case": "formal-assume-limit",
+    "newArgv": [
+      "run",
+      "formal-cover-assuming",
+      "--request",
+      "assume-limit.request.json"
+    ],
+    "oldExit": 2,
+    "newExit": 2,
+    "status": "error",
+    "engineeringValuesEqual": true,
+    "comparisonSha256": "0c8fbf82fe77e5c29954181dff5c75afb0d9eb6ca4a483dd043c2664a2a7dedc"
+  },
+  {
+    "case": "formal-bmc-async-reset",
+    "newArgv": [
+      "run",
+      "bmc",
+      "--request",
+      "bmc-async-reset.request.json"
+    ],
+    "oldExit": 3,
+    "newExit": 3,
+    "status": "unchecked",
+    "engineeringValuesEqual": true,
+    "comparisonSha256": "025f10d365445a94b71b2cf9483c151d12a720adf180cadf942ddc70f03158da"
+  },
+  {
+    "case": "formal-bmc-depth17",
+    "newArgv": [
+      "run",
+      "bmc",
+      "--request",
+      "bmc-depth17.request.json"
+    ],
+    "oldExit": 3,
+    "newExit": 3,
+    "status": "unchecked",
+    "engineeringValuesEqual": true,
+    "comparisonSha256": "9c78f77acfe0b0f5a8f1ba6babdd0fce8a7c76cf70e1c606c267803f4d823abf"
+  },
+  {
+    "case": "formal-bmc-mutant-earliest",
+    "newArgv": [
+      "run",
+      "bmc",
+      "--request",
+      "bmc-mutant-earliest.request.json"
+    ],
+    "oldExit": 1,
+    "newExit": 1,
+    "status": "failed",
+    "engineeringValuesEqual": true,
+    "comparisonSha256": "907ec986ffe46a76324a8c8b8e45bee91d38862e5628e1b062c9cfb82940f750"
+  },
+  {
+    "case": "formal-bmc-mutant-short",
+    "newArgv": [
+      "run",
+      "bmc",
+      "--request",
+      "bmc-mutant-short.request.json"
+    ],
+    "oldExit": 0,
+    "newExit": 0,
+    "status": "completed",
+    "engineeringValuesEqual": true,
+    "comparisonSha256": "1d37951efe7af41ff9621f68f1878fec8679741322ee376519428dd90c8157c1"
+  },
+  {
+    "case": "formal-bmc-safe",
+    "newArgv": [
+      "run",
+      "bmc",
+      "--request",
+      "bmc-safe.request.json"
+    ],
+    "oldExit": 0,
+    "newExit": 0,
+    "status": "completed",
+    "engineeringValuesEqual": true,
+    "comparisonSha256": "7e153e366e10048eb28a66bd267ef77602db47ce548f9d34f1db9ba023b477fb"
+  },
+  {
+    "case": "formal-cec-demorgan",
+    "newArgv": [
+      "run",
+      "formal-equiv",
+      "--request",
+      "cec-demorgan.request.json"
+    ],
+    "oldExit": 0,
+    "newExit": 0,
+    "status": "passed",
+    "engineeringValuesEqual": true,
+    "comparisonSha256": "9142f2bbe9602292b7c517a3e43cdd88f262bc75203564dafe49fa404630708e"
+  },
+  {
+    "case": "formal-cec-mutant",
+    "newArgv": [
+      "run",
+      "formal-equiv",
+      "--request",
+      "cec-mutant.request.json"
+    ],
+    "oldExit": 1,
+    "newExit": 1,
+    "status": "failed",
+    "engineeringValuesEqual": true,
+    "comparisonSha256": "5c67d6633308d59d81b6931e18f44a9f6f7cfbe6ef37d28abc5154d5c2f22e08"
+  },
+  {
+    "case": "formal-cec-port-mismatch",
+    "newArgv": [
+      "run",
+      "formal-equiv",
+      "--request",
+      "cec-port-mismatch.request.json"
+    ],
+    "oldExit": 3,
+    "newExit": 3,
+    "status": "unchecked",
+    "engineeringValuesEqual": true,
+    "comparisonSha256": "727a2a366ec03e3fcc1bd825ef5cd600662582f9a7146f923bb2c6f7f680e27f"
+  },
+  {
+    "case": "formal-cec-state",
+    "newArgv": [
+      "run",
+      "formal-equiv",
+      "--request",
+      "cec-state.request.json"
+    ],
+    "oldExit": 3,
+    "newExit": 3,
+    "status": "unchecked",
+    "engineeringValuesEqual": true,
+    "comparisonSha256": "5930f54d2060888f7796f9127618ab90bc466b2aec69c16420919a7b1a6bb551"
+  },
+  {
+    "case": "formal-cec-x",
+    "newArgv": [
+      "run",
+      "formal-equiv",
+      "--request",
+      "cec-x.request.json"
+    ],
+    "oldExit": 3,
+    "newExit": 3,
+    "status": "unchecked",
+    "engineeringValuesEqual": true,
+    "comparisonSha256": "bdec0d9baccb304fd3f0c2f6bca3108ac822e88ea52e27463885ecd14c44857b"
+  },
+  {
+    "case": "formal-cover-earliest",
+    "newArgv": [
+      "run",
+      "formal-cover",
+      "--request",
+      "cover-earliest.request.json"
+    ],
+    "oldExit": 0,
+    "newExit": 0,
+    "status": "completed",
+    "engineeringValuesEqual": true,
+    "comparisonSha256": "f1913f0566844f8ddc15e3d2f55e494433d5b2fe3d58b1a632b38b54a9944e8d"
+  },
+  {
+    "case": "formal-cover-forbidden",
+    "newArgv": [
+      "run",
+      "formal-cover",
+      "--request",
+      "cover-forbidden.request.json"
+    ],
+    "oldExit": 0,
+    "newExit": 0,
+    "status": "completed",
+    "engineeringValuesEqual": true,
+    "comparisonSha256": "58b3cd4dc576b660144dd98d4d06b51974f057f1c3171d7e8932a17ac19219db"
+  },
+  {
+    "case": "formal-cover-original-sva",
+    "newArgv": [
+      "run",
+      "formal-cover",
+      "--request",
+      "cover-original-sva.request.json"
+    ],
+    "oldExit": 3,
+    "newExit": 3,
+    "status": "unchecked",
+    "engineeringValuesEqual": true,
+    "comparisonSha256": "dbd0ad1709d6c4773a4f6ab7298104d135dd172ce4b23aa895364abf56f10b09"
+  },
+  {
+    "case": "formal-cover-reset",
+    "newArgv": [
+      "run",
+      "formal-cover",
+      "--request",
+      "cover-reset.request.json"
+    ],
+    "oldExit": 0,
+    "newExit": 0,
+    "status": "completed",
+    "engineeringValuesEqual": true,
+    "comparisonSha256": "f48fa61c247f3a25f8e2b6599a771ee60ddf792c6f73bcc1363bd2154a432bdb"
+  },
+  {
+    "case": "formal-cover-short",
+    "newArgv": [
+      "run",
+      "formal-cover",
+      "--request",
+      "cover-short.request.json"
+    ],
+    "oldExit": 0,
+    "newExit": 0,
+    "status": "completed",
+    "engineeringValuesEqual": true,
+    "comparisonSha256": "f67a5694b1db8578635f912a95a3790f1bea1174ea564d164ec2ae8035007fb0"
+  },
+  {
+    "case": "formal-induction-k0",
+    "newArgv": [
+      "run",
+      "formal-induct",
+      "--request",
+      "induction-k0.request.json"
+    ],
+    "oldExit": 3,
+    "newExit": 3,
+    "status": "unchecked",
+    "engineeringValuesEqual": true,
+    "comparisonSha256": "d34e85f4109ea4ce26023885746e4ed8b63aef001e7618d325418c3cba882722"
+  },
+  {
+    "case": "formal-induction-k1",
+    "newArgv": [
+      "run",
+      "formal-induct",
+      "--request",
+      "induction-k1.request.json"
+    ],
+    "oldExit": 3,
+    "newExit": 3,
+    "status": "unchecked",
+    "engineeringValuesEqual": true,
+    "comparisonSha256": "333446f1a5f106873c3db9475c465c47085824c368a18a39971d6aad85c405e5"
+  },
+  {
+    "case": "formal-induction-k2",
+    "newArgv": [
+      "run",
+      "formal-induct",
+      "--request",
+      "induction-k2.request.json"
+    ],
+    "oldExit": 0,
+    "newExit": 0,
+    "status": "passed",
+    "engineeringValuesEqual": true,
+    "comparisonSha256": "176bbc32b4cbd500928537a9415a36dfb815d5ca06f15cc9a4b108c9964b85a4"
+  },
+  {
+    "case": "formal-induction-mutant",
+    "newArgv": [
+      "run",
+      "formal-induct",
+      "--request",
+      "induction-mutant.request.json"
+    ],
+    "oldExit": 1,
+    "newExit": 1,
+    "status": "failed",
+    "engineeringValuesEqual": true,
+    "comparisonSha256": "b358c576b36753297c47ac8061b8934a449c65275e1f8f25f7de9df4d3b5f62d"
+  },
+  {
+    "case": "formal-induction-original-sva",
+    "newArgv": [
+      "run",
+      "formal-induct",
+      "--request",
+      "induction-original-sva.request.json"
+    ],
+    "oldExit": 3,
+    "newExit": 3,
+    "status": "unchecked",
+    "engineeringValuesEqual": true,
+    "comparisonSha256": "77f7746a67b07259d4ca628a3afa0c4a856101388e61b9a2ba131eafb338e2b3"
+  },
+  {
+    "case": "formal-induction-unknown-field",
+    "newArgv": [
+      "run",
+      "formal-induct",
+      "--request",
+      "induction-unknown-field.request.json"
+    ],
+    "oldExit": 2,
+    "newExit": 2,
+    "status": "error",
+    "engineeringValuesEqual": true,
+    "comparisonSha256": "73836bb86087f3e1341f66926cdd025fcf7d22e47474c11694e558d2a27ecd8a"
+  },
+  {
+    "case": "formal-induction-version2",
+    "newArgv": [
+      "run",
+      "formal-induct",
+      "--request",
+      "induction-version2.request.json"
+    ],
+    "oldExit": 2,
+    "newExit": 2,
+    "status": "error",
+    "engineeringValuesEqual": true,
+    "comparisonSha256": "e86de49e25a3d2666e58a43a8ba45df847c85cbd787c42d55d2ea9ca65cc073a"
+  },
+  {
+    "case": "formal-river-earlier-cover",
+    "newArgv": [
+      "run",
+      "formal-cover-assuming",
+      "--request",
+      "river-earlier-cover.request.json"
+    ],
+    "oldExit": 0,
+    "newExit": 0,
+    "status": "completed",
+    "engineeringValuesEqual": true,
+    "comparisonSha256": "79133a3ca2368b5751e014908235fe58b10a9011f668cf1a71b9266b816b17a2"
+  },
+  {
+    "case": "formal-river-earlier-failure",
+    "newArgv": [
+      "run",
+      "bmc-assuming",
+      "--request",
+      "river-earlier-failure.request.json"
+    ],
+    "oldExit": 1,
+    "newExit": 1,
+    "status": "failed",
+    "engineeringValuesEqual": true,
+    "comparisonSha256": "eefb809d1fcb0f879e85931735f0198ad925c104075adbb6350708dea6e23796"
+  },
+  {
+    "case": "formal-river-frame0-conflict",
+    "newArgv": [
+      "run",
+      "formal-cover-assuming",
+      "--request",
+      "river-frame0-conflict.request.json"
+    ],
+    "oldExit": 3,
+    "newExit": 3,
+    "status": "unchecked",
+    "engineeringValuesEqual": true,
+    "comparisonSha256": "c43da6f52363ca3ec2d320228c76702ddf6bea63dc9cd5f1285a94648db1c64c"
+  },
+  {
+    "case": "formal-river-infeasible",
+    "newArgv": [
+      "run",
+      "formal-cover-assuming",
+      "--request",
+      "river-infeasible.request.json"
+    ],
+    "oldExit": 3,
+    "newExit": 3,
+    "status": "unchecked",
+    "engineeringValuesEqual": true,
+    "comparisonSha256": "9a36f517b9bd47f7a841c951aa959d5707934155bc596a8e8e49404a2cb755b6"
+  },
+  {
+    "case": "formal-river-route-cover",
+    "newArgv": [
+      "run",
+      "formal-cover-assuming",
+      "--request",
+      "river-route-cover.request.json"
+    ],
+    "oldExit": 0,
+    "newExit": 0,
+    "status": "completed",
+    "engineeringValuesEqual": true,
+    "comparisonSha256": "a4833c05f42c58204e836a515691afe09f71920ec21199f986bd6006c5b5777d"
+  },
+  {
+    "case": "formal-river-route-safe",
+    "newArgv": [
+      "run",
+      "bmc-assuming",
+      "--request",
+      "river-route-safe.request.json"
+    ],
+    "oldExit": 0,
+    "newExit": 0,
+    "status": "completed",
+    "engineeringValuesEqual": true,
+    "comparisonSha256": "7f2676acfc2f98e5c176faf9ebbadf00e28b788b830eeabb852e3762c63fd2df"
+  },
+  {
+    "case": "formal-river-short",
+    "newArgv": [
+      "run",
+      "formal-cover-assuming",
+      "--request",
+      "river-short.request.json"
+    ],
+    "oldExit": 0,
+    "newExit": 0,
+    "status": "completed",
+    "engineeringValuesEqual": true,
+    "comparisonSha256": "6fa0e4621fd8fcadf10fd00f5f773cc1ca60dd41f95087b26093d1647637c057"
+  },
+  {
+    "case": "pdk-unselected",
+    "newArgv": [
+      "project",
+      "pdk",
+      "--status"
+    ],
+    "oldExit": 3,
+    "newExit": 3,
+    "status": "unchecked",
+    "engineeringValuesEqual": true,
+    "comparisonSha256": "02e74d8a8c0f01af2c6484dc1b29c9efe9b7eabd816043f1a49a5a49525b7ff2"
+  },
+  {
+    "case": "pdk-inspect",
+    "newArgv": [
+      "project",
+      "pdk",
+      "--inspect",
+      "--lib",
+      "pdk/synthetic.lib"
+    ],
+    "oldExit": 0,
+    "newExit": 0,
+    "status": "completed",
+    "engineeringValuesEqual": true,
+    "comparisonSha256": "5d9ca7978a640f8e9b14dcd594f5ff466a7cbebe7e5744a3c7cd5ca6e0b879f8"
+  },
+  {
+    "case": "pdk-select",
+    "newArgv": [
+      "project",
+      "pdk",
+      "--select",
+      "--reference",
+      "nangate45"
+    ],
+    "oldExit": 0,
+    "newExit": 0,
+    "status": "completed",
+    "engineeringValuesEqual": true,
+    "comparisonSha256": "8398fa25a3321b7515996ea19ec787a99e8b10be4f9d8dd32b4d64ba528febab"
+  },
+  {
+    "case": "pdk-status",
+    "newArgv": [
+      "project",
+      "pdk",
+      "--status"
+    ],
+    "oldExit": 0,
+    "newExit": 0,
+    "status": "completed",
+    "engineeringValuesEqual": true,
+    "comparisonSha256": "962b96f95ffd0db1e1992948ee989af6b7ade746c3412e4159084bfca4a13985"
+  },
+  {
+    "case": "run-all",
+    "newArgv": [
+      "run",
+      "all",
+      "--solution",
+      ".",
+      "--tb",
+      "smoke",
+      "--flow",
+      "netlist",
+      "--out",
+      "run.zip"
+    ],
+    "oldExit": 0,
+    "newExit": 0,
+    "status": "passed",
+    "engineeringValuesEqual": true,
+    "comparisonSha256": "00cf0b14b86c81e7bb186542353a8e6f6c50cc3274822c09057197abe9aa4acc"
+  },
+  {
+    "case": "sta-map",
+    "newArgv": [
+      "run",
+      "sta",
+      "--map",
+      "--netlist",
+      "generic.json",
+      "--top",
+      "handoff_and",
+      "--out",
+      "mapped.json"
+    ],
+    "oldExit": 0,
+    "newExit": 0,
+    "status": "completed",
+    "engineeringValuesEqual": true,
+    "comparisonSha256": "6255af814f3b8270f85ca9ed20353babec4f7ed7566ba1988a6c0b32a9916881"
+  },
+  {
+    "case": "sta-analyze",
+    "newArgv": [
+      "run",
+      "sta",
+      "--analyze",
+      "--netlist",
+      "mapped.json",
+      "--top",
+      "handoff_and",
+      "--sdc",
+      "constraints/timing.sdc",
+      "--out",
+      "sta.json"
+    ],
+    "oldExit": 0,
+    "newExit": 0,
+    "status": "completed",
+    "engineeringValuesEqual": true,
+    "comparisonSha256": "6e79a76faa6ff3aeb0cb76316d5da7f7795b6af09b90975b5bb6f86b3ce2b7cd"
+  },
+  {
+    "case": "pdk-check",
+    "newArgv": [
+      "project",
+      "pdk",
+      "--check",
+      "--report",
+      "sta.json"
+    ],
+    "oldExit": 0,
+    "newExit": 0,
+    "status": "completed",
+    "engineeringValuesEqual": true,
+    "comparisonSha256": "ce67037ebc56e35f977afa54a9679ae77967a05a9c5ea9cc89f2b9bd70de3fae"
+  },
+  {
+    "case": "handoff-check",
+    "newArgv": [
+      "run",
+      "handoff",
+      "--check",
+      "--report",
+      "base.json"
+    ],
+    "oldExit": 3,
+    "newExit": 3,
+    "status": "unchecked",
+    "engineeringValuesEqual": true,
+    "comparisonSha256": "37f056e60585b16b1cd25db0c32b2e4ccc7fc7f27b6988b0cac30de1143d554e"
+  },
+  {
+    "case": "handoff-timing",
+    "newArgv": [
+      "run",
+      "handoff",
+      "--timing",
+      "--report",
+      "base.json",
+      "--netlist",
+      "generic.json",
+      "--sdc",
+      "constraints/timing.sdc",
+      "--sta-report-out",
+      "handoff-sta.json",
+      "--out",
+      "timing.json"
+    ],
+    "oldExit": 0,
+    "newExit": 0,
+    "status": "completed",
+    "engineeringValuesEqual": true,
+    "comparisonSha256": "c0b470486d169200dff9b101e3215ce3070d5c694c0562df0ca24602c53b0c33"
+  },
+  {
+    "case": "handoff-formal",
+    "newArgv": [
+      "run",
+      "handoff",
+      "--formal",
+      "--report",
+      "timing.json",
+      "--request",
+      "formal/proof.json",
+      "--formal-report-out",
+      "formal-result.json",
+      "--out",
+      "formal.json"
+    ],
+    "oldExit": 0,
+    "newExit": 0,
+    "status": "completed",
+    "engineeringValuesEqual": true,
+    "comparisonSha256": "c0b470486d169200dff9b101e3215ce3070d5c694c0562df0ca24602c53b0c33"
+  },
+  {
+    "case": "handoff-external",
+    "newArgv": [
+      "run",
+      "handoff",
+      "--external-log",
+      "--report",
+      "formal.json",
+      "--delivery-dir",
+      "delivery",
+      "--kind",
+      "sv",
+      "--log",
+      "sv.log",
+      "--exit-code",
+      "0",
+      "--out",
+      "external.json"
+    ],
+    "oldExit": 3,
+    "newExit": 3,
+    "status": "unchecked",
+    "engineeringValuesEqual": true,
+    "comparisonSha256": "d3464e254085b6bbc3dd5033fcc1fca6ce988996dfdd41e68cd5d8b8152c07ea"
+  },
+  {
+    "case": "handoff-final-check",
+    "newArgv": [
+      "run",
+      "handoff",
+      "--check",
+      "--report",
+      "external.json"
+    ],
+    "oldExit": 3,
+    "newExit": 3,
+    "status": "unchecked",
+    "engineeringValuesEqual": true,
+    "comparisonSha256": "200f078b4aa8c2f883a100fd02d4aec82413c06c8ee7017caa708e1ceca02546"
+  }
+]

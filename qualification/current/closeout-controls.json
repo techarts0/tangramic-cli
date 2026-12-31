@@ -1,10 +1,29 @@
 {
-  "scope": "prior selected closeout of the same exact Windows Native candidate; compact retained observations, no raw customer inputs",
-  "profile": "phase-wave-testbench-closeout-local-windows-r1",
-  "originalReceiptSha256": "0baaf896719005f7985b99b553d2e2d86c8b1401c6ab537b9d003056b92fa079",
+  "profile": "phase-cli-contract-v2-local-windows-r1",
+  "manifest": {
+    "schemaVersion": 1,
+    "profile": "phase-cli-contract-v2-local-windows-r1",
+    "engine": {
+      "file": "chipgate-engine.exe",
+      "sha256": "abfb1a53430ab40e3ff8b93d2d1982e0ab0a73722ca29fa6a4ed7da1e6b640c3",
+      "bytes": 6594048,
+      "role": "unified"
+    },
+    "executionHelper": {
+      "file": "tangramic-project-worker-wave-r1.exe",
+      "sha256": "dfc62caf6ef27a0216fc32c9802ab5aa228134777ff7a9da8d67b3ce2fa666b5",
+      "bytes": 16844800
+    },
+    "exportHelper": {
+      "file": "verification-delivery-guest-qualification-r6.exe",
+      "sha256": "35ae281ed8b863b470edff79678d3bed61844d51d9b4f17ebbea78465c58d318",
+      "bytes": 12935168
+    }
+  },
   "cases": {
     "qualificationInfo": {
       "cloud": "native-auth-sync-intent-evidence-preview",
+      "commandContractVersion": 2,
       "denoRequired": false,
       "formal": "typed-local-preview",
       "localProfile": "plain-ordered-rtl-known-constant-output-evidence-preview-v1",
@@ -14,7 +33,7 @@
         "exportHelper"
       ],
       "pdk": "explicit-local-project-selection-preview",
-      "preview": "phase-wave-testbench-closeout-local-windows-r1",
+      "preview": "phase-cli-contract-v2-local-windows-r1",
       "productionReady": false,
       "schemaVersion": 1,
       "sta": "bounded-pre-layout-local-preview",
@@ -306,7 +325,7 @@
       "exit": 0,
       "status": "passed",
       "handoffStatus": "not-ready",
-      "zipSha256": "7d4afe5cbf0d1c975a415c9b5f57a04c3d4c3daaa309055a9c83bba8461d372b"
+      "zipSha256": "e6f27d5afbb44a29c0460d09377e6bb60296bf99622f2fd87b2594004c5d374c"
     }
   }
 }

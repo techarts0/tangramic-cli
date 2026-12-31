@@ -1,23 +1,23 @@
 {
-  "scope": "Windows x64 local development preview, not distributed here or production qualified",
-  "toolVersion": "0.1.0-native-local-qualification",
-  "profile": "phase-wave-testbench-closeout-local-windows-r1",
-  "archiveName": "tangramic-0.1.0-wave-testbench-closeout-preview-win-x64.zip",
-  "archiveSha256": "ef59ff9742a416ef10c922a7cb3afea5c82c7c54c27adf2c8f8b216d2f484bd5",
-  "archiveBytes": 20233372,
-  "unpackedBytes": 65935957,
+  "scope": "bounded local Windows x64 command v2 qualification; no production readiness or publication",
+  "toolVersion": "0.2.0-native-local-qualification",
+  "profile": "phase-cli-contract-v2-local-windows-r1",
+  "archiveName": "tangramic-0.2.0-command-v2-preview-win-x64.zip",
+  "archiveSha256": "1e5bb83b20e22fddae8ddae2f56fa3a603d44282747d0dac761400b1d6f5fde0",
+  "archiveBytes": 19623632,
+  "unpackedBytes": 65952361,
   "packageFiles": {
     "chipgate-engine.exe": {
       "bytes": 6594048,
       "sha256": "abfb1a53430ab40e3ff8b93d2d1982e0ab0a73722ca29fa6a4ed7da1e6b640c3"
     },
     "PREVIEW-PIN.json": {
-      "bytes": 2206,
-      "sha256": "fe463e16e8198486f6aabec509d30c39a2de9efeb27a80577bac1a4be379ee56"
+      "bytes": 2397,
+      "sha256": "82ea4dbcb1249e76b6e435fa5ffacbcdda6f475e9c80f40db15dd3633a42129b"
     },
     "README-preview.txt": {
-      "bytes": 635,
-      "sha256": "4769e8d462e64896fd410f553bb56b3f7f01c1e35bd7b60bf4e08d845c075c88"
+      "bytes": 472,
+      "sha256": "a893efdf712e3e37c05ee7ddad489b18e06fd839684dbe3a42d74bdd98408bde"
     },
     "reference-asap7-invbuf.lib": {
       "bytes": 309886,
@@ -36,16 +36,16 @@
       "sha256": "ec0e1067a35c8bf20b11e58d1e8ac53326067e4dac84a125cc1b917a3518d0d9"
     },
     "tangramic-package.json": {
-      "bytes": 645,
-      "sha256": "a6b277ca52763db1d4d84311e76faa9fce71aed6398411a84373a52f90d72ab1"
+      "bytes": 637,
+      "sha256": "4e02da87111310d019122bc8b4f8728b83fd8ade44ef8ff1b4f319f99da7c506"
     },
     "tangramic-project-worker-wave-r1.exe": {
       "bytes": 16844800,
       "sha256": "dfc62caf6ef27a0216fc32c9802ab5aa228134777ff7a9da8d67b3ce2fa666b5"
     },
     "tangramic.exe": {
-      "bytes": 8243712,
-      "sha256": "d4523c854f191c4c4f699c15b62521c7b1639cb7736a11690e949868c8b1603e"
+      "bytes": 8260096,
+      "sha256": "15cd17b55ac176c67ad3c5614332d75188fb5134633308b22b77bc2d151043aa"
     },
     "verification-delivery-guest-qualification-r6.exe": {
       "bytes": 12935168,
@@ -53,5 +53,6 @@
     }
   },
   "denoRequired": false,
-  "productionReady": false
+  "productionReady": false,
+  "commandContractVersion": 2
 }

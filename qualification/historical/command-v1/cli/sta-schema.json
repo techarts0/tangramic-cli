@@ -1,0 +1,82 @@
+{
+  "command": "agent",
+  "schema": {
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "description": "Observed model results only. Non-signoff. A failed result can coexist with incomplete coverage. Report digest binds exact local snapshot; no independent qualification claim.",
+    "properties": {
+      "analysisStatus": {
+        "enum": [
+          "complete",
+          "incomplete",
+          "unsupported",
+          "error"
+        ]
+      },
+      "command": {
+        "const": "sta"
+      },
+      "denoRequired": {
+        "const": false
+      },
+      "hasKnownViolations": {
+        "type": "boolean"
+      },
+      "hasPotentialBoundRisk": {
+        "type": [
+          "boolean",
+          "null"
+        ]
+      },
+      "productionReady": {
+        "const": false
+      },
+      "qualification": {
+        "const": "unchecked"
+      },
+      "report": {
+        "required": [
+          "path",
+          "bytes",
+          "sha256"
+        ],
+        "type": "object"
+      },
+      "riskSummary": {
+        "description": "Compact diagnostic-only observed witness/coverage/interval-bound/electrical grouping. Does not alter handoff eligibility.",
+        "type": "object"
+      },
+      "schemaVersion": {
+        "const": 1
+      },
+      "signoffEligible": {
+        "const": false
+      },
+      "status": {
+        "enum": [
+          "completed",
+          "failed",
+          "unchecked"
+        ]
+      },
+      "task": {
+        "enum": [
+          "map",
+          "analyze"
+        ]
+      }
+    },
+    "required": [
+      "schemaVersion",
+      "command",
+      "task",
+      "status",
+      "qualification",
+      "productionReady",
+      "denoRequired"
+    ],
+    "title": "Tangramic pre-layout STA preview envelope",
+    "type": "object"
+  },
+  "schemaVersion": 1,
+  "status": "completed"
+}

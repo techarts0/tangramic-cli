@@ -1,0 +1,68 @@
+{
+  "backend": "chipgate-native",
+  "command": "chipgate",
+  "nativeResult": {
+    "backend": "chipgate-native",
+    "behavioralInit": {
+      "default": "legacy-physical",
+      "developmentOnly": true,
+      "operations": [
+        "replay",
+        "rtl-session-init"
+      ],
+      "strictProfile": "strict-static-zero-fill-v1"
+    },
+    "core": "tangramic-rust-frontend",
+    "coreApiVersion": 1,
+    "coreVersion": "0.1.0",
+    "facade": {
+      "analysisScope": "partial",
+      "formalEnabled": true,
+      "formalTimeout": "host process deadline required",
+      "gateNetlistPin": "expectedNetlistSha256-v1",
+      "name": "chipgate-native",
+      "version": "0.1.0"
+    },
+    "limits": {
+      "replaySteps": 1024,
+      "requestBytes": 16777216
+    },
+    "operations": [
+      "capabilities",
+      "synthesize",
+      "replay",
+      "lint",
+      "domainAnalysis",
+      "estimatePpa",
+      "formalEquiv",
+      "bmc",
+      "formalCover",
+      "formalInduct",
+      "bmcAssuming",
+      "formalCoverAssuming"
+    ],
+    "protocolVersion": 1,
+    "session": {
+      "argument": "--session",
+      "engines": [
+        "rtl",
+        "gates"
+      ],
+      "framing": "json-lines",
+      "operations": [
+        "init",
+        "applyBatch",
+        "sample",
+        "close"
+      ],
+      "protocolVersion": 1
+    },
+    "target": "x86_64-windows"
+  },
+  "nativeStatus": "capabilities",
+  "operation": "capabilities",
+  "requestSha256": "da7bcf0f1f3d09dc61f2a5ca8fa2222ccab796ca8b13de9318fe1fed787f648d",
+  "schemaVersion": 1,
+  "status": "completed",
+  "task": "capabilities"
+}

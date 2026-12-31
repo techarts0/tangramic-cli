@@ -1,0 +1,105 @@
+{
+  "scope": "prior public V1 receipts and actual normalized CLI snapshots, byte-for-byte preserved",
+  "files": [
+    {
+      "path": "cli/agent-list.json",
+      "bytes": 10352,
+      "sha256": "d1e75fa00136b0c9f5e0107513bbf357c617411d70cf390fe826f54f2dbaa8df"
+    },
+    {
+      "path": "cli/capabilities.json",
+      "bytes": 1598,
+      "sha256": "bacda67a16ae4d79cc5cf579ed4d58d2daef0da7137d6b59cdf955808cdfd5d2"
+    },
+    {
+      "path": "cli/component-schema.json",
+      "bytes": 5721,
+      "sha256": "161079653e877ed1d05c66fa35a743ca34c0423fa50e2d641d5a0e7a93802db6"
+    },
+    {
+      "path": "cli/help.txt",
+      "bytes": 6459,
+      "sha256": "106eaec203e986a96545b08f62d2dd9e965ecad13e5c558cfd5e039102855338"
+    },
+    {
+      "path": "cli/manifest-schema.json",
+      "bytes": 11738,
+      "sha256": "004758df8ec827091017d52be74aa3f1e0ad65aea6d0095e86f4391e3d0fc1aa"
+    },
+    {
+      "path": "cli/mcp-negative.json",
+      "bytes": 174,
+      "sha256": "67392bdd06140e8c9ce10c68411944134f462bbf9eafc9393965a382da631215"
+    },
+    {
+      "path": "cli/pdk-schema.json",
+      "bytes": 1662,
+      "sha256": "0f00e5790297ad8970fb43c936147b292767996271b38503498929a426c181b0"
+    },
+    {
+      "path": "cli/qualification-info.json",
+      "bytes": 554,
+      "sha256": "4eae2d2ce1eeee2eb1e113ccc0498642f6cc710f730ae2c5955b1e94efb1160f"
+    },
+    {
+      "path": "cli/quality-schema.json",
+      "bytes": 3641,
+      "sha256": "e4fe5f158b1ad04f1d57ee449eaa79a065a3c3d9c3bdc714878018830c9dae29"
+    },
+    {
+      "path": "cli/report-schema.json",
+      "bytes": 4721,
+      "sha256": "69b182db874a26da18172815abe3182e66e6b7071f7a7238f8528e5402a50313"
+    },
+    {
+      "path": "cli/sta-schema.json",
+      "bytes": 1841,
+      "sha256": "901ce2db3e91bb11eeaa47773d89407c0334fbf58bcbcb251703a99735acd846"
+    },
+    {
+      "path": "cli/version.json",
+      "bytes": 131,
+      "sha256": "03bf3d2515263999f112efc700cc3d0f4e1b38a5e8151ab35778abf4987c861b"
+    },
+    {
+      "path": "closeout-controls.json",
+      "bytes": 9066,
+      "sha256": "8565a0a592a84c4f8595abe1e827493c1bb60e512a9ddd68e50163dae9378e5f"
+    },
+    {
+      "path": "command-replay.json",
+      "bytes": 12032,
+      "sha256": "73309bf45609fde2dd19abeb29c7e918e56f757b0889e79b169f091e17d8aa6c"
+    },
+    {
+      "path": "dsl-observations.json",
+      "bytes": 13407,
+      "sha256": "59b54f8fe9bccc8a02b78208b627fc9e6b3cad77073afb373daf58a89fe2d0a3"
+    },
+    {
+      "path": "icarus-oracle.json",
+      "bytes": 718,
+      "sha256": "51c934bb2879fccd58b4bd1b2300374c8203e7e06a822a81fd2bfa2b18534070"
+    },
+    {
+      "path": "release-pin.json",
+      "bytes": 2137,
+      "sha256": "82dc343b47743eb8c164c990016bc900bfd63251225029fa106aa70ed49197d3"
+    },
+    {
+      "path": "twv-cross-runtime-controls.json",
+      "bytes": 2264,
+      "sha256": "066e71248d2ab8635398967834179d5be8dedd50951e4bf6a19c12cadd71468a"
+    },
+    {
+      "path": "twv-observations.json",
+      "bytes": 2406,
+      "sha256": "6a7891715b9cf87deff7faf5afba81ebf2bf835b69624947b8281576234bbd95"
+    },
+    {
+      "path": "uvm-trace-controls.json",
+      "bytes": 2609,
+      "sha256": "46dd199f6e4f2d27ec173e5de33eb45a04822a0fd265b6e4e7f585a38f26e0b0"
+    }
+  ]
+}

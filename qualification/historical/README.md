@@ -22,3 +22,5 @@ JS-DSL vs self-checking SV: one of three valid DSL submissions passed the clean 
 TWV structured analysis against cycle-state CSV on three matched AXI-Lite protocol diagnosis scenarios: exact supported protocol diagnoses 3/3 vs 2/3; total model tokens 39,297 vs 57,788 (~32% reduction). A fourth unmatched call is excluded from the paired comparison; the sample is not population-level evidence. Protocol observations do not establish data-scoreboard correctness or RTL root cause.
 
 Historical source-report integrity anchors (not public raw reproduction): [evidence index](evidence-index.json).
+
+[Exact frozen command-contract v1 receipts and CLI snapshots](command-v1/README.md).

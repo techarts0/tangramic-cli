@@ -1,0 +1,312 @@
+{
+  "scope": "prior selected closeout of the same exact Windows Native candidate; compact retained observations, no raw customer inputs",
+  "profile": "phase-wave-testbench-closeout-local-windows-r1",
+  "originalReceiptSha256": "0baaf896719005f7985b99b553d2e2d86c8b1401c6ab537b9d003056b92fa079",
+  "cases": {
+    "qualificationInfo": {
+      "cloud": "native-auth-sync-intent-evidence-preview",
+      "denoRequired": false,
+      "formal": "typed-local-preview",
+      "localProfile": "plain-ordered-rtl-known-constant-output-evidence-preview-v1",
+      "packageRoles": [
+        "engine",
+        "executionHelper",
+        "exportHelper"
+      ],
+      "pdk": "explicit-local-project-selection-preview",
+      "preview": "phase-wave-testbench-closeout-local-windows-r1",
+      "productionReady": false,
+      "schemaVersion": 1,
+      "sta": "bounded-pre-layout-local-preview",
+      "status": "completed",
+      "twv": "local-observation-preview"
+    },
+    "zero": {
+      "runExit": 3,
+      "status": "unchecked",
+      "workerSha256": "dfc62caf6ef27a0216fc32c9802ab5aa228134777ff7a9da8d67b3ce2fa666b5",
+      "suite": {
+        "executed": 1,
+        "notRun": [],
+        "registered": 1,
+        "unchecked": 1
+      },
+      "tests": [
+        {
+          "adequacy": "unchecked",
+          "checks": {
+            "attempted": 0,
+            "failed": 0,
+            "nonConstant": 0,
+            "passed": 0
+          },
+          "name": "empty",
+          "outcome": "completed",
+          "pass": true
+        }
+      ],
+      "hostBoundKnown": 0,
+      "fuel": 405988026,
+      "checkExit": 0,
+      "checkStatus": "passed",
+      "generatedExit": 0,
+      "zipSha256": "3a5868c64b9da8e7e5a5eb472e6e2b1c16aa609f7662ee333125451d9b402368",
+      "svExit": 1,
+      "svOutputSha256": "c0180dbf1729dc409a456305e7939af5253d16931073bac4572584f327aafb81"
+    },
+    "constant": {
+      "runExit": 3,
+      "status": "unchecked",
+      "workerSha256": "dfc62caf6ef27a0216fc32c9802ab5aa228134777ff7a9da8d67b3ce2fa666b5",
+      "suite": {
+        "executed": 1,
+        "notRun": [],
+        "registered": 1,
+        "unchecked": 1
+      },
+      "tests": [
+        {
+          "adequacy": "unchecked",
+          "checks": {
+            "attempted": 1,
+            "failed": 0,
+            "nonConstant": 0,
+            "passed": 1
+          },
+          "name": "constant",
+          "outcome": "completed",
+          "pass": true
+        }
+      ],
+      "hostBoundKnown": 0,
+      "fuel": 404306230,
+      "checkExit": 0,
+      "checkStatus": "passed",
+      "generatedExit": 0,
+      "zipSha256": "13737a79f1e53f38ddc9a83998141c0547c954ee07ff13367ba8a440043b16e9",
+      "svExit": 1,
+      "svOutputSha256": "69b5145c315b1b7afe4693f21c192e656e88b6aa59f208738510429185ef834a"
+    },
+    "mixed": {
+      "runExit": 3,
+      "status": "unchecked",
+      "workerSha256": "dfc62caf6ef27a0216fc32c9802ab5aa228134777ff7a9da8d67b3ce2fa666b5",
+      "suite": {
+        "executed": 2,
+        "notRun": [],
+        "registered": 2,
+        "unchecked": 1
+      },
+      "tests": [
+        {
+          "adequacy": "checks-executed",
+          "checks": {
+            "attempted": 1,
+            "failed": 0,
+            "nonConstant": 1,
+            "passed": 1
+          },
+          "name": "checked",
+          "outcome": "completed",
+          "pass": true
+        },
+        {
+          "adequacy": "unchecked",
+          "checks": {
+            "attempted": 0,
+            "failed": 0,
+            "nonConstant": 0,
+            "passed": 0
+          },
+          "name": "empty",
+          "outcome": "completed",
+          "pass": true
+        }
+      ],
+      "hostBoundKnown": 1,
+      "fuel": 419616662,
+      "checkExit": 0,
+      "checkStatus": "passed",
+      "generatedExit": 0,
+      "zipSha256": "571cde27f56df6696afb35ba7632c7a34a970bd45878c2a59871171ca9fa961b",
+      "svExit": 1,
+      "svOutputSha256": "a9060bf4096c3a80513a85f5a2ab05cb85d349ddf93f7b57fc87b1152fc61f42"
+    },
+    "unsafe": {
+      "runExit": 3,
+      "status": "unchecked",
+      "workerSha256": "dfc62caf6ef27a0216fc32c9802ab5aa228134777ff7a9da8d67b3ce2fa666b5",
+      "suite": {
+        "executed": 1,
+        "notRun": [],
+        "registered": 1,
+        "unchecked": 0
+      },
+      "tests": [
+        {
+          "adequacy": "unchecked",
+          "checks": {
+            "attempted": 0,
+            "failed": 0,
+            "nonConstant": 0,
+            "passed": 0
+          },
+          "error": "Unsafe numeric result; use bounded integers",
+          "failTime": 0,
+          "name": "numeric",
+          "outcome": "execution-error",
+          "pass": false
+        }
+      ],
+      "hostBoundKnown": 0,
+      "fuel": 415466236,
+      "checkExit": 0,
+      "checkStatus": "passed",
+      "generatedExit": 0,
+      "zipSha256": "fa6fde7d1804689eef5aaed4fe399df53eaf74f13a80df913909c5aefb20dd72",
+      "svExit": 1,
+      "svOutputSha256": "c3487aad341bf4242b9871b4710e71948b28335ba4396fe8748b6557b27393d7"
+    },
+    "wait": {
+      "runExit": 0,
+      "status": "passed",
+      "workerSha256": "dfc62caf6ef27a0216fc32c9802ab5aa228134777ff7a9da8d67b3ce2fa666b5",
+      "suite": {
+        "executed": 1,
+        "notRun": [],
+        "registered": 1,
+        "unchecked": 0
+      },
+      "tests": [
+        {
+          "adequacy": "checks-executed",
+          "checks": {
+            "attempted": 1,
+            "failed": 0,
+            "nonConstant": 1,
+            "passed": 1
+          },
+          "name": "wait",
+          "outcome": "completed",
+          "pass": true
+        }
+      ],
+      "hostBoundKnown": 1,
+      "fuel": 429736976,
+      "checkExit": 0,
+      "checkStatus": "passed",
+      "generatedExit": 0,
+      "zipSha256": "aab3648e6c6d031a2f6ffe267e629eca314501b5398e7fba0b21736897e5b8df",
+      "svExit": 0,
+      "svOutputSha256": "b6a58341d872a94907957febec16d176426b1b68b469a41141248747403e38a3"
+    },
+    "clock": {
+      "runExit": 3,
+      "status": "unchecked",
+      "workerSha256": "dfc62caf6ef27a0216fc32c9802ab5aa228134777ff7a9da8d67b3ce2fa666b5",
+      "diagnostic": "DSL_COMPILE_REJECTED:guest rejected status=1: Error: Manual drive conflicts with background stimulus: clk",
+      "checkExit": 3,
+      "checkStatus": "unchecked"
+    },
+    "positive": {
+      "runExit": 0,
+      "status": "passed",
+      "workerSha256": "dfc62caf6ef27a0216fc32c9802ab5aa228134777ff7a9da8d67b3ce2fa666b5",
+      "suite": {
+        "executed": 1,
+        "notRun": [],
+        "registered": 1,
+        "unchecked": 0
+      },
+      "tests": [
+        {
+          "adequacy": "checks-executed",
+          "checks": {
+            "attempted": 1,
+            "failed": 0,
+            "nonConstant": 1,
+            "passed": 1
+          },
+          "name": "positive",
+          "outcome": "completed",
+          "pass": true
+        }
+      ],
+      "hostBoundKnown": 1,
+      "fuel": 412044589,
+      "checkExit": 0,
+      "checkStatus": "passed",
+      "generatedExit": 0,
+      "zipSha256": "91fc0703848fec01b0af3cdad3b22040ebbf69923b6162a95608063947ff50d7",
+      "svExit": 0,
+      "svOutputSha256": "c98a5425ee98ef125c6613c56b4a195142f651179c9d45da2a4b7cf4bb289fbd"
+    },
+    "failure": {
+      "runExit": 1,
+      "status": "failed",
+      "workerSha256": "dfc62caf6ef27a0216fc32c9802ab5aa228134777ff7a9da8d67b3ce2fa666b5",
+      "suite": {
+        "executed": 1,
+        "notRun": [
+          "later"
+        ],
+        "registered": 2,
+        "unchecked": 0
+      },
+      "tests": [
+        {
+          "adequacy": "checks-executed",
+          "checks": {
+            "attempted": 1,
+            "failed": 1,
+            "nonConstant": 1,
+            "passed": 0
+          },
+          "error": "Assertion failed on q: expected 0x3, but got 0x2",
+          "failTime": 0,
+          "name": "fail",
+          "outcome": "assertion-failed",
+          "pass": false
+        }
+      ],
+      "hostBoundKnown": 0,
+      "fuel": 425158492,
+      "checkExit": 0,
+      "checkStatus": "passed",
+      "generatedExit": 0,
+      "zipSha256": "6c0cef861ca990ce0711a9fab125b0e586ed1dfbddc959b6493f93e174971f89",
+      "svExit": 1,
+      "svOutputSha256": "a9de6c65a6dd86df92c2c0cf8c8b0dbcfb78c9bc5609214916fa37aea5d7d10b"
+    },
+    "mixedNetlist": {
+      "exit": 3,
+      "status": "unchecked",
+      "pairedNotAttempted": true
+    },
+    "positiveNetlist": {
+      "exit": 0,
+      "status": "passed",
+      "comparison": {
+        "compared": 1,
+        "gateSamples": 1,
+        "mismatches": 0,
+        "netlistSha256": "812859be09610bb3b15c4f28818738c5cc95daa97d56f18e6a2302395a03de2d",
+        "qualification": "unchecked",
+        "rtlSamples": 1,
+        "scope": "testbench-assertion-samples",
+        "status": "passed"
+      }
+    },
+    "mixedPackage": {
+      "exit": 3,
+      "status": "unchecked",
+      "declined": true
+    },
+    "positivePackage": {
+      "exit": 0,
+      "status": "passed",
+      "handoffStatus": "not-ready",
+      "zipSha256": "7d4afe5cbf0d1c975a415c9b5f57a04c3d4c3daaa309055a9c83bba8461d372b"
+    }
+  }
+}

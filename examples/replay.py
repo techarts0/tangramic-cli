@@ -45,7 +45,7 @@ def main():
             if a.case and a.case!=name:
                 continue
             d=work/name; shutil.copytree(ROOT/"dsl"/name,d)
-            e,j=cli_run(exe,d,["check","testbench","--input","testbench/smoke.js"])
+            e,j=cli_run(exe,d,["run","testbench","--check","testbench/smoke.js"])
             check((e,j.get("status"))==(0,"passed"), (name,"syntax",e,j))
             for lane in ("rtl","netlist"):
                 e,j=cli_run(exe,d,["run","testbench","--solution",".","--tb","smoke","--flow",lane])
@@ -63,7 +63,7 @@ def main():
         if not a.case or a.case=="twv":
             d=work/"twv";shutil.copytree(ROOT/"twv",d)
             for name,(expected_exit,expected_status,errors) in WAVES.items():
-                e,j=cli_run(exe,d,["wave","analyze","--wave",name,"--binding","binding.json"])
+                e,j=cli_run(exe,d,["run","wave","--file",name,"--binding","binding.json"])
                 check((e,j.get("status"),j["analysis"]["errors"])==(expected_exit,expected_status,errors),
                       (name,e,j.get("status"),j.get("analysis")))
                 results.append({"case":name,"exit":e,"status":j["status"],"errors":errors})

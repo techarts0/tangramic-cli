@@ -1,6 +1,7 @@
 {
   "approval": "human Web action only; no CLI approval",
-  "command": "agent",
+  "command": "list",
+  "commandContractVersion": 2,
   "commands": [
     {
       "argv": [
@@ -12,6 +13,13 @@
     {
       "argv": [
         "tangramic",
+        "--version"
+      ],
+      "purpose": "Version"
+    },
+    {
+      "argv": [
+        "tangramic",
         "--qualification-info"
       ],
       "purpose": "Release/profile boundaries"
@@ -19,95 +27,278 @@
     {
       "argv": [
         "tangramic",
-        "agent",
-        "schema"
+        "run",
+        "--help"
       ],
-      "purpose": "Versioned JSON schema"
+      "purpose": "Engineering command help"
     },
     {
       "argv": [
         "tangramic",
         "project",
-        "--new"
+        "--help"
       ],
-      "purpose": "Create local project"
+      "purpose": "Project command help"
     },
     {
       "argv": [
         "tangramic",
-        "templates",
-        "list"
+        "list",
+        "--help"
       ],
-      "purpose": "Template catalog"
+      "purpose": "Discovery help"
     },
     {
       "argv": [
         "tangramic",
-        "templates",
-        "show"
+        "auth",
+        "--help"
       ],
-      "purpose": "Template detail"
+      "purpose": "Identity help"
     },
     {
       "argv": [
         "tangramic",
-        "library",
-        "list"
+        "run",
+        "all"
       ],
-      "purpose": "Reusable library"
+      "purpose": "Checked evidence workflow"
     },
     {
       "argv": [
         "tangramic",
-        "library",
-        "components"
+        "run",
+        "lint"
       ],
-      "purpose": "Component catalog"
+      "purpose": "Project lint"
     },
     {
       "argv": [
         "tangramic",
-        "library",
-        "show"
+        "run",
+        "lint",
+        "--request"
       ],
-      "purpose": "Module detail"
+      "purpose": "Typed lint request"
     },
     {
       "argv": [
         "tangramic",
-        "login"
+        "run",
+        "domain-analysis",
+        "--request"
       ],
-      "purpose": "Explicit selected server; password via stdin"
+      "purpose": "Typed domain analysis"
     },
     {
       "argv": [
         "tangramic",
-        "whoami"
+        "run",
+        "ppa",
+        "--request"
       ],
-      "purpose": "Authenticated session status"
+      "purpose": "Typed PPA estimate"
     },
     {
       "argv": [
         "tangramic",
-        "logout"
+        "run",
+        "testbench"
       ],
-      "purpose": "Remove local credential"
+      "purpose": "RTL or paired gate testbench"
+    },
+    {
+      "argv": [
+        "tangramic",
+        "run",
+        "testbench",
+        "--check"
+      ],
+      "purpose": "Syntax only"
+    },
+    {
+      "argv": [
+        "tangramic",
+        "run",
+        "synth"
+      ],
+      "purpose": "Generic synthesis"
+    },
+    {
+      "argv": [
+        "tangramic",
+        "run",
+        "synth",
+        "--request"
+      ],
+      "purpose": "Typed synthesis"
+    },
+    {
+      "argv": [
+        "tangramic",
+        "run",
+        "replay",
+        "--request"
+      ],
+      "purpose": "Typed RTL/gate replay"
+    },
+    {
+      "argv": [
+        "tangramic",
+        "run",
+        "formal-equiv",
+        "--request"
+      ],
+      "purpose": "Formal equivalence"
+    },
+    {
+      "argv": [
+        "tangramic",
+        "run",
+        "formal-cover",
+        "--request"
+      ],
+      "purpose": "Formal cover"
+    },
+    {
+      "argv": [
+        "tangramic",
+        "run",
+        "formal-induct",
+        "--request"
+      ],
+      "purpose": "Bounded induction"
+    },
+    {
+      "argv": [
+        "tangramic",
+        "run",
+        "bmc",
+        "--request"
+      ],
+      "purpose": "Bounded model check"
+    },
+    {
+      "argv": [
+        "tangramic",
+        "run",
+        "bmc-assuming",
+        "--request"
+      ],
+      "purpose": "Bounded model check with assumptions"
+    },
+    {
+      "argv": [
+        "tangramic",
+        "run",
+        "formal-cover-assuming",
+        "--request"
+      ],
+      "purpose": "Formal cover with assumptions"
+    },
+    {
+      "argv": [
+        "tangramic",
+        "run",
+        "sta",
+        "--map"
+      ],
+      "purpose": "Technology mapping"
+    },
+    {
+      "argv": [
+        "tangramic",
+        "run",
+        "sta",
+        "--analyze"
+      ],
+      "purpose": "Pre-layout timing"
+    },
+    {
+      "argv": [
+        "tangramic",
+        "run",
+        "wave",
+        "--file"
+      ],
+      "purpose": "TWV protocol observations"
+    },
+    {
+      "argv": [
+        "tangramic",
+        "run",
+        "handoff",
+        "--timing"
+      ],
+      "purpose": "Bound timing observations"
+    },
+    {
+      "argv": [
+        "tangramic",
+        "run",
+        "handoff",
+        "--formal"
+      ],
+      "purpose": "Bound formal observations"
+    },
+    {
+      "argv": [
+        "tangramic",
+        "run",
+        "handoff",
+        "--external-log"
+      ],
+      "purpose": "Import external observed log"
+    },
+    {
+      "argv": [
+        "tangramic",
+        "run",
+        "handoff",
+        "--check"
+      ],
+      "purpose": "Handoff assessment"
     },
     {
       "argv": [
         "tangramic",
         "project",
-        "--push"
+        "new"
       ],
-      "purpose": "Revision checked sync"
+      "purpose": "Create local workspace"
     },
     {
       "argv": [
         "tangramic",
         "project",
-        "--pull"
+        "package"
       ],
-      "purpose": "Pull into new workspace"
+      "purpose": "Strict scoped checked ZIP"
+    },
+    {
+      "argv": [
+        "tangramic",
+        "project",
+        "package",
+        "--generated-only"
+      ],
+      "purpose": "Generate standard verification assets without execution"
+    },
+    {
+      "argv": [
+        "tangramic",
+        "project",
+        "pull"
+      ],
+      "purpose": "Authorized pull into new workspace"
+    },
+    {
+      "argv": [
+        "tangramic",
+        "project",
+        "push"
+      ],
+      "purpose": "Authorized revision-checked sync"
     },
     {
       "argv": [
@@ -123,87 +314,155 @@
         "project",
         "intent"
       ],
-      "purpose": "Download exact canonical accepted plan; no approval"
+      "purpose": "Read accepted plan"
     },
     {
       "argv": [
         "tangramic",
-        "run",
-        "testbench"
-      ],
-      "purpose": "Bounded JS-DSL execution"
-    },
-    {
-      "argv": [
-        "tangramic",
-        "run",
-        "simulate"
-      ],
-      "purpose": "Bounded RTL or paired gates"
-    },
-    {
-      "argv": [
-        "tangramic",
-        "run",
-        "lint"
-      ],
-      "purpose": "Local lint"
-    },
-    {
-      "argv": [
-        "tangramic",
-        "run",
-        "synth"
-      ],
-      "purpose": "Local synthesis"
-    },
-    {
-      "argv": [
-        "tangramic",
-        "run",
-        "all"
-      ],
-      "purpose": "Local checks and explicitly scoped delivery"
-    },
-    {
-      "argv": [
-        "tangramic",
-        "run",
-        "package"
-      ],
-      "purpose": "Local delivery"
-    },
-    {
-      "argv": [
-        "tangramic",
-        "check",
-        "testbench"
-      ],
-      "purpose": "JS-DSL syntax check"
-    },
-    {
-      "argv": [
-        "tangramic",
-        "chipgate",
-        "capabilities"
-      ],
-      "purpose": "Native engine operations and constraints"
-    },
-    {
-      "argv": [
-        "tangramic",
-        "wave",
-        "analyze"
-      ],
-      "purpose": "Local TWV observation"
-    },
-    {
-      "argv": [
-        "tangramic",
+        "project",
         "evidence",
-        "submit"
+        "--submit"
       ],
-      "purpose": "Self-attested report with optional observed failure defect"
+      "purpose": "Explicit observed report submission"
+    },
+    {
+      "argv": [
+        "tangramic",
+        "project",
+        "handoff",
+        "--submit"
+      ],
+      "purpose": "Explicit bound handoff submission"
+    },
+    {
+      "argv": [
+        "tangramic",
+        "project",
+        "pdk",
+        "--inspect"
+      ],
+      "purpose": "Inspect Liberty metadata"
+    },
+    {
+      "argv": [
+        "tangramic",
+        "project",
+        "pdk",
+        "--select"
+      ],
+      "purpose": "Persist explicit PDK selection"
+    },
+    {
+      "argv": [
+        "tangramic",
+        "project",
+        "pdk",
+        "--status"
+      ],
+      "purpose": "Read current choice"
+    },
+    {
+      "argv": [
+        "tangramic",
+        "project",
+        "pdk",
+        "--check"
+      ],
+      "purpose": "Check report provenance"
+    },
+    {
+      "argv": [
+        "tangramic",
+        "list",
+        "template",
+        "--all"
+      ],
+      "purpose": "Template catalog"
+    },
+    {
+      "argv": [
+        "tangramic",
+        "list",
+        "template"
+      ],
+      "purpose": "Template detail"
+    },
+    {
+      "argv": [
+        "tangramic",
+        "list",
+        "library",
+        "--all"
+      ],
+      "purpose": "Catalog entries"
+    },
+    {
+      "argv": [
+        "tangramic",
+        "list",
+        "library",
+        "--modules"
+      ],
+      "purpose": "Unique modules"
+    },
+    {
+      "argv": [
+        "tangramic",
+        "list",
+        "library",
+        "--module"
+      ],
+      "purpose": "Module detail"
+    },
+    {
+      "argv": [
+        "tangramic",
+        "list",
+        "command",
+        "--all"
+      ],
+      "purpose": "Discover canonical commands"
+    },
+    {
+      "argv": [
+        "tangramic",
+        "list",
+        "capability",
+        "--all"
+      ],
+      "purpose": "Runtime capabilities"
+    },
+    {
+      "argv": [
+        "tangramic",
+        "list",
+        "schema"
+      ],
+      "purpose": "Machine-readable contract"
+    },
+    {
+      "argv": [
+        "tangramic",
+        "auth",
+        "login"
+      ],
+      "purpose": "Explicit selected server; password via stdin"
+    },
+    {
+      "argv": [
+        "tangramic",
+        "auth",
+        "status"
+      ],
+      "purpose": "Current session status"
+    },
+    {
+      "argv": [
+        "tangramic",
+        "auth",
+        "logout"
+      ],
+      "purpose": "Remove local credential"
     }
   ],
   "componentTypes": [
@@ -477,7 +736,7 @@
     "tangram_xor"
   ],
   "schemaVersion": 1,
-  "scope": "native-local-functional-preview",
+  "scope": "Native command contract v2. Direct CLI only; historical command names not accepted. Typed operations and result envelope semantics unchanged.",
   "sta": {
     "commands": [
       "sta map",
@@ -489,5 +748,5 @@
     "status": "local-preview"
   },
   "status": "completed",
-  "toolVersion": "0.1.0"
+  "toolVersion": "0.2.0-native-local-qualification"
 }

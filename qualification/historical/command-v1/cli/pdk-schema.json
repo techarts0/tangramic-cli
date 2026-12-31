@@ -1,0 +1,75 @@
+{
+  "command": "agent",
+  "schema": {
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "additionalProperties": false,
+    "description": "Local-only immutable selection; exact view identities and parsed nominal PVT. Not signoff or automatic mapping of arbitrary library.",
+    "properties": {
+      "corner": {
+        "maxLength": 128,
+        "minLength": 1,
+        "type": "string"
+      },
+      "kind": {
+        "enum": [
+          "custom",
+          "reference"
+        ]
+      },
+      "libraryMetadata": {
+        "type": "object"
+      },
+      "reference": {
+        "enum": [
+          null,
+          "nangate45",
+          "sky130",
+          "asap7"
+        ]
+      },
+      "schemaVersion": {
+        "const": 1
+      },
+      "views": {
+        "items": {
+          "additionalProperties": false,
+          "properties": {
+            "bytes": {
+              "maximum": 33554432,
+              "minimum": 1,
+              "type": "integer"
+            },
+            "path": {
+              "type": "string"
+            },
+            "sha256": {
+              "pattern": "^[a-f0-9]{64}$",
+              "type": "string"
+            }
+          },
+          "required": [
+            "path",
+            "bytes",
+            "sha256"
+          ],
+          "type": "object"
+        },
+        "maxItems": 2,
+        "minItems": 1,
+        "type": "array"
+      }
+    },
+    "required": [
+      "schemaVersion",
+      "kind",
+      "reference",
+      "corner",
+      "views",
+      "libraryMetadata"
+    ],
+    "title": "Local project PDK selection",
+    "type": "object"
+  },
+  "schemaVersion": 1,
+  "status": "completed"
+}

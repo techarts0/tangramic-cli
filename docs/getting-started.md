@@ -8,14 +8,14 @@ From a terminal where the candidate executable is on PATH:
 tangramic --version
 tangramic --qualification-info
 tangramic --help
-tangramic chipgate capabilities
-tangramic agent list
+tangramic list capability --all
+tangramic list command --all
 ```
 
 For a reproducible first circuit, copy [01-combinational](../examples/dsl/01-combinational/) into a fresh local writable project directory. From there:
 
 ```text
-tangramic check testbench --input testbench/smoke.js
+tangramic run testbench --check testbench/smoke.js
 tangramic run lint --solution .
 tangramic run testbench --solution . --tb smoke --flow rtl
 tangramic run synth --solution . --out generic.json
@@ -27,9 +27,9 @@ Syntax-only checks are not execution. Each RTL and netlist run is expected to ob
 To create a separate project:
 
 ```text
-tangramic templates list
-tangramic library components
-tangramic project --new --template blank --out-dir work --name MyDesign --top top
+tangramic list template --all
+tangramic list library --all
+tangramic project new --template blank --out-dir work --name MyDesign --top top
 ```
 
 Inspect generated project manifest, sources and testbenches before editing. Do not guess timing constraints or PDK. Select your project’s Liberty and SDC explicitly. Read [command reference](commands.md) and [workflow](engineering-loop.md).

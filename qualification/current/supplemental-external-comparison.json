@@ -1,0 +1,165 @@
+{
+  "scope": "supplemental actual external-log valid-path import and final local gate, same exact V1/V2 synthetic fixture; independent SV execution not full UVM or signed trust",
+  "v1CliSha256": "d4523c854f191c4c4f699c15b62521c7b1639cb7736a11690e949868c8b1603e",
+  "v2CliSha256": "15cd17b55ac176c67ad3c5614332d75188fb5134633308b22b77bc2d151043aa",
+  "individuallyVerifiedDeliveryManifestSha256": {
+    "v1": "1d07537c4c3d62eb9b5bf292beeda2982e3e7c72d99c31568cbe1589c74658bc",
+    "v2": "ec1f3eafdd64410d350ecece6fa7b5c388a181b90a8be9691b2fc53a56c717a1"
+  },
+  "comparisonBoundary": "run-specific ZIP manifest digests checked separately; all engineering lane and review states match",
+  "comparedViews": 2,
+  "engineeringValuesEqual": true,
+  "result": {
+    "standardSvLane": {
+      "binding": {
+        "bench": "05205ebaed6b651606b82c42c5a7a59ceeb6acde2717b33761b2ae6215bd6f6d",
+        "sourceSnapshot": "8f7b275ad0b00cccc188cc1bab09c4d3b8e3fdc9edb92ef75a0a18ac7f28988d",
+        "standardSv": "c9bd7358294429820a67e1f828f2721c8c09cbe0975b82c23b40bde4c442473f"
+      },
+      "checks": {
+        "attempted": 8,
+        "failed": 0,
+        "passed": 8
+      },
+      "deliveryDir": "delivery",
+      "externalLogPath": "evidence/sv.log",
+      "fatalOrErrorMessages": 0,
+      "producer": "external-log-import-self-attested",
+      "reportSha256": "2169c44c9a1fa5711c3bf3d2bb1463b4a8123d16a21e97f5d100be07febfade6",
+      "simulatorExit": 0,
+      "status": "passed",
+      "unknownChecked": null
+    },
+    "handoffStatus": "not-ready",
+    "externalStatus": "completed",
+    "logSha256": "2169c44c9a1fa5711c3bf3d2bb1463b4a8123d16a21e97f5d100be07febfade6",
+    "sourceSnapshot": "8f7b275ad0b00cccc188cc1bab09c4d3b8e3fdc9edb92ef75a0a18ac7f28988d",
+    "finalCheckStatus": "unchecked",
+    "finalCheckAssessment": {
+      "blockers": [
+        {
+          "code": "EVIDENCE_NOT_INDEPENDENTLY_VERIFIED",
+          "lane": "lint"
+        },
+        {
+          "code": "EVIDENCE_NOT_INDEPENDENTLY_VERIFIED",
+          "lane": "rtlDsl"
+        },
+        {
+          "code": "EVIDENCE_NOT_INDEPENDENTLY_VERIFIED",
+          "lane": "synthesis"
+        },
+        {
+          "code": "STRUCTURAL_CHECK_NOT_VERIFIED",
+          "lane": "synthesis"
+        },
+        {
+          "code": "EVIDENCE_NOT_INDEPENDENTLY_VERIFIED",
+          "lane": "gate"
+        },
+        {
+          "code": "EVIDENCE_NOT_INDEPENDENTLY_VERIFIED",
+          "lane": "standardSv"
+        },
+        {
+          "code": "UNCHECKED_FAILED_OR_UNKNOWN_ASSERTIONS",
+          "lane": "standardSv"
+        },
+        {
+          "code": "REQUIRED_LANE_NOT_PASSED",
+          "lane": "uvm"
+        },
+        {
+          "code": "EVIDENCE_NOT_INDEPENDENTLY_VERIFIED",
+          "lane": "uvm"
+        },
+        {
+          "code": "UNCHECKED_FAILED_OR_UNKNOWN_ASSERTIONS",
+          "lane": "uvm"
+        },
+        {
+          "code": "UVM_ERROR_OR_FATAL",
+          "lane": "uvm"
+        },
+        {
+          "code": "EVIDENCE_NOT_INDEPENDENTLY_VERIFIED",
+          "lane": "formal"
+        },
+        {
+          "code": "FORMAL_SCOPE_NOT_APPROVED_OR_COVERED",
+          "lane": "formal"
+        },
+        {
+          "code": "EVIDENCE_NOT_INDEPENDENTLY_VERIFIED",
+          "lane": "sta"
+        },
+        {
+          "code": "TIMING_TARGET_NOT_ACCEPTED",
+          "lane": "sta"
+        },
+        {
+          "code": "CURRENT_HANDOFF_REVIEW_NOT_ACCEPTED",
+          "lane": "review"
+        }
+      ],
+      "details": {
+        "formal": {
+          "effectiveState": "unchecked",
+          "observedStatus": "passed",
+          "reportSha256": "fd1a213f2fcbd5ed5eddc043c8db1ab008e17f76aef620257b09abd53a8ce1a6"
+        },
+        "gate": {
+          "effectiveState": "unchecked",
+          "observedStatus": "passed",
+          "reportSha256": "a7efced7d38c90ea2c3f9bf4b8bc4124744a53d301d06f990b88dcd259fabc29"
+        },
+        "lint": {
+          "effectiveState": "unchecked",
+          "observedStatus": "passed",
+          "reportSha256": "631d6c3ad197cc935b780b39f92fd35ac7f7356102ed9c2ce709c95aa1699d57"
+        },
+        "rtlDsl": {
+          "effectiveState": "unchecked",
+          "observedStatus": "passed",
+          "reportSha256": "26420565ebcbf29f225d0de0a35cd2081fd529566a2a32837603d157f15073a0"
+        },
+        "sta": {
+          "effectiveState": "unchecked",
+          "observedStatus": "passed",
+          "reportSha256": "66ea33dcf2ac97d04b58519337e9d8d14d0dd271643d06467649ef4aef62ae85"
+        },
+        "standardSv": {
+          "effectiveState": "unchecked",
+          "observedStatus": "passed",
+          "reportSha256": "2169c44c9a1fa5711c3bf3d2bb1463b4a8123d16a21e97f5d100be07febfade6"
+        },
+        "synthesis": {
+          "effectiveState": "unchecked",
+          "observedStatus": "passed",
+          "reportSha256": "a63cc6642842959391b2d37cf65cd7148f9cd56786b3563d2a94f5ab7f057bec"
+        },
+        "uvm": {
+          "effectiveState": "missing",
+          "observedStatus": "generated-only",
+          "reportSha256": "e99a9e8791769ac02cd08f2142b7a8901012d8eed34d37d10363207eb9718f5d"
+        }
+      },
+      "eligibleForHandoff": false,
+      "policy": "digital-front-end-handoff-v1",
+      "qualification": "unchecked",
+      "requiredLanes": [
+        "lint",
+        "rtlDsl",
+        "synthesis",
+        "gate",
+        "standardSv",
+        "uvm",
+        "formal",
+        "sta"
+      ],
+      "schemaVersion": 1,
+      "signoffEligible": false,
+      "status": "not-ready"
+    }
+  }
+}

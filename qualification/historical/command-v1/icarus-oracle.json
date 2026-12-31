@@ -1,0 +1,27 @@
+[
+  {
+    "fixture": "01-combinational",
+    "iverilogVersion": "Icarus Verilog version 14.0 (devel) (s20260301-579-g15d870a52-dirty)",
+    "expectedAndObserved": [
+      "0",
+      "1",
+      "0",
+      "1"
+    ],
+    "rtlAndNetlistMatch": true,
+    "comparisonsPerLane": 4,
+    "oracleSha256": "71ade40591964cf21aff8dc9212b555a6e92f5f8e9858fe0464a61e7c20574db"
+  },
+  {
+    "fixture": "02-capture",
+    "iverilogVersion": "Icarus Verilog version 14.0 (devel) (s20260301-579-g15d870a52-dirty)",
+    "expectedAndObserved": [
+      "0",
+      "1",
+      "0"
+    ],
+    "rtlAndNetlistMatch": true,
+    "comparisonsPerLane": 3,
+    "oracleSha256": "8c3160f074c8e57c4c9bf01236a889a09cb5df6cfa5bce9d1da2c986a5dcda6c"
+  }
+]

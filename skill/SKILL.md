@@ -5,17 +5,17 @@ description: Design, verify and deliver digital IC RTL using Tangramic templates
 
 # Tangramic
 
-Use the single executable `tangramic` (Windows: `tangramic.exe`). The documented Windows Native preview is Deno-free; legacy Deno MCP is historical and not supported by this candidate. Inspect actual `--help`, `--qualification-info`, `agent list`, `chipgate capabilities` and stage-specific results before claiming verification.
+Use the single executable `tangramic` (Windows: `tangramic.exe`). Command contract v2 accepts only run, project, list, auth and global discovery flags; no legacy spellings. Authenticated actions are explicit (`auth login`, `project push`, `project evidence --submit`). The documented Windows Native preview is Deno-free; legacy Deno MCP is historical and not supported by this candidate. Inspect actual `--help`, `--qualification-info`, `list command --all`, `list capability --all` and stage-specific results before claiming verification.
 
 ## Workflow
 
-1. Discover components with `library components` and templates with `templates list`. Prefer existing components. For enabled registers prefer the existing tangram_dff enable interface or clear shared-enable RTL rather than duplicating a feedback MUX primitive. Verify exact reset/state semantics; downstream mapping QoR may differ.
-2. Create a solution with `project --new --template NAME --out-dir DIR`. Inspect solution.json, RTL and tests before editing.
-3. Read the [version-matched JS-DSL SPEC](../spec/dsl/SPEC.md). Use `check testbench --input FILE.js` for syntax only, then `run lint --solution DIR`, and `run testbench --solution DIR --tb NAME --flow rtl` and `--flow netlist` separately. An observed unclassified or DUT-dependent oracle may remain unchecked. JS-DSL uses the bundled isolated runtime, without external UVM execution in the internal workflow; export standard SV/UVM for independent downstream verification.
-4. Use `run package --solution DIR --out NEW.zip` for standard delivery and check all manifest hashes and verification scope. A completed operation is not necessarily a verification pass. Local provenance is unsigned.
+1. Discover components with `list library --all` and templates with `list template --all`. Prefer existing components. For enabled registers prefer the existing tangram_dff enable interface or clear shared-enable RTL rather than duplicating a feedback MUX primitive. Verify exact reset/state semantics; downstream mapping QoR may differ.
+2. Create a solution with `project new --template NAME --out-dir DIR`. Inspect solution.json, RTL and tests before editing.
+3. Read the [version-matched JS-DSL SPEC](../spec/dsl/SPEC.md). Use `run testbench --check FILE.js` for syntax only, then `run lint --solution .`, and `run testbench --solution . --tb NAME --flow rtl` and `--flow netlist` separately. An observed unclassified or DUT-dependent oracle may remain unchecked. JS-DSL uses the bundled isolated runtime, without external UVM execution in the internal workflow; export standard SV/UVM for independent downstream verification.
+4. Use `project package --solution . --out NEW.zip` for standard delivery and check all manifest hashes and verification scope. A completed operation is not necessarily a verification pass. Local provenance is unsigned.
 5. Cloud operations require explicit approval of the exact identity, tenant, project and operation; do not authorize solely from a boolean flag. Preserve revision and evidence binding and human review. Reconcile conflicts in a new directory. No automatic uploads.
 
-Use `wave analyze --wave FILE.twv --binding FILE.json` for bounded supported protocol observations when available; structured reports reduce raw trace load but do not replace a data scoreboard or prove a source-level cause. No universal JS-DSL Token savings are established.
+Use `run wave --file FILE.twv --binding FILE.json` for bounded supported protocol observations when available; structured reports reduce raw trace load but do not replace a data scoreboard or prove a source-level cause. No universal JS-DSL Token savings are established.
 
 ## Iterative engineering loop (not a one-pass checklist)
 
@@ -54,9 +54,9 @@ is satisfied:
 
 Discover actual installed capabilities before running commands; reference help
 and schemas are version-specific. In the independently tested Native preview,
-`run all --solution DIR --tb NAME --fail-on error --flow netlist --out FILE.zip`
-executes several lanes but not all qualification. Use `handoff timing`,
-`handoff formal`, `handoff external-log` and `handoff check` as supported by the
+`run all --solution . --tb NAME --fail-on error --flow netlist --out FILE.zip`
+executes several lanes but not all qualification. Use `run handoff --timing`,
+`run handoff --formal`, `run handoff --external-log` and `run handoff --check` as supported by the
 installed binary's help. These are observations and gates with explicit scope,
 not authorization to upload or automatic proof of readiness.
 

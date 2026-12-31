@@ -1,57 +1,116 @@
 {
-  "candidateProfile": "phase-wave-testbench-closeout-local-windows-r1",
-  "archiveSha256": "ef59ff9742a416ef10c922a7cb3afea5c82c7c54c27adf2c8f8b216d2f484bd5",
-  "cliSha256": "d4523c854f191c4c4f699c15b62521c7b1639cb7736a11690e949868c8b1603e",
+  "candidateProfile": "phase-cli-contract-v2-local-windows-r1",
+  "cliSha256": "15cd17b55ac176c67ad3c5614332d75188fb5134633308b22b77bc2d151043aa",
+  "scope": "Actual V2 public command observations; V1/V2 comparison documented separately",
+  "totalV1AndV2Invocations": 135,
   "rows": [
     {
       "case": "help",
+      "version": "v2",
       "args": [
         "--help"
       ],
       "exit": 0,
       "status": null,
-      "stdoutSha256": "e7a686e4968850f27917293c33869b9c48a89086a5fba7eccf7552e5478100e4",
+      "stdoutSha256": "22c91de2f05a52ba0de84d0ed3c4078488c434400f99d7218f7329af281d3ada",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "seconds": 0.508
+    },
+    {
+      "case": "help-run",
+      "version": "v2",
+      "args": [
+        "run",
+        "--help"
+      ],
+      "exit": 0,
+      "status": null,
+      "stdoutSha256": "ec0911071353bd64038637a5f435aee8bdbe500671d4215abc6062d8382cb902",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "seconds": 0.027
+    },
+    {
+      "case": "help-project",
+      "version": "v2",
+      "args": [
+        "project",
+        "--help"
+      ],
+      "exit": 0,
+      "status": null,
+      "stdoutSha256": "593aafc2892f3c60bc13972ed694e9ae3cf108471baa7f91eb092d354be152e1",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "seconds": 0.026
+    },
+    {
+      "case": "help-list",
+      "version": "v2",
+      "args": [
+        "list",
+        "--help"
+      ],
+      "exit": 0,
+      "status": null,
+      "stdoutSha256": "7c8de482005783e5fe0a53f3cc00d06e2b5508d863e696d2849c2823d87465ce",
       "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "seconds": 0.029
     },
     {
+      "case": "help-auth",
+      "version": "v2",
+      "args": [
+        "auth",
+        "--help"
+      ],
+      "exit": 0,
+      "status": null,
+      "stdoutSha256": "b99158340218082ac14d177ec8bf0fbdae2d745148b61572a0442a085f8e5090",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "seconds": 0.027
+    },
+    {
       "case": "version",
+      "version": "v2",
       "args": [
         "--version"
       ],
       "exit": 0,
       "status": "completed",
-      "stdoutSha256": "93e8e27109f9cf2eac328083ae60543224d4a521d57a2ce8eeeb0a6a0684f845",
+      "stdoutSha256": "d41bf62741fbdb131edb7630808cdec222747110c88802c12057f94ce83ee3c3",
       "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "seconds": 0.022
+      "seconds": 0.027
     },
     {
       "case": "qualification-info",
+      "version": "v2",
       "args": [
         "--qualification-info"
       ],
       "exit": 0,
       "status": "completed",
-      "stdoutSha256": "36cce5073a54bad5e23311a230aebeefdeaebcb4643647ab11ab0cc52d4085a6",
+      "stdoutSha256": "c05842c6e530f0ea59b40a1f690255415808950513ac61831e7ad9a0c61cb0b0",
       "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "seconds": 0.025
     },
     {
       "case": "agent-list",
+      "version": "v2",
       "args": [
-        "agent",
-        "list"
+        "list",
+        "command",
+        "--all"
       ],
       "exit": 0,
       "status": "completed",
-      "stdoutSha256": "3eb49642d889e2508d8d015252e54de17f3ecb169817b84b2e461f51b2ed6b8d",
+      "stdoutSha256": "10c59e10479220714d4a1dc9654f9c229f9caa989838c3a1e3af7480d23e5af8",
       "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "seconds": 0.024
+      "seconds": 0.026
     },
     {
       "case": "report-schema",
+      "version": "v2",
       "args": [
-        "agent",
+        "list",
         "schema",
         "report"
       ],
@@ -59,12 +118,13 @@
       "status": "completed",
       "stdoutSha256": "62fe0be6714eb097fb38ab287dfd18dbe31076d041bcdafa5b021f2683c10cac",
       "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "seconds": 0.021
+      "seconds": 0.028
     },
     {
       "case": "pdk-schema",
+      "version": "v2",
       "args": [
-        "agent",
+        "list",
         "schema",
         "pdk"
       ],
@@ -72,12 +132,13 @@
       "status": "completed",
       "stdoutSha256": "6accecd7effc2b106396218326ea8e4f003b562285effc2c165684d6e875d2da",
       "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "seconds": 0.02
+      "seconds": 0.027
     },
     {
       "case": "sta-schema",
+      "version": "v2",
       "args": [
-        "agent",
+        "list",
         "schema",
         "sta"
       ],
@@ -85,12 +146,13 @@
       "status": "completed",
       "stdoutSha256": "ac41f126af6944a12541e33f60d0faf22e827aadab1d01fe199514323a7afa68",
       "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "seconds": 0.021
+      "seconds": 0.022
     },
     {
       "case": "manifest-schema",
+      "version": "v2",
       "args": [
-        "agent",
+        "list",
         "schema",
         "manifest"
       ],
@@ -98,12 +160,13 @@
       "status": "completed",
       "stdoutSha256": "7b71f956fd50955eab4af792bb62748d6341aea5a186a3e48545dad5bbb6389e",
       "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "seconds": 0.022
+      "seconds": 0.025
     },
     {
       "case": "component-schema",
+      "version": "v2",
       "args": [
-        "agent",
+        "list",
         "schema",
         "component"
       ],
@@ -111,12 +174,13 @@
       "status": "completed",
       "stdoutSha256": "8fbdfe3305b521fe93e4ba3891ddeaf106af5203b9a2362e7e7327dd639795ba",
       "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "seconds": 0.023
+      "seconds": 0.026
     },
     {
       "case": "quality-schema",
+      "version": "v2",
       "args": [
-        "agent",
+        "list",
         "schema",
         "quality"
       ],
@@ -124,47 +188,844 @@
       "status": "completed",
       "stdoutSha256": "e40ab136e76ca5409b660df05ebf15d69517834c6c2a852be6d5ffd3d6d46ff7",
       "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "seconds": 0.021
+      "seconds": 0.025
     },
     {
       "case": "capabilities",
+      "version": "v2",
       "args": [
-        "chipgate",
-        "capabilities"
+        "list",
+        "capability",
+        "--all"
       ],
       "exit": 0,
       "status": "completed",
       "stdoutSha256": "e5953eeade30654b8888d1f3f514dc610d0f726d76265755f168d08df4c2b037",
       "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "seconds": 0.746
+      "seconds": 0.907
     },
     {
-      "case": "mcp-negative",
+      "case": "templates",
+      "version": "v2",
       "args": [
-        "mcp"
+        "list",
+        "template",
+        "--all"
       ],
-      "exit": 3,
-      "status": "unchecked",
-      "stdoutSha256": "eb492d369ea8879e959f5faf126b77bfa0bc55a2907bb012f09d988c42047d63",
+      "exit": 0,
+      "status": "completed",
+      "stdoutSha256": "b967dd098b827f14492a4b4bfd05dc3cc1a501f56331b958b1f27209898b7267",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "seconds": 0.033
+    },
+    {
+      "case": "template-detail",
+      "version": "v2",
+      "args": [
+        "list",
+        "template",
+        "low-power-sensor-hub"
+      ],
+      "exit": 0,
+      "status": "completed",
+      "stdoutSha256": "4b698ce26f1014f590d013fca6eb5bd43d20d0a4fb66255d1d427d6ef64704bc",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "seconds": 0.029
+    },
+    {
+      "case": "components",
+      "version": "v2",
+      "args": [
+        "list",
+        "library",
+        "--all"
+      ],
+      "exit": 0,
+      "status": "completed",
+      "stdoutSha256": "e98f3a897ccb7a843b41fe5dee5f88549dabc5433b7ff005a48abe900c844c34",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "seconds": 0.054
+    },
+    {
+      "case": "modules",
+      "version": "v2",
+      "args": [
+        "list",
+        "library",
+        "--modules"
+      ],
+      "exit": 0,
+      "status": "completed",
+      "stdoutSha256": "3845b0f698435eaab3d9b0270280263afcc9583b6cc2bfa635119dfae6658388",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "seconds": 0.043
+    },
+    {
+      "case": "module-detail",
+      "version": "v2",
+      "args": [
+        "list",
+        "library",
+        "--module",
+        "tangram_dff"
+      ],
+      "exit": 0,
+      "status": "completed",
+      "stdoutSha256": "a87ce7957a6ffe3a8a96c1beac8da887d7b3d51283a03f4dd9c2b42caf04d2a4",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "seconds": 0.033
+    },
+    {
+      "case": "reject-0",
+      "version": "v2",
+      "args": [
+        "init",
+        "--out-dir",
+        "new"
+      ],
+      "exit": 2,
+      "status": "error",
+      "stdoutSha256": "b86584874b323d29871eff5759403f849a6b9268dfd832bcbf26b3ff6d0a3424",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "seconds": 0.022
+    },
+    {
+      "case": "reject-1",
+      "version": "v2",
+      "args": [
+        "project",
+        "--new",
+        "--out-dir",
+        "new"
+      ],
+      "exit": 2,
+      "status": "error",
+      "stdoutSha256": "b86584874b323d29871eff5759403f849a6b9268dfd832bcbf26b3ff6d0a3424",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "seconds": 0.023
+    },
+    {
+      "case": "reject-2",
+      "version": "v2",
+      "args": [
+        "project",
+        "--push"
+      ],
+      "exit": 2,
+      "status": "error",
+      "stdoutSha256": "b86584874b323d29871eff5759403f849a6b9268dfd832bcbf26b3ff6d0a3424",
       "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "seconds": 0.024
     },
     {
-      "case": "01-combinational-check",
+      "case": "reject-3",
+      "version": "v2",
+      "args": [
+        "project",
+        "--pull"
+      ],
+      "exit": 2,
+      "status": "error",
+      "stdoutSha256": "b86584874b323d29871eff5759403f849a6b9268dfd832bcbf26b3ff6d0a3424",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "seconds": 0.023
+    },
+    {
+      "case": "reject-4",
+      "version": "v2",
+      "args": [
+        "templates",
+        "list"
+      ],
+      "exit": 2,
+      "status": "error",
+      "stdoutSha256": "b86584874b323d29871eff5759403f849a6b9268dfd832bcbf26b3ff6d0a3424",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "seconds": 0.033
+    },
+    {
+      "case": "reject-5",
+      "version": "v2",
+      "args": [
+        "library",
+        "components"
+      ],
+      "exit": 2,
+      "status": "error",
+      "stdoutSha256": "b86584874b323d29871eff5759403f849a6b9268dfd832bcbf26b3ff6d0a3424",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "seconds": 0.025
+    },
+    {
+      "case": "reject-6",
+      "version": "v2",
       "args": [
         "check",
         "testbench",
         "--input",
+        "x.js"
+      ],
+      "exit": 2,
+      "status": "error",
+      "stdoutSha256": "b86584874b323d29871eff5759403f849a6b9268dfd832bcbf26b3ff6d0a3424",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "seconds": 0.023
+    },
+    {
+      "case": "reject-7",
+      "version": "v2",
+      "args": [
+        "chipgate",
+        "capabilities"
+      ],
+      "exit": 2,
+      "status": "error",
+      "stdoutSha256": "b86584874b323d29871eff5759403f849a6b9268dfd832bcbf26b3ff6d0a3424",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "seconds": 0.023
+    },
+    {
+      "case": "reject-8",
+      "version": "v2",
+      "args": [
+        "chipgate",
+        "formalEquiv",
+        "--request",
+        "x.json"
+      ],
+      "exit": 2,
+      "status": "error",
+      "stdoutSha256": "b86584874b323d29871eff5759403f849a6b9268dfd832bcbf26b3ff6d0a3424",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "seconds": 0.022
+    },
+    {
+      "case": "reject-9",
+      "version": "v2",
+      "args": [
+        "run",
+        "formalEquiv",
+        "--request",
+        "x.json"
+      ],
+      "exit": 2,
+      "status": "error",
+      "stdoutSha256": "b86584874b323d29871eff5759403f849a6b9268dfd832bcbf26b3ff6d0a3424",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "seconds": 0.023
+    },
+    {
+      "case": "reject-10",
+      "version": "v2",
+      "args": [
+        "run",
+        "simulate"
+      ],
+      "exit": 2,
+      "status": "error",
+      "stdoutSha256": "b86584874b323d29871eff5759403f849a6b9268dfd832bcbf26b3ff6d0a3424",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "seconds": 0.024
+    },
+    {
+      "case": "reject-11",
+      "version": "v2",
+      "args": [
+        "run",
+        "package",
+        "--out",
+        "out.zip"
+      ],
+      "exit": 2,
+      "status": "error",
+      "stdoutSha256": "b86584874b323d29871eff5759403f849a6b9268dfd832bcbf26b3ff6d0a3424",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "seconds": 0.024
+    },
+    {
+      "case": "reject-12",
+      "version": "v2",
+      "args": [
+        "wave",
+        "analyze",
+        "--wave",
+        "a",
+        "--binding",
+        "b"
+      ],
+      "exit": 2,
+      "status": "error",
+      "stdoutSha256": "b86584874b323d29871eff5759403f849a6b9268dfd832bcbf26b3ff6d0a3424",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "seconds": 0.024
+    },
+    {
+      "case": "reject-13",
+      "version": "v2",
+      "args": [
+        "sta",
+        "map"
+      ],
+      "exit": 2,
+      "status": "error",
+      "stdoutSha256": "b86584874b323d29871eff5759403f849a6b9268dfd832bcbf26b3ff6d0a3424",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "seconds": 0.023
+    },
+    {
+      "case": "reject-14",
+      "version": "v2",
+      "args": [
+        "pdk",
+        "status"
+      ],
+      "exit": 2,
+      "status": "error",
+      "stdoutSha256": "b86584874b323d29871eff5759403f849a6b9268dfd832bcbf26b3ff6d0a3424",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "seconds": 0.025
+    },
+    {
+      "case": "reject-15",
+      "version": "v2",
+      "args": [
+        "handoff",
+        "check"
+      ],
+      "exit": 2,
+      "status": "error",
+      "stdoutSha256": "b86584874b323d29871eff5759403f849a6b9268dfd832bcbf26b3ff6d0a3424",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "seconds": 0.025
+    },
+    {
+      "case": "reject-16",
+      "version": "v2",
+      "args": [
+        "handoff",
+        "submit"
+      ],
+      "exit": 2,
+      "status": "error",
+      "stdoutSha256": "b86584874b323d29871eff5759403f849a6b9268dfd832bcbf26b3ff6d0a3424",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "seconds": 0.023
+    },
+    {
+      "case": "reject-17",
+      "version": "v2",
+      "args": [
+        "evidence",
+        "submit"
+      ],
+      "exit": 2,
+      "status": "error",
+      "stdoutSha256": "b86584874b323d29871eff5759403f849a6b9268dfd832bcbf26b3ff6d0a3424",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "seconds": 0.023
+    },
+    {
+      "case": "reject-18",
+      "version": "v2",
+      "args": [
+        "agent",
+        "list"
+      ],
+      "exit": 2,
+      "status": "error",
+      "stdoutSha256": "b86584874b323d29871eff5759403f849a6b9268dfd832bcbf26b3ff6d0a3424",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "seconds": 0.023
+    },
+    {
+      "case": "reject-19",
+      "version": "v2",
+      "args": [
+        "agent",
+        "schema",
+        "pdk"
+      ],
+      "exit": 2,
+      "status": "error",
+      "stdoutSha256": "b86584874b323d29871eff5759403f849a6b9268dfd832bcbf26b3ff6d0a3424",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "seconds": 0.023
+    },
+    {
+      "case": "reject-20",
+      "version": "v2",
+      "args": [
+        "login"
+      ],
+      "exit": 2,
+      "status": "error",
+      "stdoutSha256": "b86584874b323d29871eff5759403f849a6b9268dfd832bcbf26b3ff6d0a3424",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "seconds": 0.023
+    },
+    {
+      "case": "reject-21",
+      "version": "v2",
+      "args": [
+        "whoami"
+      ],
+      "exit": 2,
+      "status": "error",
+      "stdoutSha256": "b86584874b323d29871eff5759403f849a6b9268dfd832bcbf26b3ff6d0a3424",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "seconds": 0.025
+    },
+    {
+      "case": "reject-22",
+      "version": "v2",
+      "args": [
+        "logout"
+      ],
+      "exit": 2,
+      "status": "error",
+      "stdoutSha256": "b86584874b323d29871eff5759403f849a6b9268dfd832bcbf26b3ff6d0a3424",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "seconds": 0.023
+    },
+    {
+      "case": "reject-23",
+      "version": "v2",
+      "args": [
+        "mcp"
+      ],
+      "exit": 2,
+      "status": "error",
+      "stdoutSha256": "b86584874b323d29871eff5759403f849a6b9268dfd832bcbf26b3ff6d0a3424",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "seconds": 0.023
+    },
+    {
+      "case": "reject-24",
+      "version": "v2",
+      "args": [
+        "approve"
+      ],
+      "exit": 2,
+      "status": "error",
+      "stdoutSha256": "b86584874b323d29871eff5759403f849a6b9268dfd832bcbf26b3ff6d0a3424",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "seconds": 0.022
+    },
+    {
+      "case": "reject-25",
+      "version": "v2",
+      "args": [
+        "--qualification-engine",
+        "synthesize"
+      ],
+      "exit": 2,
+      "status": "error",
+      "stdoutSha256": "b86584874b323d29871eff5759403f849a6b9268dfd832bcbf26b3ff6d0a3424",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "seconds": 0.025
+    },
+    {
+      "case": "reject-26",
+      "version": "v2",
+      "args": [
+        "run",
+        "sta",
+        "--map",
+        "--analyze"
+      ],
+      "exit": 2,
+      "status": "error",
+      "stdoutSha256": "b0199abb3ff08d4b6caf923b0dff3f47eb0bcb0372f5981be09c9b9ded29f1ac",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "seconds": 0.023
+    },
+    {
+      "case": "reject-27",
+      "version": "v2",
+      "args": [
+        "project",
+        "pdk",
+        "--select",
+        "--status"
+      ],
+      "exit": 2,
+      "status": "error",
+      "stdoutSha256": "b0199abb3ff08d4b6caf923b0dff3f47eb0bcb0372f5981be09c9b9ded29f1ac",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "seconds": 0.023
+    },
+    {
+      "case": "reject-28",
+      "version": "v2",
+      "args": [
+        "run",
+        "handoff",
+        "--check",
+        "--submit"
+      ],
+      "exit": 2,
+      "status": "error",
+      "stdoutSha256": "b0199abb3ff08d4b6caf923b0dff3f47eb0bcb0372f5981be09c9b9ded29f1ac",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "seconds": 0.025
+    },
+    {
+      "case": "reject-29",
+      "version": "v2",
+      "args": [
+        "project",
+        "handoff",
+        "--submit",
+        "--formal"
+      ],
+      "exit": 2,
+      "status": "error",
+      "stdoutSha256": "b0199abb3ff08d4b6caf923b0dff3f47eb0bcb0372f5981be09c9b9ded29f1ac",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "seconds": 0.024
+    },
+    {
+      "case": "reject-30",
+      "version": "v2",
+      "args": [
+        "run",
+        "testbench",
+        "--check",
+        "a.js",
+        "--flow",
+        "rtl"
+      ],
+      "exit": 2,
+      "status": "error",
+      "stdoutSha256": "fc2611b24e2a1c46a2aab5cf5aa969341b61d4c9f678c7a16bd8a328d216dcc1",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "seconds": 0.022
+    },
+    {
+      "case": "reject-31",
+      "version": "v2",
+      "args": [
+        "run",
+        "wave",
+        "--wave",
+        "a",
+        "--binding",
+        "b"
+      ],
+      "exit": 2,
+      "status": "error",
+      "stdoutSha256": "e982e88c43375a6bab43cee6bdf894f29b64520265065c2ed21ebecffdb29cac",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "seconds": 0.028
+    },
+    {
+      "case": "reject-32",
+      "version": "v2",
+      "args": [
+        "run",
+        "wave",
+        "--file",
+        "a",
+        "--file",
+        "b"
+      ],
+      "exit": 2,
+      "status": "error",
+      "stdoutSha256": "e982e88c43375a6bab43cee6bdf894f29b64520265065c2ed21ebecffdb29cac",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "seconds": 0.034
+    },
+    {
+      "case": "reject-33",
+      "version": "v2",
+      "args": [
+        "run",
+        "formal-equiv"
+      ],
+      "exit": 2,
+      "status": "error",
+      "stdoutSha256": "1523fd31319f22118d97688388247b94ecfcecae6c692dcdd234c6f531117e57",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "seconds": 0.023
+    },
+    {
+      "case": "reject-34",
+      "version": "v2",
+      "args": [
+        "run",
+        "lint",
+        "--request",
+        "a",
+        "--solution",
+        "."
+      ],
+      "exit": 2,
+      "status": "error",
+      "stdoutSha256": "e33fdbb460df5785c0b96aa3ea767938a9593ffe5f7e6b394d27d6193f36e624",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "seconds": 0.022
+    },
+    {
+      "case": "reject-35",
+      "version": "v2",
+      "args": [
+        "run",
+        "synth",
+        "--request",
+        "a",
+        "--request",
+        "b"
+      ],
+      "exit": 2,
+      "status": "error",
+      "stdoutSha256": "e33fdbb460df5785c0b96aa3ea767938a9593ffe5f7e6b394d27d6193f36e624",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "seconds": 0.024
+    },
+    {
+      "case": "reject-36",
+      "version": "v2",
+      "args": [
+        "list",
+        "library",
+        "--all",
+        "--module",
+        "x"
+      ],
+      "exit": 2,
+      "status": "error",
+      "stdoutSha256": "b86584874b323d29871eff5759403f849a6b9268dfd832bcbf26b3ff6d0a3424",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "seconds": 0.024
+    },
+    {
+      "case": "reject-37",
+      "version": "v2",
+      "args": [
+        "list",
+        "template",
+        "--all",
+        "x"
+      ],
+      "exit": 2,
+      "status": "error",
+      "stdoutSha256": "b86584874b323d29871eff5759403f849a6b9268dfd832bcbf26b3ff6d0a3424",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "seconds": 0.023
+    },
+    {
+      "case": "reject-38",
+      "version": "v2",
+      "args": [
+        "project",
+        "package",
+        "--generated-only",
+        "--out",
+        "a.zip",
+        "--tb",
+        "x"
+      ],
+      "exit": 2,
+      "status": "error",
+      "stdoutSha256": "5c37f40bc7a2371357e411c978b22a9da76a2da0779aaea16b111a5f86ec928c",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "seconds": 0.023
+    },
+    {
+      "case": "reject-39",
+      "version": "v2",
+      "args": [
+        "run",
+        "all",
+        "--generated-only"
+      ],
+      "exit": 2,
+      "status": "error",
+      "stdoutSha256": "d970acc1210aec410c9f5bec20831882f227b89356aadfc180cfa7229964f3ee",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "seconds": 0.022
+    },
+    {
+      "case": "reject-40",
+      "version": "v2",
+      "args": [
+        "project",
+        "push",
+        "--pull"
+      ],
+      "exit": 2,
+      "status": "error",
+      "stdoutSha256": "20655ba4f5d15d20611480351421232ce60549b9a3fe603d762e64de4f63f966",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "seconds": 0.027
+    },
+    {
+      "case": "cloud-invalid-0",
+      "version": "v2",
+      "args": [
+        "auth",
+        "login",
+        "--unexpected"
+      ],
+      "exit": 2,
+      "status": "error",
+      "stdoutSha256": "20443da380a13ded39c278084741c2d18d11d4910b005ad2ab2e7e1fc89c33b1",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "seconds": 0.026
+    },
+    {
+      "case": "cloud-invalid-1",
+      "version": "v2",
+      "args": [
+        "auth",
+        "status",
+        "--unexpected"
+      ],
+      "exit": 2,
+      "status": "error",
+      "stdoutSha256": "46f918daf81a0d3c2b49ca906472d7eafe8f96ec818ffbed28a8abd52ce74791",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "seconds": 0.021
+    },
+    {
+      "case": "cloud-invalid-2",
+      "version": "v2",
+      "args": [
+        "auth",
+        "logout",
+        "--unexpected"
+      ],
+      "exit": 2,
+      "status": "error",
+      "stdoutSha256": "46f918daf81a0d3c2b49ca906472d7eafe8f96ec818ffbed28a8abd52ce74791",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "seconds": 0.023
+    },
+    {
+      "case": "cloud-invalid-3",
+      "version": "v2",
+      "args": [
+        "project",
+        "push",
+        "--unexpected"
+      ],
+      "exit": 2,
+      "status": "error",
+      "stdoutSha256": "10e2fca1e1726eeaf27078428029534b50f6031a5bfa2a598cfbc445c0a8a4fa",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "seconds": 0.023
+    },
+    {
+      "case": "cloud-invalid-4",
+      "version": "v2",
+      "args": [
+        "project",
+        "pull",
+        "--unexpected"
+      ],
+      "exit": 2,
+      "status": "error",
+      "stdoutSha256": "10e2fca1e1726eeaf27078428029534b50f6031a5bfa2a598cfbc445c0a8a4fa",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "seconds": 0.023
+    },
+    {
+      "case": "cloud-invalid-5",
+      "version": "v2",
+      "args": [
+        "project",
+        "baseline",
+        "--unexpected"
+      ],
+      "exit": 2,
+      "status": "error",
+      "stdoutSha256": "1f886733c72ff1914c72085caa1e084cc8a236fbef31c292af8c59e17079e04d",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "seconds": 0.024
+    },
+    {
+      "case": "cloud-invalid-6",
+      "version": "v2",
+      "args": [
+        "project",
+        "intent",
+        "--unexpected"
+      ],
+      "exit": 2,
+      "status": "error",
+      "stdoutSha256": "1f886733c72ff1914c72085caa1e084cc8a236fbef31c292af8c59e17079e04d",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "seconds": 0.026
+    },
+    {
+      "case": "cloud-invalid-7",
+      "version": "v2",
+      "args": [
+        "project",
+        "evidence",
+        "--submit",
+        "--unexpected"
+      ],
+      "exit": 2,
+      "status": "error",
+      "stdoutSha256": "1f886733c72ff1914c72085caa1e084cc8a236fbef31c292af8c59e17079e04d",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "seconds": 0.026
+    },
+    {
+      "case": "cloud-invalid-8",
+      "version": "v2",
+      "args": [
+        "project",
+        "handoff",
+        "--submit",
+        "--unexpected"
+      ],
+      "exit": 3,
+      "status": "unchecked",
+      "stdoutSha256": "bc8b1b5e931fa5ea8d9c03a16e66f49384a3b5df5d762368f4fbb16bba70cf50",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "seconds": 0.024
+    },
+    {
+      "case": "project-new",
+      "version": "v2",
+      "args": [
+        "project",
+        "new",
+        "--out-dir",
+        "new",
+        "--template",
+        "blank",
+        "--name",
+        "CommandV2",
+        "--top",
+        "demo"
+      ],
+      "exit": 0,
+      "status": "completed",
+      "stdoutSha256": "b7eaecd2ea305f0004bc5a13715469e0fae5eb8dbcfbcbf1d78a69e86bc41913",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "seconds": 0.032
+    },
+    {
+      "case": "01-combinational-check",
+      "version": "v2",
+      "args": [
+        "run",
+        "testbench",
+        "--check",
         "testbench/smoke.js"
       ],
       "exit": 0,
       "status": "passed",
       "stdoutSha256": "49d2b45c1eb349cdbaa0b78f8105f400fa4dd9ce7f3e57d034591783ef2dc86b",
       "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "seconds": 3.276
+      "seconds": 3.469
     },
     {
       "case": "01-combinational-rtl",
+      "version": "v2",
       "args": [
         "run",
         "testbench",
@@ -179,10 +1040,11 @@
       "status": "passed",
       "stdoutSha256": "cc83922e8b9b7b06c023215c37d32e8c5c77a4848335bbcc9faa83636b9983c9",
       "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "seconds": 6.019
+      "seconds": 6.993
     },
     {
       "case": "01-combinational-netlist",
+      "version": "v2",
       "args": [
         "run",
         "testbench",
@@ -197,10 +1059,11 @@
       "status": "passed",
       "stdoutSha256": "d26b0c19bd4c16ef929259f1ea03819d0eca4862ff01320bc5eb3ea042789b2c",
       "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "seconds": 13.908
+      "seconds": 15.122
     },
     {
       "case": "01-combinational-lint",
+      "version": "v2",
       "args": [
         "run",
         "lint",
@@ -211,10 +1074,11 @@
       "status": "passed",
       "stdoutSha256": "785367fadee7b9dda7f01a9568c3f79728ab6f1b8028831e8676169110f516c5",
       "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "seconds": 3.687
+      "seconds": 3.851
     },
     {
       "case": "01-combinational-synth",
+      "version": "v2",
       "args": [
         "run",
         "synth",
@@ -227,24 +1091,26 @@
       "status": "completed",
       "stdoutSha256": "dd58f64608edd9d8f5922fc447c90c4f57b8c1b00df87d1ab41ac9ceb3051ee7",
       "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "seconds": 0.789
+      "seconds": 0.787
     },
     {
       "case": "02-capture-check",
+      "version": "v2",
       "args": [
-        "check",
+        "run",
         "testbench",
-        "--input",
+        "--check",
         "testbench/smoke.js"
       ],
       "exit": 0,
       "status": "passed",
       "stdoutSha256": "7269d2dd1c404621acb110566986bae18bc9bd174a47ef31982d582e23ad9c68",
       "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "seconds": 3.903
+      "seconds": 4.041
     },
     {
       "case": "02-capture-rtl",
+      "version": "v2",
       "args": [
         "run",
         "testbench",
@@ -259,10 +1125,11 @@
       "status": "passed",
       "stdoutSha256": "921f8a2c6dfd9423897d6dc7d592734b8803ce9a55459767e2809e0fb47a5f8a",
       "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "seconds": 6.954
+      "seconds": 7.366
     },
     {
       "case": "02-capture-netlist",
+      "version": "v2",
       "args": [
         "run",
         "testbench",
@@ -277,24 +1144,26 @@
       "status": "passed",
       "stdoutSha256": "23dd9a21d68e423f5f65c7afd5ff9a8d208461dfe19188a5edd5dab59c4dcf2c",
       "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "seconds": 14.868
+      "seconds": 15.718
     },
     {
       "case": "03-seeded-coverage-check",
+      "version": "v2",
       "args": [
-        "check",
+        "run",
         "testbench",
-        "--input",
+        "--check",
         "testbench/smoke.js"
       ],
       "exit": 0,
       "status": "passed",
       "stdoutSha256": "deb7972d7d06cc64e53a815972d794356e921c1f3e2fe887ccab9a8ffe88699a",
       "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "seconds": 4.077
+      "seconds": 4.325
     },
     {
       "case": "03-seeded-coverage-rtl",
+      "version": "v2",
       "args": [
         "run",
         "testbench",
@@ -309,10 +1178,11 @@
       "status": "unchecked",
       "stdoutSha256": "d977e6b0fe894a828f3e4d35bb89ba682798360056049cc04fcb64ffbce20104",
       "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "seconds": 7.351
+      "seconds": 7.249
     },
     {
       "case": "03-seeded-coverage-netlist",
+      "version": "v2",
       "args": [
         "run",
         "testbench",
@@ -327,24 +1197,26 @@
       "status": "unchecked",
       "stdoutSha256": "d977e6b0fe894a828f3e4d35bb89ba682798360056049cc04fcb64ffbce20104",
       "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "seconds": 7.219
+      "seconds": 7.321
     },
     {
       "case": "04-negative-control-check",
+      "version": "v2",
       "args": [
-        "check",
+        "run",
         "testbench",
-        "--input",
+        "--check",
         "testbench/smoke.js"
       ],
       "exit": 0,
       "status": "passed",
       "stdoutSha256": "d25c3e036afe19f5610733c3fc38fd4ec15bbec955d40722cad3c9552e6e0b69",
       "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "seconds": 3.936
+      "seconds": 4.157
     },
     {
       "case": "04-negative-control-rtl",
+      "version": "v2",
       "args": [
         "run",
         "testbench",
@@ -359,10 +1231,11 @@
       "status": "failed",
       "stdoutSha256": "40ab112f002b300faff5250935e588b6cf5a66494fce4a598dab6e3cd1dbc5d2",
       "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "seconds": 6.035
+      "seconds": 6.892
     },
     {
       "case": "04-negative-control-netlist",
+      "version": "v2",
       "args": [
         "run",
         "testbench",
@@ -377,24 +1250,26 @@
       "status": "failed",
       "stdoutSha256": "40ab112f002b300faff5250935e588b6cf5a66494fce4a598dab6e3cd1dbc5d2",
       "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "seconds": 6.784
+      "seconds": 7.687
     },
     {
       "case": "05-unchecked-suite-check",
+      "version": "v2",
       "args": [
-        "check",
+        "run",
         "testbench",
-        "--input",
+        "--check",
         "testbench/smoke.js"
       ],
       "exit": 0,
       "status": "passed",
       "stdoutSha256": "fda7ade4bef79e516f29e06dcb51a9b6a1639b20962274a877f142ce5a34e419",
       "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "seconds": 3.545
+      "seconds": 3.995
     },
     {
       "case": "05-unchecked-suite-rtl",
+      "version": "v2",
       "args": [
         "run",
         "testbench",
@@ -409,10 +1284,11 @@
       "status": "unchecked",
       "stdoutSha256": "08cc8e8ed5d95400924688d180e164c13e0297f06f8c8ae211f5619cae197d8b",
       "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "seconds": 5.972
+      "seconds": 7.573
     },
     {
       "case": "05-unchecked-suite-netlist",
+      "version": "v2",
       "args": [
         "run",
         "testbench",
@@ -427,7 +1303,75 @@
       "status": "unchecked",
       "stdoutSha256": "08cc8e8ed5d95400924688d180e164c13e0297f06f8c8ae211f5619cae197d8b",
       "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "seconds": 6.263
+      "seconds": 7.114
+    },
+    {
+      "case": "twv-case01.twv",
+      "version": "v2",
+      "args": [
+        "run",
+        "wave",
+        "--file",
+        "case01.twv",
+        "--binding",
+        "binding.json"
+      ],
+      "exit": 0,
+      "status": "completed",
+      "stdoutSha256": "c8f1a5097445b26f34783fe17267451d95446b9d588466ad0cce356e1063e2f5",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "seconds": 0.846
+    },
+    {
+      "case": "twv-case02.twv",
+      "version": "v2",
+      "args": [
+        "run",
+        "wave",
+        "--file",
+        "case02.twv",
+        "--binding",
+        "binding.json"
+      ],
+      "exit": 0,
+      "status": "completed",
+      "stdoutSha256": "01a653e5f9429a2f4e326b5ebfd20ea5d0808aea7b638d5247e8d880f8813fa3",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "seconds": 0.863
+    },
+    {
+      "case": "twv-case03.twv",
+      "version": "v2",
+      "args": [
+        "run",
+        "wave",
+        "--file",
+        "case03.twv",
+        "--binding",
+        "binding.json"
+      ],
+      "exit": 1,
+      "status": "failed",
+      "stdoutSha256": "25aca1d8a7bb089e408347f654695464691908df2ca0cdec82e0c3b4447e4524",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "seconds": 0.807
+    },
+    {
+      "case": "twv-case04.twv",
+      "version": "v2",
+      "args": [
+        "run",
+        "wave",
+        "--file",
+        "case04.twv",
+        "--binding",
+        "binding.json"
+      ],
+      "exit": 1,
+      "status": "failed",
+      "stdoutSha256": "a9d68013b69e66c745eede5b25c6ea51903a339afce50639ade404a6cf78a08e",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "seconds": 0.946
     }
   ]
 }

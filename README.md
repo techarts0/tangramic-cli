@@ -4,7 +4,7 @@
 
 Tangramic combines an agent-oriented command-line interface, the Chipgate digital design engine, reusable engineering assets and human review in the Tangramic Web workspace. Our focus is RISC-V ecosystem digital front ends for precision sensors and edge intelligence.
 
-The command is `tangramic`. This repository publishes developer contracts, example projects and engineering evidence; it does **not** contain the proprietary Chipgate implementation, commercial IP library or a licensed production installer.
+The command is `tangramic`. Current command contract v2 uses `run`, `project`, `list`, `auth`; no legacy aliases. Discover `list command --all` and group help such as `run --help`. This repository publishes developer contracts, example projects and engineering evidence; it does **not** contain the proprietary Chipgate implementation, commercial IP library or a licensed production installer.
 
 ## Start here
 
