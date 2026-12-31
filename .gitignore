@@ -1,0 +1,11 @@
+__pycache__/
+*.vvp
+*.zip
+*.exe
+*.dll
+*.lib
+*.log
+.env*
+*.pem
+*.key
+out/

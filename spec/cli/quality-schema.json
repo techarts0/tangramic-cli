@@ -1,0 +1,172 @@
+{
+  "command": "agent",
+  "schema": {
+    "$defs": {
+      "metric": {
+        "properties": {
+          "hit": {
+            "minimum": 0,
+            "type": "integer"
+          },
+          "percentage": {
+            "maximum": 100,
+            "minimum": 0,
+            "type": "number"
+          },
+          "total": {
+            "minimum": 0,
+            "type": "integer"
+          }
+        },
+        "type": [
+          "object",
+          "null"
+        ]
+      }
+    },
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "properties": {
+      "coverage": {
+        "properties": {
+          "dslLine": {
+            "$ref": "#/$defs/metric"
+          },
+          "functional": {
+            "additionalProperties": {
+              "$ref": "#/$defs/metric"
+            },
+            "type": "object"
+          },
+          "rtlBranch": {
+            "const": "unavailable"
+          },
+          "rtlLine": {
+            "const": "unavailable"
+          },
+          "toggle": {
+            "$ref": "#/$defs/metric"
+          }
+        },
+        "required": [
+          "toggle",
+          "dslLine",
+          "functional",
+          "rtlLine",
+          "rtlBranch"
+        ],
+        "type": "object"
+      },
+      "deliveryEvidence": {
+        "enum": [
+          "present",
+          "missing"
+        ]
+      },
+      "limitations": {
+        "items": {
+          "type": "string"
+        },
+        "type": "array"
+      },
+      "observedSignals": {
+        "items": {
+          "type": "string"
+        },
+        "type": "array"
+      },
+      "outputs": {
+        "properties": {
+          "checked": {
+            "minimum": 0,
+            "type": "integer"
+          },
+          "checkedNames": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "declared": {
+            "minimum": 0,
+            "type": "integer"
+          },
+          "uncheckedNames": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          }
+        },
+        "required": [
+          "declared",
+          "checked",
+          "checkedNames",
+          "uncheckedNames"
+        ],
+        "type": "object"
+      },
+      "samples": {
+        "properties": {
+          "constant": {
+            "minimum": 0,
+            "type": "integer"
+          },
+          "dutDependent": {
+            "minimum": 0,
+            "type": "integer"
+          },
+          "input": {
+            "minimum": 0,
+            "type": "integer"
+          },
+          "passed": {
+            "minimum": 0,
+            "type": "integer"
+          },
+          "qualifying": {
+            "minimum": 0,
+            "type": "integer"
+          },
+          "total": {
+            "minimum": 0,
+            "type": "integer"
+          },
+          "unclassified": {
+            "minimum": 0,
+            "type": "integer"
+          }
+        },
+        "required": [
+          "total",
+          "passed",
+          "qualifying",
+          "constant",
+          "unclassified",
+          "dutDependent",
+          "input"
+        ],
+        "type": "object"
+      },
+      "schemaVersion": {
+        "const": 1
+      },
+      "scope": {
+        "const": "executed-testbench-samples"
+      }
+    },
+    "required": [
+      "schemaVersion",
+      "scope",
+      "deliveryEvidence",
+      "samples",
+      "outputs",
+      "observedSignals",
+      "coverage",
+      "limitations"
+    ],
+    "title": "Tangramic verification quality assessment v1",
+    "type": "object"
+  },
+  "schemaVersion": 1,
+  "status": "completed"
+}

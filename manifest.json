@@ -1,0 +1,367 @@
+{
+  "schemaVersion": 1,
+  "scope": "documentation and small public synthetic examples; no engine implementation or binary",
+  "candidateProfile": "phase-wave-testbench-closeout-local-windows-r1",
+  "files": [
+    {
+      "path": ".gitattributes",
+      "bytes": 97,
+      "sha256": "4005d36c23e8e442a537f4880a7ef22d1817e5436a3eae53cd5b8869b2eff6b5"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 72,
+      "sha256": "6902d319528a4743dc71d6eb329866bcbb54e0de3878f7320c207c279327eee9"
+    },
+    {
+      "path": "cases/aquila-p24/README.md",
+      "bytes": 2618,
+      "sha256": "1b9b0c368824357a1f46a78a62a64d55bd119971a0cb0b8aab20653f2d498e04"
+    },
+    {
+      "path": "docs/commands.md",
+      "bytes": 3303,
+      "sha256": "5b789d73db8184d269c9934b7d6a6af26dd945d2c52e9b471b98fde31b15c706"
+    },
+    {
+      "path": "docs/engineering-loop.md",
+      "bytes": 2218,
+      "sha256": "ad147a3d137544668a943ef4374a04c0037d21a16abeece0456724ca1420a46b"
+    },
+    {
+      "path": "docs/getting-started.md",
+      "bytes": 1994,
+      "sha256": "2db7518d065a16504077ff4c5cd7e499161076be0c6e4cc970290e029b38984d"
+    },
+    {
+      "path": "examples/dsl/01-combinational/oracle.sv",
+      "bytes": 271,
+      "sha256": "71ade40591964cf21aff8dc9212b555a6e92f5f8e9858fe0464a61e7c20574db"
+    },
+    {
+      "path": "examples/dsl/01-combinational/rtl/design.sv",
+      "bytes": 81,
+      "sha256": "778f0375c19d835b22be9e774096fd64b01d5ad2e31a713d58fa0f68b4da590f"
+    },
+    {
+      "path": "examples/dsl/01-combinational/solution.json",
+      "bytes": 360,
+      "sha256": "38de9139dbc2a35b8fcb61253f29b1337032846935ba084f7486fecc19444b27"
+    },
+    {
+      "path": "examples/dsl/01-combinational/testbench/smoke.js",
+      "bytes": 260,
+      "sha256": "eb09f3e43dea143ea54c6bdfa37b489cd75c24c113a6b057fca8b45b045e2644"
+    },
+    {
+      "path": "examples/dsl/02-capture/oracle.sv",
+      "bytes": 320,
+      "sha256": "8c3160f074c8e57c4c9bf01236a889a09cb5df6cfa5bce9d1da2c986a5dcda6c"
+    },
+    {
+      "path": "examples/dsl/02-capture/rtl/design.sv",
+      "bytes": 152,
+      "sha256": "26df22af8237e7be54674370a0549fe7ccaf25d20a41f8e5e40f086e6908c381"
+    },
+    {
+      "path": "examples/dsl/02-capture/solution.json",
+      "bytes": 358,
+      "sha256": "78ba70a18b449423c8dd204f985ce19b867be7a7333e08b2739f20e305575039"
+    },
+    {
+      "path": "examples/dsl/02-capture/testbench/smoke.js",
+      "bytes": 389,
+      "sha256": "423d860a28653adc8f417116d47aaadf6ac86a83ddc6c18cb5de3c85e3dddff3"
+    },
+    {
+      "path": "examples/dsl/03-seeded-coverage/rtl/design.sv",
+      "bytes": 77,
+      "sha256": "62a93c0f2fbe25f5bd4f2f163a73ff63ed480e2a3a642527d0a34e4ab1ac7b0e"
+    },
+    {
+      "path": "examples/dsl/03-seeded-coverage/solution.json",
+      "bytes": 365,
+      "sha256": "14cb0efaeb827ef1b36b3a82637982dc3584df3032c44e59433efd4fee09de70"
+    },
+    {
+      "path": "examples/dsl/03-seeded-coverage/testbench/smoke.js",
+      "bytes": 330,
+      "sha256": "d06f9202f27c76c0d5f3ca9d7774b3b2d31b8ccfaf796f58adb6d1db9e41566b"
+    },
+    {
+      "path": "examples/dsl/04-negative-control/rtl/design.sv",
+      "bytes": 81,
+      "sha256": "778f0375c19d835b22be9e774096fd64b01d5ad2e31a713d58fa0f68b4da590f"
+    },
+    {
+      "path": "examples/dsl/04-negative-control/solution.json",
+      "bytes": 363,
+      "sha256": "05a8988095c5b483e79a2a5422287e57f883b4d42749ca303a3763b271f9b0ca"
+    },
+    {
+      "path": "examples/dsl/04-negative-control/testbench/smoke.js",
+      "bytes": 112,
+      "sha256": "27a9e428c6b9fe4586c2ba3de28539d43ee2f9dec8c0433fe5137439c41b568c"
+    },
+    {
+      "path": "examples/dsl/05-unchecked-suite/rtl/design.sv",
+      "bytes": 81,
+      "sha256": "778f0375c19d835b22be9e774096fd64b01d5ad2e31a713d58fa0f68b4da590f"
+    },
+    {
+      "path": "examples/dsl/05-unchecked-suite/solution.json",
+      "bytes": 362,
+      "sha256": "4e07bd7520b09737970decb0eb13610dbf40326cda89ba4c2b80f067f610736c"
+    },
+    {
+      "path": "examples/dsl/05-unchecked-suite/testbench/smoke.js",
+      "bytes": 156,
+      "sha256": "8757c30f96b7ae2ac9e5993184ce30eb2f8003fc6557d9f137d1a2fc55f1da87"
+    },
+    {
+      "path": "examples/LICENSE",
+      "bytes": 1079,
+      "sha256": "b42be8ecad4180a5fec7be536fe8a2eb1310ae9d1dc7bd0b051ac80f926c4e4b"
+    },
+    {
+      "path": "examples/README.md",
+      "bytes": 1548,
+      "sha256": "8188b4083b90c1a361455e07dcfab8af0a7db81a5df2f214ae99756acd4b2113"
+    },
+    {
+      "path": "examples/replay.py",
+      "bytes": 4248,
+      "sha256": "ae6c79cc0d3ca6a61c9806625dc234b65ed8cfc6142b47045e071c8822849727"
+    },
+    {
+      "path": "examples/twv/binding.json",
+      "bytes": 1056,
+      "sha256": "b9e49385af2250c07a69347fb266f642260b2348986c4480eec50443fd90bd20"
+    },
+    {
+      "path": "examples/twv/case01.twv",
+      "bytes": 2770,
+      "sha256": "aa1e668dfb0fb45fcd2da52e77e82d986ff2180124cba33d1be5a159d831c2bd"
+    },
+    {
+      "path": "examples/twv/case01.vcd",
+      "bytes": 7744,
+      "sha256": "5b2057b89288d60c3261c9d8ea4ba4de4943ae42faaffdcdd0bc37da70fef551"
+    },
+    {
+      "path": "examples/twv/case02.twv",
+      "bytes": 2770,
+      "sha256": "1da1abb97694d9a823a4554a8dcc00290c67b8b2a0a79546203cbb3f0b5981de"
+    },
+    {
+      "path": "examples/twv/case02.vcd",
+      "bytes": 7744,
+      "sha256": "2cf8b031a6fb1f5a8929a307ebd6734203a60f00248cf43776bee6a86c480a40"
+    },
+    {
+      "path": "examples/twv/case03.twv",
+      "bytes": 2770,
+      "sha256": "bf8f1b13e624d8b7ff3f1a8eb7e10a1d050a4c8e89eb49122e74a3f83a9aa320"
+    },
+    {
+      "path": "examples/twv/case03.vcd",
+      "bytes": 7744,
+      "sha256": "99e3490e3888961e15529330f52eae05f9d8c7a00a10a870adabb2fd1ab42ebb"
+    },
+    {
+      "path": "examples/twv/case04.twv",
+      "bytes": 2808,
+      "sha256": "c63da326a3b255916ad8fbae50e186ca88c8b017218c5a57eff2533ab6890581"
+    },
+    {
+      "path": "examples/twv/case04.vcd",
+      "bytes": 7812,
+      "sha256": "4014099803c890a6518830fb8a60d6ce8d4f7f0231782e0c568bdf7e514e8eb0"
+    },
+    {
+      "path": "examples/twv/README.md",
+      "bytes": 1186,
+      "sha256": "67468e67555cfc968b088bb911aa7f0776f966ab78bd104a128cfd30be50cd7d"
+    },
+    {
+      "path": "LICENSE.md",
+      "bytes": 1416,
+      "sha256": "d866aefa1b4685d0564afbc3ee6ed3cf7b3fa14a09900428512f8774e12ae435"
+    },
+    {
+      "path": "mcp/historical-tools-v1.json",
+      "bytes": 21052,
+      "sha256": "b9294f9fc3b5e02c64abdf3e1a407e141ab3a76bfefc1d9e52af232487d2209f"
+    },
+    {
+      "path": "mcp/README.md",
+      "bytes": 989,
+      "sha256": "5dc1c71d8f2207a9f1fb3b237498b787fddeb98d10d4f926f5119c10777df209"
+    },
+    {
+      "path": "NOTICE.md",
+      "bytes": 720,
+      "sha256": "a7ff43e19235fb5d64ff3d73c5834ee9d5e0d490cd31826635713af52ab28514"
+    },
+    {
+      "path": "qualification/current/closeout-controls.json",
+      "bytes": 9066,
+      "sha256": "8565a0a592a84c4f8595abe1e827493c1bb60e512a9ddd68e50163dae9378e5f"
+    },
+    {
+      "path": "qualification/current/command-replay.json",
+      "bytes": 12032,
+      "sha256": "73309bf45609fde2dd19abeb29c7e918e56f757b0889e79b169f091e17d8aa6c"
+    },
+    {
+      "path": "qualification/current/dsl-observations.json",
+      "bytes": 13407,
+      "sha256": "59b54f8fe9bccc8a02b78208b627fc9e6b3cad77073afb373daf58a89fe2d0a3"
+    },
+    {
+      "path": "qualification/current/icarus-oracle.json",
+      "bytes": 718,
+      "sha256": "51c934bb2879fccd58b4bd1b2300374c8203e7e06a822a81fd2bfa2b18534070"
+    },
+    {
+      "path": "qualification/current/release-pin.json",
+      "bytes": 2137,
+      "sha256": "82dc343b47743eb8c164c990016bc900bfd63251225029fa106aa70ed49197d3"
+    },
+    {
+      "path": "qualification/current/twv-cross-runtime-controls.json",
+      "bytes": 2264,
+      "sha256": "066e71248d2ab8635398967834179d5be8dedd50951e4bf6a19c12cadd71468a"
+    },
+    {
+      "path": "qualification/current/twv-observations.json",
+      "bytes": 2406,
+      "sha256": "6a7891715b9cf87deff7faf5afba81ebf2bf835b69624947b8281576234bbd95"
+    },
+    {
+      "path": "qualification/current/uvm-trace-controls.json",
+      "bytes": 2609,
+      "sha256": "46dd199f6e4f2d27ec173e5de33eb45a04822a0fd265b6e4e7f585a38f26e0b0"
+    },
+    {
+      "path": "qualification/historical/evidence-index.json",
+      "bytes": 1511,
+      "sha256": "0fb2056b05624a675a2002c0abb9cba42a84d2237556e24831f0dfe6aa8396fd"
+    },
+    {
+      "path": "qualification/historical/README.md",
+      "bytes": 3279,
+      "sha256": "6042cf586f639d6f65b49f75397104ddae3bca806a89a69b67940873a41c25f3"
+    },
+    {
+      "path": "qualification/README.md",
+      "bytes": 2533,
+      "sha256": "e77015e9df56221ff6094cc17618c0e25456c118158f14a5c1361d80381e9cd5"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2718,
+      "sha256": "e460ff34cb3a634dfa7db1de54339f91b95c99d7d41bdcca86f300f8b06f3fd1"
+    },
+    {
+      "path": "release-notes/README.md",
+      "bytes": 933,
+      "sha256": "1022fa64ceb25a53de91fb1a01fe1bf568f75761c0193ce6e0d07c66e5cff424"
+    },
+    {
+      "path": "skill/SKILL.md",
+      "bytes": 5957,
+      "sha256": "5a7d03d1a9ee5d1f6bfe8b4b9b1106dc05a40b0896b940dfb9cf5486e86b1063"
+    },
+    {
+      "path": "spec/cli/agent-list.json",
+      "bytes": 10352,
+      "sha256": "d1e75fa00136b0c9f5e0107513bbf357c617411d70cf390fe826f54f2dbaa8df"
+    },
+    {
+      "path": "spec/cli/capabilities.json",
+      "bytes": 1598,
+      "sha256": "bacda67a16ae4d79cc5cf579ed4d58d2daef0da7137d6b59cdf955808cdfd5d2"
+    },
+    {
+      "path": "spec/cli/component-schema.json",
+      "bytes": 5721,
+      "sha256": "161079653e877ed1d05c66fa35a743ca34c0423fa50e2d641d5a0e7a93802db6"
+    },
+    {
+      "path": "spec/cli/help.txt",
+      "bytes": 6459,
+      "sha256": "106eaec203e986a96545b08f62d2dd9e965ecad13e5c558cfd5e039102855338"
+    },
+    {
+      "path": "spec/cli/manifest-schema.json",
+      "bytes": 11738,
+      "sha256": "004758df8ec827091017d52be74aa3f1e0ad65aea6d0095e86f4391e3d0fc1aa"
+    },
+    {
+      "path": "spec/cli/mcp-negative.json",
+      "bytes": 174,
+      "sha256": "67392bdd06140e8c9ce10c68411944134f462bbf9eafc9393965a382da631215"
+    },
+    {
+      "path": "spec/cli/pdk-schema.json",
+      "bytes": 1662,
+      "sha256": "0f00e5790297ad8970fb43c936147b292767996271b38503498929a426c181b0"
+    },
+    {
+      "path": "spec/cli/qualification-info.json",
+      "bytes": 554,
+      "sha256": "4eae2d2ce1eeee2eb1e113ccc0498642f6cc710f730ae2c5955b1e94efb1160f"
+    },
+    {
+      "path": "spec/cli/quality-schema.json",
+      "bytes": 3641,
+      "sha256": "e4fe5f158b1ad04f1d57ee449eaa79a065a3c3d9c3bdc714878018830c9dae29"
+    },
+    {
+      "path": "spec/cli/report-schema.json",
+      "bytes": 4721,
+      "sha256": "69b182db874a26da18172815abe3182e66e6b7071f7a7238f8528e5402a50313"
+    },
+    {
+      "path": "spec/cli/sta-schema.json",
+      "bytes": 1841,
+      "sha256": "901ce2db3e91bb11eeaa47773d89407c0334fbf58bcbcb251703a99735acd846"
+    },
+    {
+      "path": "spec/cli/version.json",
+      "bytes": 131,
+      "sha256": "03bf3d2515263999f112efc700cc3d0f4e1b38a5e8151ab35778abf4987c861b"
+    },
+    {
+      "path": "spec/dsl/AGENT-GUIDE.md",
+      "bytes": 2064,
+      "sha256": "829bcbd91f3c9f29cea8f0b230b30af8a753e19870ddd4859563502f0e313f9f"
+    },
+    {
+      "path": "spec/dsl/QUALIFICATION.md",
+      "bytes": 1417,
+      "sha256": "b7c494455abae9444e4da1a587f415ff975746bbf7fa365e10db8e24e50ef0c3"
+    },
+    {
+      "path": "spec/dsl/SPEC.md",
+      "bytes": 11509,
+      "sha256": "6cbd176092fa9b8e0ccffda038a2bef015430ac354caaa2f36aaa32bb5ef0dc5"
+    },
+    {
+      "path": "spec/README.md",
+      "bytes": 1017,
+      "sha256": "ed7d18331ed1125d5d7ddcd611e746bd158e128eedc23bda018f851757aa29ae"
+    },
+    {
+      "path": "spec/twv/SPEC.md",
+      "bytes": 4811,
+      "sha256": "73bb073af4f23c1dd1552d72dca54a61e80cba281abeca9cd505bd48e4a79fec"
+    }
+  ],
+  "license": {
+    "documentationAndEvidence": "CC-BY-4.0",
+    "originalExampleSourceAndInputs": "MIT",
+    "scope": "LICENSE.md"
+  }
+}

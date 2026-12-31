@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "protocol": "axi4-lite",
+  "instance": "dut",
+  "sampling": "before-edge",
+  "clock": "tb.clk",
+  "reset": {
+    "key": "tb.rst",
+    "active": "1"
+  },
+  "window": null,
+  "maxStallCycles": null,
+  "channels": [
+    {
+      "name": "AR",
+      "valid": "tb.arvalid",
+      "ready": "tb.arready",
+      "payload": [
+        "tb.araddr[7:0]"
+      ]
+    },
+    {
+      "name": "AW",
+      "valid": "tb.awvalid",
+      "ready": "tb.awready",
+      "payload": [
+        "tb.awaddr[7:0]"
+      ]
+    },
+    {
+      "name": "B",
+      "valid": "tb.bvalid",
+      "ready": "tb.bready",
+      "payload": [
+        "tb.bresp[1:0]"
+      ]
+    },
+    {
+      "name": "R",
+      "valid": "tb.rvalid",
+      "ready": "tb.rready",
+      "payload": [
+        "tb.rdata[31:0]",
+        "tb.rresp[1:0]"
+      ]
+    },
+    {
+      "name": "W",
+      "valid": "tb.wvalid",
+      "ready": "tb.wready",
+      "payload": [
+        "tb.wdata[31:0]",
+        "tb.wstrb[3:0]"
+      ]
+    }
+  ]
+}

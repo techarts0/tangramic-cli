@@ -1,0 +1,57 @@
+{
+  "scope": "Windows x64 local development preview, not distributed here or production qualified",
+  "toolVersion": "0.1.0-native-local-qualification",
+  "profile": "phase-wave-testbench-closeout-local-windows-r1",
+  "archiveName": "tangramic-0.1.0-wave-testbench-closeout-preview-win-x64.zip",
+  "archiveSha256": "ef59ff9742a416ef10c922a7cb3afea5c82c7c54c27adf2c8f8b216d2f484bd5",
+  "archiveBytes": 20233372,
+  "unpackedBytes": 65935957,
+  "packageFiles": {
+    "chipgate-engine.exe": {
+      "bytes": 6594048,
+      "sha256": "abfb1a53430ab40e3ff8b93d2d1982e0ab0a73722ca29fa6a4ed7da1e6b640c3"
+    },
+    "PREVIEW-PIN.json": {
+      "bytes": 2206,
+      "sha256": "fe463e16e8198486f6aabec509d30c39a2de9efeb27a80577bac1a4be379ee56"
+    },
+    "README-preview.txt": {
+      "bytes": 635,
+      "sha256": "4769e8d462e64896fd410f553bb56b3f7f01c1e35bd7b60bf4e08d845c075c88"
+    },
+    "reference-asap7-invbuf.lib": {
+      "bytes": 309886,
+      "sha256": "a4ceb32e418e1aac8667e28fbd8e9e46baf520180be4db075598a4d7c681a56e"
+    },
+    "reference-asap7-seq.lib": {
+      "bytes": 1512690,
+      "sha256": "57a0b403485b99ebd676942af4673ac086b86c7c75fbdc3e5c0038501dd22ba3"
+    },
+    "reference-nangate45.lib": {
+      "bytes": 6692032,
+      "sha256": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1"
+    },
+    "reference-sky130.lib": {
+      "bytes": 12800135,
+      "sha256": "ec0e1067a35c8bf20b11e58d1e8ac53326067e4dac84a125cc1b917a3518d0d9"
+    },
+    "tangramic-package.json": {
+      "bytes": 645,
+      "sha256": "a6b277ca52763db1d4d84311e76faa9fce71aed6398411a84373a52f90d72ab1"
+    },
+    "tangramic-project-worker-wave-r1.exe": {
+      "bytes": 16844800,
+      "sha256": "dfc62caf6ef27a0216fc32c9802ab5aa228134777ff7a9da8d67b3ce2fa666b5"
+    },
+    "tangramic.exe": {
+      "bytes": 8243712,
+      "sha256": "d4523c854f191c4c4f699c15b62521c7b1639cb7736a11690e949868c8b1603e"
+    },
+    "verification-delivery-guest-qualification-r6.exe": {
+      "bytes": 12935168,
+      "sha256": "35ae281ed8b863b470edff79678d3bed61844d51d9b4f17ebbea78465c58d318"
+    }
+  },
+  "denoRequired": false,
+  "productionReady": false
+}

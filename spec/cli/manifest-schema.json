@@ -1,0 +1,492 @@
+{
+  "command": "agent",
+  "schema": {
+    "$defs": {
+      "hash": {
+        "pattern": "^[0-9a-f]{64}$",
+        "type": "string"
+      },
+      "strings": {
+        "items": {
+          "type": "string"
+        },
+        "type": "array"
+      }
+    },
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "allOf": [
+      {
+        "else": {
+          "properties": {
+            "reproduction": {
+              "properties": {
+                "project": {
+                  "const": "solution.json"
+                }
+              }
+            }
+          }
+        },
+        "if": {
+          "properties": {
+            "schemaVersion": {
+              "const": 3
+            }
+          }
+        },
+        "then": {
+          "properties": {
+            "reproduction": {
+              "properties": {
+                "project": {
+                  "const": "delivery.json"
+                }
+              }
+            },
+            "verification": {
+              "properties": {
+                "simulation": {
+                  "properties": {
+                    "engine": {
+                      "enum": [
+                        "tangram-rust-rtl-v1",
+                        "chipgate-native-rtl-guest"
+                      ]
+                    }
+                  }
+                }
+              },
+              "required": [
+                "standardAssets"
+              ]
+            }
+          }
+        }
+      },
+      {
+        "else": {
+          "properties": {
+            "verification": {
+              "properties": {
+                "simulation": {
+                  "properties": {
+                    "engine": {
+                      "enum": [
+                        "tangramic-rtl",
+                        "tangram-rust-rtl-v1"
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "if": {
+          "properties": {
+            "tool": {
+              "properties": {
+                "runtime": {
+                  "const": "native-rust-quickjs"
+                }
+              },
+              "required": [
+                "runtime"
+              ]
+            }
+          },
+          "required": [
+            "tool"
+          ]
+        },
+        "then": {
+          "properties": {
+            "designHashAlgorithm": {
+              "const": "native-ordered-source-receipt-v1"
+            },
+            "qualification": {
+              "const": "unchecked"
+            },
+            "schemaVersion": {
+              "const": 3
+            },
+            "verification": {
+              "properties": {
+                "simulation": {
+                  "properties": {
+                    "engine": {
+                      "const": "chipgate-native-rtl-guest"
+                    },
+                    "hostBoundEvidence": {
+                      "properties": {
+                        "qualifiedKnownConstantOutput": {
+                          "minimum": 1,
+                          "type": "integer"
+                        },
+                        "unknownOutputRows": {
+                          "const": 0
+                        }
+                      },
+                      "required": [
+                        "qualifiedKnownConstantOutput",
+                        "unknownOutputRows"
+                      ]
+                    },
+                    "quality": {
+                      "properties": {
+                        "deliveryEvidence": {
+                          "const": "present"
+                        }
+                      }
+                    }
+                  },
+                  "required": [
+                    "quality",
+                    "hostBoundEvidence"
+                  ]
+                }
+              },
+              "required": [
+                "standardAssets",
+                "provenance",
+                "lint",
+                "simulation"
+              ]
+            }
+          },
+          "required": [
+            "qualification",
+            "designHashAlgorithm"
+          ]
+        }
+      }
+    ],
+    "properties": {
+      "design": {
+        "properties": {
+          "compilationOrder": {
+            "$ref": "#/$defs/strings"
+          },
+          "ip": {
+            "items": {
+              "properties": {
+                "dependencies": {
+                  "$ref": "#/$defs/strings"
+                },
+                "name": {
+                  "type": "string"
+                },
+                "sourceSha256": {
+                  "$ref": "#/$defs/hash"
+                },
+                "version": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "name",
+                "version",
+                "sourceSha256",
+                "dependencies"
+              ],
+              "type": "object"
+            },
+            "type": "array"
+          },
+          "modules": {
+            "$ref": "#/$defs/strings"
+          },
+          "parameters": {
+            "properties": {
+              "status": {
+                "enum": [
+                  "resolved",
+                  "unresolved"
+                ]
+              }
+            },
+            "required": [
+              "status",
+              "topOverrides"
+            ],
+            "type": "object"
+          },
+          "top": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "top",
+          "parameters",
+          "modules",
+          "ip",
+          "compilationOrder"
+        ],
+        "type": "object"
+      },
+      "designHash": {
+        "$ref": "#/$defs/hash"
+      },
+      "ipQualification": {
+        "required": [
+          "cases",
+          "modules",
+          "limits"
+        ],
+        "type": "object"
+      },
+      "limitations": {
+        "$ref": "#/$defs/strings"
+      },
+      "name": {
+        "type": "string"
+      },
+      "reproduction": {
+        "properties": {
+          "commands": {
+            "items": {
+              "$ref": "#/$defs/strings"
+            },
+            "type": "array"
+          },
+          "hashAlgorithm": {
+            "const": "SHA-256"
+          },
+          "manifestExcludedFromFileHashes": {
+            "const": true
+          },
+          "project": {
+            "enum": [
+              "solution.json",
+              "delivery.json"
+            ]
+          },
+          "workingDirectory": {
+            "const": "."
+          }
+        },
+        "required": [
+          "project",
+          "workingDirectory",
+          "commands",
+          "hashAlgorithm",
+          "manifestExcludedFromFileHashes"
+        ],
+        "type": "object"
+      },
+      "schemaVersion": {
+        "enum": [
+          2,
+          3
+        ]
+      },
+      "seed": {
+        "minimum": 0,
+        "type": "integer"
+      },
+      "sha256": {
+        "additionalProperties": {
+          "$ref": "#/$defs/hash"
+        },
+        "type": "object"
+      },
+      "template": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "tool": {
+        "oneOf": [
+          {
+            "not": {
+              "required": [
+                "runtime"
+              ]
+            },
+            "properties": {
+              "name": {
+                "const": "tangramic-cli"
+              }
+            },
+            "required": [
+              "deno"
+            ]
+          },
+          {
+            "not": {
+              "required": [
+                "deno"
+              ]
+            },
+            "properties": {
+              "name": {
+                "const": "tangramic"
+              },
+              "rtlEngine": {
+                "const": "chipgate-native-rtl-guest"
+              }
+            },
+            "required": [
+              "runtime"
+            ]
+          }
+        ],
+        "properties": {
+          "deno": {
+            "type": "string"
+          },
+          "engineeringSchema": {
+            "const": 1
+          },
+          "name": {
+            "enum": [
+              "tangramic-cli",
+              "tangramic"
+            ]
+          },
+          "rtlEngine": {
+            "type": "string"
+          },
+          "runtime": {
+            "const": "native-rust-quickjs"
+          },
+          "version": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "name",
+          "version",
+          "rtlEngine",
+          "engineeringSchema"
+        ],
+        "type": "object"
+      },
+      "top": {
+        "type": "string"
+      },
+      "verification": {
+        "properties": {
+          "netlist": {
+            "properties": {
+              "comparison": {
+                "properties": {
+                  "compared": {
+                    "minimum": 1,
+                    "type": "integer"
+                  },
+                  "scope": {
+                    "const": "testbench-assertion-samples"
+                  },
+                  "status": {
+                    "const": "passed"
+                  }
+                },
+                "required": [
+                  "status",
+                  "compared",
+                  "scope"
+                ],
+                "type": "object"
+              },
+              "netlist": {
+                "type": "string"
+              },
+              "simulation": {
+                "type": "string"
+              },
+              "synthesis": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "synthesis",
+              "simulation",
+              "netlist",
+              "comparison"
+            ],
+            "type": "object"
+          },
+          "simulation": {
+            "properties": {
+              "engine": {
+                "enum": [
+                  "tangramic-rtl",
+                  "tangram-rust-rtl-v1",
+                  "chipgate-native-rtl-guest"
+                ]
+              },
+              "quality": {
+                "properties": {
+                  "deliveryEvidence": {
+                    "enum": [
+                      "present",
+                      "missing"
+                    ]
+                  },
+                  "schemaVersion": {
+                    "const": 1
+                  },
+                  "scope": {
+                    "const": "executed-testbench-samples"
+                  }
+                },
+                "required": [
+                  "schemaVersion",
+                  "scope",
+                  "deliveryEvidence"
+                ],
+                "type": "object"
+              },
+              "report": {
+                "type": "string"
+              },
+              "seed": {
+                "minimum": 0,
+                "type": "integer"
+              },
+              "status": {
+                "const": "passed"
+              }
+            },
+            "required": [
+              "status",
+              "report",
+              "engine",
+              "seed"
+            ],
+            "type": "object"
+          },
+          "standardAssets": {
+            "const": "verification/assets.json"
+          }
+        },
+        "required": [
+          "lint",
+          "simulation"
+        ],
+        "type": "object"
+      }
+    },
+    "required": [
+      "schemaVersion",
+      "name",
+      "template",
+      "top",
+      "designHash",
+      "seed",
+      "tool",
+      "design",
+      "ipQualification",
+      "verification",
+      "limitations",
+      "reproduction",
+      "sha256"
+    ],
+    "title": "Tangramic delivery manifest (2: internal workspace, 3: standard verification)",
+    "type": "object"
+  },
+  "schemaVersion": 1,
+  "status": "completed"
+}

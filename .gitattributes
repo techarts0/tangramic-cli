@@ -1,0 +1,3 @@
+# Preserve exact fixture and evidence bytes; hashes bind published content.
+* -text
+*.twv binary

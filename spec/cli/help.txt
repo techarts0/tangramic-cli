@@ -1,0 +1,48 @@
+Tangramic Native standalone qualification candidate (Windows, not production release)
+  tangramic --help | --version | --qualification-info
+  tangramic login --server ORIGIN --email EMAIL --password-stdin | whoami | logout
+  tangramic agent list | agent schema component|manifest|report|quality|sta
+  tangramic project --new --out-dir NEW_CHILD [--template blank|ID] [--name NAME] [--top TOP]
+  tangramic templates list | templates show --template ID
+  tangramic library list|components [--query TEXT] | library show --module NAME
+  tangramic project --push --tenant-id UUID [--solution .] [--receipt FILE.json] [--out NEW.json] [--doc docs/NAME]
+  tangramic project --pull --solution-id UUID --tenant-id UUID --out-dir NEW_CHILD
+  tangramic project baseline --receipt CLOUD.json --out BASELINE.json
+  tangramic project intent --receipt CLOUD.json --baseline BASELINE.json --out INTENT.json
+  tangramic evidence submit --receipt CLOUD.json --baseline BASELINE.json --report LOCAL_REPORT.json --out RECEIPT.json [--submission-id UUID] [--defect-title TITLE --defect-description TEXT --priority Medium]
+  tangramic run lint [--solution .] [--fail-on error|warning|info]
+  tangramic run testbench|simulate [--solution .] [--tb NAME] [--flow rtl|netlist] [--cloud-receipt CLOUD.json --baseline BASELINE.json]
+  tangramic run synth [--solution .] --out NAME.json [--timeout-ms N]
+  tangramic check testbench --input FILE.js
+  tangramic run package|all [--solution .] [--tb NAME] [--fail-on error|warning|info] --out NAME.zip
+  tangramic run package --generated-only --out NAME.zip
+  tangramic chipgate capabilities
+  tangramic chipgate lint|domainAnalysis|estimatePpa|synthesize|replay --request FILE.json [--timeout-ms N]
+  tangramic chipgate formalEquiv|bmc|formalCover|formalInduct|bmcAssuming|formalCoverAssuming --request FILE.json [--timeout-ms N]
+  tangramic wave analyze --wave FILE.twv --binding FILE.json [--backend chipgate-native --engine-role unified]
+
+Local plain ordered RTL project profile, selected project cwd. Existing independently pinned engine and QuickJS helpers; Deno and PATH not required. Real local verified packages require fresh Lint and strict observed RTL/DSL checks from the same immutable snapshot. SV/UVM generated-only, independent qualification separate. Templates and library catalog generation supported; execution of template projects, formal certification, cloud evidence is self-attested, independent qualification, physical signoff, and production readiness not claimed. Unsupported paths are rejected; only explicit authenticated cloud commands use a selected origin. Accepted plan intent can be read but is not qualification; approval remains a human Web action.
+
+  tangramic sta map --netlist GENERIC.json --top TOP --lib LIB.lib --out NEW.json [--pdk nangate45|sky130]
+  tangramic sta analyze --netlist MAPPED.json --top TOP --lib LIB.lib --sdc DESIGN.sdc --out NEW.json [--profile exact|scalable] [--async-release true] [--conditional-arcs true] [--trace-endpoint NAME] [--wire-model zero_rc] [--lib-extra SAME_CORNER.lib]
+  STA preview: hard limits, explicit mapped input, literal SDC, ideal clock, zero RC. No physical signoff. Full report local; stdout compact.
+
+  tangramic init --out-dir NEW_CHILD [--template blank|ID] [--name NAME] [--top TOP]
+  tangramic pdk status [--config pdk.NAME.json]
+  tangramic pdk select --reference nangate45|sky130|asap7 [--out pdk.NAME.json]
+  tangramic pdk select --lib pdk/CELL.lib [--lib-extra pdk/SAME_CORNER.lib] --corner LABEL [--out pdk.NAME.json]
+  tangramic pdk check --report REPORT.json [--config pdk.NAME.json]
+  Project STA uses selected pdk.json or explicit --pdk-config pdk.NAME.json. No explicit --lib override within a project. No raw library or configuration sync. Reference files installed locally, pinned; absent files refuse without fallback.
+Project-bound external mapped input requires --external-mapped true; a mapped artifact carrying a different selection is refused. New configuration versions are explicitly selected using --pdk-config (no overwriting old evidence).
+  tangramic pdk inspect --lib pdk/CELL.lib [--lib-extra pdk/SAME_CORNER.lib]  (read-only metadata preview)
+
+  tangramic handoff check --report REPORT.json
+  Run all/package writes verification/handoff-v1.json for observed stages; package success is separate from handoffStatus. Handoff check rechecks local snapshot and treats file observations as self-attested. Never physical signoff. --cloud-receipt + --baseline may bind a run before execution.
+  tangramic handoff submit --report REPORT.json --receipt CLOUD_RECEIPT.json --baseline BASELINE.json --out NEW_RECEIPT.json [--submission-id UUID]
+  Explicit authenticated upload of bounded source/bench/receipt digests and observed lane results only. Requires cloud and baseline pre-run binding; server validates source and recomputes policy. No wave or source upload here, no automatic qualification.
+  tangramic handoff timing --report REPORT.json --netlist GENERIC.json --sdc constraints/TIMING.sdc --sta-report-out NEW_FULL_STA.json --out NEW_HANDOFF.json [--pdk-config pdk.NAME.json]
+  Real map and pre-layout STA on exact synthesized netlist hash and current project-selected reference PDK. Preserves immutable prior report, nonreplace outputs. Fixed Nangate/Sky reference mapper only; no fallback to another PDK. Zero-RC scalable profile, asynchronous release and conditional arcs enabled, no physical signoff. New report may be submitted explicitly; qualification remains unchecked.
+  tangramic handoff formal --report REPORT.json --request formal/REQUEST.json --formal-report-out NEW_RAW_FORMAL.json --out NEW_HANDOFF.json [--timeout-ms 30000]
+  Actual formalEquiv diagnostic accepts exact ordered current project implementation sources and explicitly supplied reference only. Rechecks property request path/hash; mismatched implementation refuses. No approved property-plan coverage or tape-out signoff claim.
+  tangramic handoff external-log --report REPORT.json --delivery-dir EXTRACTED_DIR --kind sv|uvm --log evidence/RUN.log --exit-code 0 --out NEW_HANDOFF.json
+  Explicit import of bounded external simulator log and declared exit code; rehashes every delivery manifest member, selected SV/UVM files, ordered RTL and original immutable report. Strict check markers and UVM error/fatal summaries; unknown execution rows are not inferred. Imported logs are self-attested, no automatic independent trust or qualification.

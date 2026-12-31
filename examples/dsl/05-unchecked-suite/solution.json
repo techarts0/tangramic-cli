@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "name": "05-unchecked-suite",
+  "solutionId": null,
+  "template": null,
+  "design": {
+    "kind": "rtl",
+    "top": "demo_xor",
+    "files": [
+      "rtl/design.sv"
+    ]
+  },
+  "testbenches": [
+    {
+      "name": "smoke",
+      "file": "testbench/smoke.js"
+    }
+  ],
+  "defaultTestbench": "smoke",
+  "seed": 1
+}

@@ -1,0 +1,45 @@
+{
+  "scope": "Historical internal provenance anchors only; these original reports are not included and their hashes are not independent replay proof. Public reproduction is limited to the included examples.",
+  "anchors": [
+    {
+      "report": "PHASE4-CLOSEOUT-INDEX.json",
+      "sha256": "d2c28f13577420fc21f198bd8a7002160209eecf60d4d280799f9c47fc3957e1",
+      "bytes": 8807
+    },
+    {
+      "report": "final-host-catalog-replay.json",
+      "sha256": "e07489cd92b8555256ca2978f30cf1388cf5cc0cf3429a9709674437b2efd72c",
+      "bytes": 56010
+    },
+    {
+      "report": "final-packaged-aquila-receipt.json",
+      "sha256": "42406485f4c2c855f4cf1e86d1d86c23f1ccf8f5d359d776d0f02b4fef9d8487",
+      "bytes": 6756
+    },
+    {
+      "report": "S11-CORE-QUALITY-CLOSEOUT.zh.md",
+      "sha256": "8a4e9f68ec4936002178571c1f8aeac02ac60d36dd524c30043beceea9ef8740",
+      "bytes": 7011
+    },
+    {
+      "report": "receipt.json",
+      "sha256": "c69f2fcc60c215dd990d7f0a2b55a625321059d39665680d9580f4f7603a494b",
+      "bytes": 4012
+    },
+    {
+      "report": "PHASE3-CLOSEOUT.zh.md",
+      "sha256": "e18a999d74cbd852c4d8e126b9c0e79778a588f95445ec6c5263312441ca9d06",
+      "bytes": 5233
+    },
+    {
+      "report": "final-summary.json",
+      "sha256": "f765b90955936df97a7196825af512280c528e072401c0c00bc135a2213be46b",
+      "bytes": 13891
+    },
+    {
+      "report": "summary.json",
+      "sha256": "8a4648dc2de2c998f4404234e5bd60d7a803350eced181b5186becbb9803c0b7",
+      "bytes": 4523
+    }
+  ]
+}

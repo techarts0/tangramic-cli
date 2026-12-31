@@ -1,0 +1,873 @@
+{
+  "tools": [
+    {
+      "name": "list_templates",
+      "description": "List available solution templates, optionally filtered by query.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "list_modules",
+      "description": "List the shared Tangramic built-in component catalog.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "inspect_module",
+      "description": "Inspect module ports, parameters and implementation metadata.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "name"
+        ],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "list_dsl",
+      "description": "Inspect the Tangramic Testbench DSL reference.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "topic": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "check_testbench",
+      "description": "Check JS DSL syntax and return repair hints without executing the testbench. File must be in the workspace.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "file": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "file"
+        ],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "describe_component",
+      "description": "Inspect a component contract and published verification evidence.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "name"
+        ],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "list_evidence",
+      "description": "List published engineering evidence cases.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "required": [],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "show_evidence",
+      "description": "Inspect a published evidence case.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "id"
+        ],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "debug_wave_info",
+      "description": "Inspect TWV signal names, widths and duration.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "wave": {
+            "type": "string",
+            "minLength": 1
+          },
+          "limit": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "wave"
+        ],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "debug_wave_query",
+      "description": "Query TWV values or transitions in an inclusive time range.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "wave": {
+            "type": "string",
+            "minLength": 1
+          },
+          "signal": {
+            "type": "string",
+            "minLength": 1
+          },
+          "at": {
+            "type": "string",
+            "minLength": 1
+          },
+          "start": {
+            "type": "string",
+            "minLength": 1
+          },
+          "end": {
+            "type": "string",
+            "minLength": 1
+          },
+          "limit": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "wave",
+          "signal"
+        ],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "debug_wave_slice",
+      "description": "Write a rebased TWV time slice to a new workspace file.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "wave": {
+            "type": "string",
+            "minLength": 1
+          },
+          "signal": {
+            "type": "string",
+            "minLength": 1
+          },
+          "start": {
+            "type": "string",
+            "minLength": 1
+          },
+          "end": {
+            "type": "string",
+            "minLength": 1
+          },
+          "out": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "wave",
+          "signal",
+          "start",
+          "end",
+          "out"
+        ],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": false,
+        "destructiveHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "debug_wave_compare",
+      "description": "Find the first four-state TWV difference. Optional RTL locations are textual candidates.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "left": {
+            "type": "string",
+            "minLength": 1
+          },
+          "right": {
+            "type": "string",
+            "minLength": 1
+          },
+          "signal": {
+            "type": "string",
+            "minLength": 1
+          },
+          "leftSignal": {
+            "type": "string",
+            "minLength": 1
+          },
+          "rightSignal": {
+            "type": "string",
+            "minLength": 1
+          },
+          "rtl": {
+            "type": "string",
+            "minLength": 1
+          },
+          "context": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "left",
+          "right"
+        ],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "debug_source",
+      "description": "Find RTL identifier locations for a waveform signal. Locations are candidates.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "rtl": {
+            "type": "string",
+            "minLength": 1
+          },
+          "signal": {
+            "type": "string",
+            "minLength": 1
+          },
+          "limit": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "rtl",
+          "signal"
+        ],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "explore_design",
+      "description": "Explore top-level parameters with fresh RTL and gate checks and Pareto ranking.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "solution": {
+            "type": "string",
+            "minLength": 1
+          },
+          "space": {
+            "type": "string",
+            "minLength": 1
+          },
+          "out": {
+            "type": "string",
+            "minLength": 1
+          },
+          "testbench": {
+            "type": "string",
+            "minLength": 1
+          },
+          "seed": {
+            "type": "string",
+            "minLength": 1
+          },
+          "timeoutMs": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "solution",
+          "space",
+          "out"
+        ],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": false,
+        "destructiveHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "project_new",
+      "description": "Create a local solution in an empty directory.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "outDir": {
+            "type": "string",
+            "minLength": 1
+          },
+          "template": {
+            "type": "string",
+            "minLength": 1
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "top": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "outDir"
+        ],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": false,
+        "destructiveHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "run_lint",
+      "description": "Run lint for a local solution. Results include the engineering report.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "solution": {
+            "type": "string",
+            "minLength": 1
+          },
+          "incremental": {
+            "type": "boolean"
+          }
+        },
+        "required": [],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": false,
+        "destructiveHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "run_testbench",
+      "description": "Run testbench for a local solution. Results include the engineering report.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "solution": {
+            "type": "string",
+            "minLength": 1
+          },
+          "incremental": {
+            "type": "boolean"
+          },
+          "testbench": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": false,
+        "destructiveHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "run_simulate",
+      "description": "Run simulate for a local solution. Results include the engineering report.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "solution": {
+            "type": "string",
+            "minLength": 1
+          },
+          "incremental": {
+            "type": "boolean"
+          },
+          "testbench": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": false,
+        "destructiveHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "run_synth",
+      "description": "Run the default synthesis task. Use run_rust_synth for Rust synthesis.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "solution": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": false,
+        "destructiveHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "run_package",
+      "description": "Run package for a local solution. Results include the engineering report.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "solution": {
+            "type": "string",
+            "minLength": 1
+          },
+          "out": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": false,
+        "destructiveHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "run_all",
+      "description": "Run all for a local solution. Results include the engineering report.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "solution": {
+            "type": "string",
+            "minLength": 1
+          },
+          "out": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": false,
+        "destructiveHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "run_quality",
+      "description": "Run quality for a local solution. Results include the engineering report.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "solution": {
+            "type": "string",
+            "minLength": 1
+          },
+          "testbench": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": false,
+        "destructiveHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "run_rust_rtl",
+      "description": "Simulate a solution with the Rust RTL backend.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "solution": {
+            "type": "string",
+            "minLength": 1
+          },
+          "testbench": {
+            "type": "string",
+            "minLength": 1
+          },
+          "timeoutMs": {
+            "type": "string",
+            "minLength": 1
+          },
+          "incremental": {
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "solution"
+        ],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": false,
+        "destructiveHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "run_rust_synth",
+      "description": "Synthesize a solution using the experimental Rust backend.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "solution": {
+            "type": "string",
+            "minLength": 1
+          },
+          "timeoutMs": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "solution"
+        ],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": false,
+        "destructiveHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "run_rust_flow",
+      "description": "Verify and package RTL and generic gates with the Rust backend.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "solution": {
+            "type": "string",
+            "minLength": 1
+          },
+          "out": {
+            "type": "string",
+            "minLength": 1
+          },
+          "testbench": {
+            "type": "string",
+            "minLength": 1
+          },
+          "timeoutMs": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "solution"
+        ],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": false,
+        "destructiveHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "run_events",
+      "description": "Simulate a workspace HDL testbench using the Rust event engine.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "string",
+            "minLength": 1
+          },
+          "top": {
+            "type": "string",
+            "minLength": 1
+          },
+          "timeoutMs": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "input",
+          "top"
+        ],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": false,
+        "destructiveHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "run_yosys",
+      "description": "Synthesize with external Yosys. Requires a one-use host approval and trusted inputs.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "solution": {
+            "type": "string",
+            "minLength": 1
+          },
+          "trustNative": {
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "solution",
+          "trustNative"
+        ],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "openWorldHint": true
+      }
+    },
+    {
+      "name": "run_icarus",
+      "description": "Simulate a trusted SystemVerilog testbench with external Icarus. Requires a one-use host approval.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "solution": {
+            "type": "string",
+            "minLength": 1
+          },
+          "testbench": {
+            "type": "string",
+            "minLength": 1
+          },
+          "tbTop": {
+            "type": "string",
+            "minLength": 1
+          },
+          "trustNative": {
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "solution",
+          "testbench",
+          "tbTop",
+          "trustNative"
+        ],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "openWorldHint": true
+      }
+    },
+    {
+      "name": "convert_waveform",
+      "description": "Convert a VCD or TWV waveform to the other format.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "file": {
+            "type": "string",
+            "minLength": 1
+          },
+          "out": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "file"
+        ],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": false,
+        "destructiveHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "cloud_pull",
+      "description": "Download an RTL solution to a new or empty local directory.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "outDir": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "id",
+          "outDir"
+        ],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": false,
+        "destructiveHint": false,
+        "openWorldHint": true
+      }
+    },
+    {
+      "name": "cloud_push",
+      "description": "Upload local RTL, testbenches and documents to the specified tenant. Requires a one-use host approval.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "solution": {
+            "type": "string",
+            "minLength": 1
+          },
+          "tenantId": {
+            "type": "string",
+            "minLength": 1
+          },
+          "confirm": {
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "solution",
+          "tenantId",
+          "confirm"
+        ],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "openWorldHint": true
+      }
+    }
+  ]
+}

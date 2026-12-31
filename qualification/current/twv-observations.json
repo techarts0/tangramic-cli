@@ -1,0 +1,91 @@
+{
+  "profile": "phase-wave-testbench-closeout-local-windows-r1",
+  "cliSha256": "d4523c854f191c4c4f699c15b62521c7b1639cb7736a11690e949868c8b1603e",
+  "bindingSha256": "b9e49385af2250c07a69347fb266f642260b2348986c4480eec50443fd90bd20",
+  "rows": [
+    {
+      "fixture": "case01.twv",
+      "sha256": "aa1e668dfb0fb45fcd2da52e77e82d986ff2180124cba33d1be5a159d831c2bd",
+      "args": [
+        "wave",
+        "analyze",
+        "--wave",
+        "case01.twv",
+        "--binding",
+        "binding.json"
+      ],
+      "exit": 0,
+      "status": "completed",
+      "analysisStatus": "complete",
+      "outcome": "no-violations-observed",
+      "errors": 0,
+      "diagnostics": []
+    },
+    {
+      "fixture": "case02.twv",
+      "sha256": "1da1abb97694d9a823a4554a8dcc00290c67b8b2a0a79546203cbb3f0b5981de",
+      "args": [
+        "wave",
+        "analyze",
+        "--wave",
+        "case02.twv",
+        "--binding",
+        "binding.json"
+      ],
+      "exit": 0,
+      "status": "completed",
+      "analysisStatus": "complete",
+      "outcome": "no-violations-observed",
+      "errors": 0,
+      "diagnostics": []
+    },
+    {
+      "fixture": "case03.twv",
+      "sha256": "bf8f1b13e624d8b7ff3f1a8eb7e10a1d050a4c8e89eb49122e74a3f83a9aa320",
+      "args": [
+        "wave",
+        "analyze",
+        "--wave",
+        "case03.twv",
+        "--binding",
+        "binding.json"
+      ],
+      "exit": 1,
+      "status": "failed",
+      "analysisStatus": "complete",
+      "outcome": "violations-observed",
+      "errors": 1,
+      "diagnostics": [
+        {
+          "code": "OBSERVED_PROTOCOL_VIOLATION",
+          "message": "Known sampled channel violation observed; root cause not established",
+          "phase": "wave-analyze"
+        }
+      ]
+    },
+    {
+      "fixture": "case04.twv",
+      "sha256": "c63da326a3b255916ad8fbae50e186ca88c8b017218c5a57eff2533ab6890581",
+      "args": [
+        "wave",
+        "analyze",
+        "--wave",
+        "case04.twv",
+        "--binding",
+        "binding.json"
+      ],
+      "exit": 1,
+      "status": "failed",
+      "analysisStatus": "complete",
+      "outcome": "violations-observed",
+      "errors": 2,
+      "diagnostics": [
+        {
+          "code": "OBSERVED_PROTOCOL_VIOLATION",
+          "message": "Known sampled channel violation observed; root cause not established",
+          "phase": "wave-analyze"
+        }
+      ]
+    }
+  ]
+}

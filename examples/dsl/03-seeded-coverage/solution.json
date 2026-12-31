@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "name": "03-seeded-coverage",
+  "solutionId": null,
+  "template": null,
+  "design": {
+    "kind": "rtl",
+    "top": "demo_mirror",
+    "files": [
+      "rtl/design.sv"
+    ]
+  },
+  "testbenches": [
+    {
+      "name": "smoke",
+      "file": "testbench/smoke.js"
+    }
+  ],
+  "defaultTestbench": "smoke",
+  "seed": 1
+}

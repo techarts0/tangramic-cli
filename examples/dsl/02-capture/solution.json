@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "name": "02-capture",
+  "solutionId": null,
+  "template": null,
+  "design": {
+    "kind": "rtl",
+    "top": "demo_capture",
+    "files": [
+      "rtl/design.sv"
+    ]
+  },
+  "testbenches": [
+    {
+      "name": "smoke",
+      "file": "testbench/smoke.js"
+    }
+  ],
+  "defaultTestbench": "smoke",
+  "seed": 1
+}

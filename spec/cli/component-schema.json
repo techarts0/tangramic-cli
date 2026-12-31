@@ -1,0 +1,266 @@
+{
+  "command": "agent",
+  "schema": {
+    "$defs": {
+      "port": {
+        "properties": {
+          "direction": {
+            "enum": [
+              "input",
+              "output",
+              "inout"
+            ]
+          },
+          "id": {
+            "type": "string"
+          },
+          "signed": {
+            "type": "boolean"
+          },
+          "width": {
+            "minimum": 1,
+            "type": "integer"
+          }
+        },
+        "required": [
+          "id",
+          "direction",
+          "width",
+          "signed"
+        ],
+        "type": "object"
+      },
+      "strings": {
+        "items": {
+          "type": "string"
+        },
+        "type": "array"
+      }
+    },
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "properties": {
+      "busProfile": {
+        "type": [
+          "string",
+          "object",
+          "null"
+        ]
+      },
+      "canvasPorts": {
+        "type": [
+          "array",
+          "null"
+        ]
+      },
+      "componentType": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "dependencies": {
+        "$ref": "#/$defs/strings"
+      },
+      "id": {
+        "type": "string"
+      },
+      "implementation": {
+        "enum": [
+          "rtl",
+          "placeholder",
+          "simulation-model",
+          "inline",
+          "virtual-interface",
+          "unmapped"
+        ]
+      },
+      "parameters": {
+        "properties": {
+          "canvasDefaults": {
+            "type": [
+              "object",
+              "null"
+            ]
+          },
+          "canvasDefinitions": {
+            "type": "array"
+          },
+          "constraintCoverage": {
+            "const": "partial"
+          },
+          "rtl": {
+            "properties": {
+              "behavioralCompilation": {
+                "required": [
+                  "status"
+                ],
+                "type": "object"
+              },
+              "declaration": {
+                "type": "string"
+              },
+              "numericParameters": {
+                "additionalProperties": {
+                  "type": "string"
+                },
+                "type": "object"
+              },
+              "ports": {
+                "items": {
+                  "$ref": "#/$defs/port"
+                },
+                "type": "array"
+              },
+              "reason": {
+                "type": "string"
+              },
+              "resolution": {
+                "enum": [
+                  "full-module",
+                  "module-header"
+                ]
+              },
+              "status": {
+                "enum": [
+                  "resolved",
+                  "unresolved",
+                  "not-applicable"
+                ]
+              }
+            },
+            "required": [
+              "status"
+            ],
+            "type": "object"
+          },
+          "rtlConstraints": {
+            "type": "array"
+          },
+          "rules": {
+            "$ref": "#/$defs/strings"
+          }
+        },
+        "required": [
+          "canvasDefinitions",
+          "canvasDefaults",
+          "rules",
+          "rtlConstraints",
+          "constraintCoverage",
+          "rtl"
+        ],
+        "type": "object"
+      },
+      "qualification": {
+        "properties": {
+          "cases": {
+            "items": {
+              "required": [
+                "id",
+                "scope",
+                "relation",
+                "sourceMatches",
+                "record",
+                "fixtureFreshness"
+              ],
+              "type": "object"
+            },
+            "type": "array"
+          },
+          "limits": {
+            "$ref": "#/$defs/strings"
+          },
+          "status": {
+            "enum": [
+              "recorded",
+              "no-published-evidence",
+              "source-stale-or-failed"
+            ]
+          }
+        },
+        "required": [
+          "status",
+          "cases",
+          "limits"
+        ],
+        "type": "object"
+      },
+      "schemaVersion": {
+        "const": 1
+      },
+      "semantics": {
+        "properties": {
+          "errors": {
+            "items": {
+              "required": [
+                "trigger",
+                "response",
+                "completion",
+                "sideEffect"
+              ],
+              "type": "object"
+            },
+            "type": "array"
+          },
+          "excluded": {
+            "$ref": "#/$defs/strings"
+          },
+          "source": {
+            "enum": [
+              "bus-profile",
+              "documented",
+              "model",
+              "interface",
+              "placeholder",
+              "unspecified"
+            ]
+          },
+          "supported": {
+            "$ref": "#/$defs/strings"
+          }
+        },
+        "required": [
+          "source",
+          "supported",
+          "excluded",
+          "errors"
+        ],
+        "type": "object"
+      },
+      "timing": {
+        "type": [
+          "object",
+          "null"
+        ]
+      },
+      "toolVersion": {
+        "type": "string"
+      },
+      "version": {
+        "pattern": "^sha256:[0-9a-f]{64}$",
+        "type": [
+          "string",
+          "null"
+        ]
+      }
+    },
+    "required": [
+      "schemaVersion",
+      "toolVersion",
+      "id",
+      "componentType",
+      "implementation",
+      "version",
+      "semantics",
+      "timing",
+      "canvasPorts",
+      "parameters",
+      "busProfile",
+      "dependencies",
+      "qualification"
+    ],
+    "title": "Tangramic engineering component",
+    "type": "object"
+  },
+  "schemaVersion": 1,
+  "status": "completed"
+}

@@ -1,0 +1,433 @@
+{
+  "candidateProfile": "phase-wave-testbench-closeout-local-windows-r1",
+  "archiveSha256": "ef59ff9742a416ef10c922a7cb3afea5c82c7c54c27adf2c8f8b216d2f484bd5",
+  "cliSha256": "d4523c854f191c4c4f699c15b62521c7b1639cb7736a11690e949868c8b1603e",
+  "rows": [
+    {
+      "case": "help",
+      "args": [
+        "--help"
+      ],
+      "exit": 0,
+      "status": null,
+      "stdoutSha256": "e7a686e4968850f27917293c33869b9c48a89086a5fba7eccf7552e5478100e4",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "seconds": 0.029
+    },
+    {
+      "case": "version",
+      "args": [
+        "--version"
+      ],
+      "exit": 0,
+      "status": "completed",
+      "stdoutSha256": "93e8e27109f9cf2eac328083ae60543224d4a521d57a2ce8eeeb0a6a0684f845",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "seconds": 0.022
+    },
+    {
+      "case": "qualification-info",
+      "args": [
+        "--qualification-info"
+      ],
+      "exit": 0,
+      "status": "completed",
+      "stdoutSha256": "36cce5073a54bad5e23311a230aebeefdeaebcb4643647ab11ab0cc52d4085a6",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "seconds": 0.025
+    },
+    {
+      "case": "agent-list",
+      "args": [
+        "agent",
+        "list"
+      ],
+      "exit": 0,
+      "status": "completed",
+      "stdoutSha256": "3eb49642d889e2508d8d015252e54de17f3ecb169817b84b2e461f51b2ed6b8d",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "seconds": 0.024
+    },
+    {
+      "case": "report-schema",
+      "args": [
+        "agent",
+        "schema",
+        "report"
+      ],
+      "exit": 0,
+      "status": "completed",
+      "stdoutSha256": "62fe0be6714eb097fb38ab287dfd18dbe31076d041bcdafa5b021f2683c10cac",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "seconds": 0.021
+    },
+    {
+      "case": "pdk-schema",
+      "args": [
+        "agent",
+        "schema",
+        "pdk"
+      ],
+      "exit": 0,
+      "status": "completed",
+      "stdoutSha256": "6accecd7effc2b106396218326ea8e4f003b562285effc2c165684d6e875d2da",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "seconds": 0.02
+    },
+    {
+      "case": "sta-schema",
+      "args": [
+        "agent",
+        "schema",
+        "sta"
+      ],
+      "exit": 0,
+      "status": "completed",
+      "stdoutSha256": "ac41f126af6944a12541e33f60d0faf22e827aadab1d01fe199514323a7afa68",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "seconds": 0.021
+    },
+    {
+      "case": "manifest-schema",
+      "args": [
+        "agent",
+        "schema",
+        "manifest"
+      ],
+      "exit": 0,
+      "status": "completed",
+      "stdoutSha256": "7b71f956fd50955eab4af792bb62748d6341aea5a186a3e48545dad5bbb6389e",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "seconds": 0.022
+    },
+    {
+      "case": "component-schema",
+      "args": [
+        "agent",
+        "schema",
+        "component"
+      ],
+      "exit": 0,
+      "status": "completed",
+      "stdoutSha256": "8fbdfe3305b521fe93e4ba3891ddeaf106af5203b9a2362e7e7327dd639795ba",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "seconds": 0.023
+    },
+    {
+      "case": "quality-schema",
+      "args": [
+        "agent",
+        "schema",
+        "quality"
+      ],
+      "exit": 0,
+      "status": "completed",
+      "stdoutSha256": "e40ab136e76ca5409b660df05ebf15d69517834c6c2a852be6d5ffd3d6d46ff7",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "seconds": 0.021
+    },
+    {
+      "case": "capabilities",
+      "args": [
+        "chipgate",
+        "capabilities"
+      ],
+      "exit": 0,
+      "status": "completed",
+      "stdoutSha256": "e5953eeade30654b8888d1f3f514dc610d0f726d76265755f168d08df4c2b037",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "seconds": 0.746
+    },
+    {
+      "case": "mcp-negative",
+      "args": [
+        "mcp"
+      ],
+      "exit": 3,
+      "status": "unchecked",
+      "stdoutSha256": "eb492d369ea8879e959f5faf126b77bfa0bc55a2907bb012f09d988c42047d63",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "seconds": 0.024
+    },
+    {
+      "case": "01-combinational-check",
+      "args": [
+        "check",
+        "testbench",
+        "--input",
+        "testbench/smoke.js"
+      ],
+      "exit": 0,
+      "status": "passed",
+      "stdoutSha256": "49d2b45c1eb349cdbaa0b78f8105f400fa4dd9ce7f3e57d034591783ef2dc86b",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "seconds": 3.276
+    },
+    {
+      "case": "01-combinational-rtl",
+      "args": [
+        "run",
+        "testbench",
+        "--solution",
+        ".",
+        "--tb",
+        "smoke",
+        "--flow",
+        "rtl"
+      ],
+      "exit": 0,
+      "status": "passed",
+      "stdoutSha256": "cc83922e8b9b7b06c023215c37d32e8c5c77a4848335bbcc9faa83636b9983c9",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "seconds": 6.019
+    },
+    {
+      "case": "01-combinational-netlist",
+      "args": [
+        "run",
+        "testbench",
+        "--solution",
+        ".",
+        "--tb",
+        "smoke",
+        "--flow",
+        "netlist"
+      ],
+      "exit": 0,
+      "status": "passed",
+      "stdoutSha256": "d26b0c19bd4c16ef929259f1ea03819d0eca4862ff01320bc5eb3ea042789b2c",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "seconds": 13.908
+    },
+    {
+      "case": "01-combinational-lint",
+      "args": [
+        "run",
+        "lint",
+        "--solution",
+        "."
+      ],
+      "exit": 0,
+      "status": "passed",
+      "stdoutSha256": "785367fadee7b9dda7f01a9568c3f79728ab6f1b8028831e8676169110f516c5",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "seconds": 3.687
+    },
+    {
+      "case": "01-combinational-synth",
+      "args": [
+        "run",
+        "synth",
+        "--solution",
+        ".",
+        "--out",
+        "generic.json"
+      ],
+      "exit": 0,
+      "status": "completed",
+      "stdoutSha256": "dd58f64608edd9d8f5922fc447c90c4f57b8c1b00df87d1ab41ac9ceb3051ee7",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "seconds": 0.789
+    },
+    {
+      "case": "02-capture-check",
+      "args": [
+        "check",
+        "testbench",
+        "--input",
+        "testbench/smoke.js"
+      ],
+      "exit": 0,
+      "status": "passed",
+      "stdoutSha256": "7269d2dd1c404621acb110566986bae18bc9bd174a47ef31982d582e23ad9c68",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "seconds": 3.903
+    },
+    {
+      "case": "02-capture-rtl",
+      "args": [
+        "run",
+        "testbench",
+        "--solution",
+        ".",
+        "--tb",
+        "smoke",
+        "--flow",
+        "rtl"
+      ],
+      "exit": 0,
+      "status": "passed",
+      "stdoutSha256": "921f8a2c6dfd9423897d6dc7d592734b8803ce9a55459767e2809e0fb47a5f8a",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "seconds": 6.954
+    },
+    {
+      "case": "02-capture-netlist",
+      "args": [
+        "run",
+        "testbench",
+        "--solution",
+        ".",
+        "--tb",
+        "smoke",
+        "--flow",
+        "netlist"
+      ],
+      "exit": 0,
+      "status": "passed",
+      "stdoutSha256": "23dd9a21d68e423f5f65c7afd5ff9a8d208461dfe19188a5edd5dab59c4dcf2c",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "seconds": 14.868
+    },
+    {
+      "case": "03-seeded-coverage-check",
+      "args": [
+        "check",
+        "testbench",
+        "--input",
+        "testbench/smoke.js"
+      ],
+      "exit": 0,
+      "status": "passed",
+      "stdoutSha256": "deb7972d7d06cc64e53a815972d794356e921c1f3e2fe887ccab9a8ffe88699a",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "seconds": 4.077
+    },
+    {
+      "case": "03-seeded-coverage-rtl",
+      "args": [
+        "run",
+        "testbench",
+        "--solution",
+        ".",
+        "--tb",
+        "smoke",
+        "--flow",
+        "rtl"
+      ],
+      "exit": 3,
+      "status": "unchecked",
+      "stdoutSha256": "d977e6b0fe894a828f3e4d35bb89ba682798360056049cc04fcb64ffbce20104",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "seconds": 7.351
+    },
+    {
+      "case": "03-seeded-coverage-netlist",
+      "args": [
+        "run",
+        "testbench",
+        "--solution",
+        ".",
+        "--tb",
+        "smoke",
+        "--flow",
+        "netlist"
+      ],
+      "exit": 3,
+      "status": "unchecked",
+      "stdoutSha256": "d977e6b0fe894a828f3e4d35bb89ba682798360056049cc04fcb64ffbce20104",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "seconds": 7.219
+    },
+    {
+      "case": "04-negative-control-check",
+      "args": [
+        "check",
+        "testbench",
+        "--input",
+        "testbench/smoke.js"
+      ],
+      "exit": 0,
+      "status": "passed",
+      "stdoutSha256": "d25c3e036afe19f5610733c3fc38fd4ec15bbec955d40722cad3c9552e6e0b69",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "seconds": 3.936
+    },
+    {
+      "case": "04-negative-control-rtl",
+      "args": [
+        "run",
+        "testbench",
+        "--solution",
+        ".",
+        "--tb",
+        "smoke",
+        "--flow",
+        "rtl"
+      ],
+      "exit": 1,
+      "status": "failed",
+      "stdoutSha256": "40ab112f002b300faff5250935e588b6cf5a66494fce4a598dab6e3cd1dbc5d2",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "seconds": 6.035
+    },
+    {
+      "case": "04-negative-control-netlist",
+      "args": [
+        "run",
+        "testbench",
+        "--solution",
+        ".",
+        "--tb",
+        "smoke",
+        "--flow",
+        "netlist"
+      ],
+      "exit": 1,
+      "status": "failed",
+      "stdoutSha256": "40ab112f002b300faff5250935e588b6cf5a66494fce4a598dab6e3cd1dbc5d2",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "seconds": 6.784
+    },
+    {
+      "case": "05-unchecked-suite-check",
+      "args": [
+        "check",
+        "testbench",
+        "--input",
+        "testbench/smoke.js"
+      ],
+      "exit": 0,
+      "status": "passed",
+      "stdoutSha256": "fda7ade4bef79e516f29e06dcb51a9b6a1639b20962274a877f142ce5a34e419",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "seconds": 3.545
+    },
+    {
+      "case": "05-unchecked-suite-rtl",
+      "args": [
+        "run",
+        "testbench",
+        "--solution",
+        ".",
+        "--tb",
+        "smoke",
+        "--flow",
+        "rtl"
+      ],
+      "exit": 3,
+      "status": "unchecked",
+      "stdoutSha256": "08cc8e8ed5d95400924688d180e164c13e0297f06f8c8ae211f5619cae197d8b",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "seconds": 5.972
+    },
+    {
+      "case": "05-unchecked-suite-netlist",
+      "args": [
+        "run",
+        "testbench",
+        "--solution",
+        ".",
+        "--tb",
+        "smoke",
+        "--flow",
+        "netlist"
+      ],
+      "exit": 3,
+      "status": "unchecked",
+      "stdoutSha256": "08cc8e8ed5d95400924688d180e164c13e0297f06f8c8ae211f5619cae197d8b",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "seconds": 6.263
+    }
+  ]
+}

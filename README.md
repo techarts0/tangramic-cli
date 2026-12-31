@@ -1,0 +1,45 @@
+# Tangramic CLI
+
+**Engineering infrastructure for AI-assisted digital IC design.**
+
+Tangramic combines an agent-oriented command-line interface, the Chipgate digital design engine, reusable engineering assets and human review in the Tangramic Web workspace. Our focus is RISC-V ecosystem digital front ends for precision sensors and edge intelligence.
+
+The command is `tangramic`. This repository publishes developer contracts, example projects and engineering evidence; it does **not** contain the proprietary Chipgate implementation, commercial IP library or a licensed production installer.
+
+## Start here
+
+- [Getting started](docs/getting-started.md) and [command reference](docs/commands.md)
+- [Agent skill](skill/SKILL.md) and [iterative engineering workflow](docs/engineering-loop.md)
+- [JS-DSL specification](spec/dsl/SPEC.md), [TWV format](spec/twv/SPEC.md), [machine-readable contracts](spec/README.md)
+- [MCP integration status](mcp/README.md)
+- [Reproducible examples](examples/README.md), [qualification and limitations](qualification/README.md)
+- [Aquila-P24 case study](cases/aquila-p24/README.md)
+
+## Engineering loop
+
+```mermaid
+flowchart LR
+    S[Requirements and architecture] --> RTL[RTL and lint/CDC]
+    RTL --> SIM[DSL and RTL simulation]
+    SIM --> SYN[Synthesis]
+    SYN --> G[Gate-level checks]
+    SYN --> STA[Pre-layout STA/PPA]
+    SYN --> F[Formal checks]
+    G --> R{Evidence review}
+    STA --> R
+    F --> R
+    R -->|Refine| RTL
+    R -->|Accepted scope| D[Standard RTL and SV/UVM delivery]
+```
+
+CLI users can work offline with the qualified local Windows Native development candidate; Web users can review bound project versions and evidence in supported workflows. JS-DSL runs in a restricted bundled runtime and can generate standard SV/UVM assets. TWV is designed for compact digital waveform exchange and structured protocol observations.
+
+## Version and trust
+
+The current documented artifact is a **bounded Windows x64 local development preview**, not a published production release. The exact candidate identity, scope and observations are in [qualification](qualification/README.md). Earlier results are clearly versioned as historical; successful syntax, simulation, synthesis or pre-layout timing alone do not establish delivery approval or physical signoff.
+
+Issues concerning the public contracts, examples or reproducible evidence are welcome. Please do not attach confidential chip designs, credentials, PDKs or customer waveforms.
+
+## License
+
+Original public documentation and evidence: CC BY 4.0. Original example code and fixture inputs: MIT. See [licensing and scope](LICENSE.md). The proprietary engine and commercial assets are not licensed by this repository.
