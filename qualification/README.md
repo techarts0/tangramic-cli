@@ -19,3 +19,12 @@ The complete bounded replay uses the exact local preview, with Deno-free operati
 ## Historical evidence
 
 [Command-contract v1 archive](historical/command-v1/README.md) and [previous qualification summary](historical/README.md) retain original versions and observed results. They are not silently promoted to v2 or re-labelled as production results. Independent commercial physical signoff, broader HDL/IP qualification and other platforms remain separate.
+
+## Additional source-candidate experiment (2027-01-01)
+
+[Aquila timing-aware TechMap evidence](experiments/timing-techmap-2027.json)
+and [case study](../cases/aquila-p24/README.md) document a distinct five-stage
+Native experiment on a frozen generic graph. It is not a replacement of the
+pinned current release's executable receipts or evidence of physical signoff.
+
+[Arrival-aware synthesis experiment](experiments/timing-synth-2027.json) holds mapping policy, RTL, Liberty and SDC fixed and changes only the generic synthesis structure. Independent OpenSTA and gate simulation establish the bounded Aquila result; this source candidate does not replace the pinned release.

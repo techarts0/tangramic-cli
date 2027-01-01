@@ -14,6 +14,7 @@ The command is `tangramic`. Current command contract v2 uses `run`, `project`, `
 - [MCP integration status](mcp/README.md)
 - [Reproducible examples](examples/README.md), [qualification and limitations](qualification/README.md)
 - [Aquila-P24 case study](cases/aquila-p24/README.md)
+- [OpenE906 external stress benchmark](cases/opene906/README.md)
 
 ## Engineering loop
 
@@ -43,3 +44,10 @@ Issues concerning the public contracts, examples or reproducible evidence are we
 ## License
 
 Original public documentation and evidence: CC BY 4.0. Original example code and fixture inputs: MIT. See [licensing and scope](LICENSE.md). The proprietary engine and commercial assets are not licensed by this repository.
+
+## Recent engineering evidence
+
+[Timing-aware TechMap on Aquila](cases/aquila-p24/README.md#2027-01-01-closed-loop-timing-aware-techmap-same-frozen-generic):
+same input and constraints, all admitted Setup/Hold endpoints covered,
+zero observed violations, and lower cell area than the initial fixed map.
+The candidate remains experimental and explicitly outside physical signoff.

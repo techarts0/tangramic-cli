@@ -1,0 +1,355 @@
+{
+  "schema": "tangramic-external-benchmark-evidence-v1",
+  "case": "OpenE906",
+  "date": "2027-01-01",
+  "stage": "X22 frozen exploratory native candidate",
+  "productionReady": false,
+  "physicalSignoff": false,
+  "wholeSequentialEquivalence": false,
+  "macroFunctionalEquivalence": false,
+  "source": {
+    "repository": "https://github.com/XUANTIE-RV/opene906",
+    "commit": "c5b878958e73e0b8f324a8132943f184a7831c07",
+    "files": 242,
+    "filelistSha256": "8cbcbb3c5ffa5a3cbd279ade8d028fdd39597f5a0677826edfc469b8c9422b51",
+    "sourceUnchanged": true
+  },
+  "macroBoundary": {
+    "explicitOpaqueInstances": 11,
+    "pinBits": 1007,
+    "macroAreaTimingFunctionExcluded": true
+  },
+  "synthesis": {
+    "scope": "sequential actual Windows runs, parent process peak working set; Yosys noabc/noshare, no ABC in generic stage",
+    "chipgateEngineSha256": "697af97605517fd053816edccdedd5f2be21732a1b14435f104239658c6962a2",
+    "yosysExeSha256": "c5e15f3fbb122dbea30a0b7d5bfb2dc2ec726d3e3d86068f7cbb46c2190da062",
+    "compilerProfile": "formal,twv-analyze-experiment,native-bound-gate-netlist,fast-divider,priority-mux,carry-save-mul,prefix-adder,feedback-mux,arrival-compressor,synth-origin-metrics,wide-top-ports,large-netlist,physical-macro; explicit experiment profile",
+    "rows": [
+      {
+        "arm": "chipgate",
+        "seconds": 115.61312950000865,
+        "parentPeakWorkingSetBytes": 1556131840,
+        "netlistSha256": "43d2421bbc6882f1b49e717e139be01269fb02de8cf5f85efd6e4d7a11e57db7",
+        "logicCells": 173438,
+        "physicalDffCount": 12292,
+        "macroInstances": 11,
+        "macroPinBits": 1007,
+        "topPortBits": 1214
+      },
+      {
+        "arm": "yosys",
+        "seconds": 108.43403210001998,
+        "parentPeakWorkingSetBytes": 791592960,
+        "netlistSha256": "6e48022b30e2ebf18f542b20aaf9a502c397b43bdaeb992750efac61c1ac54e8",
+        "logicCells": 153852,
+        "physicalDffCount": 12084,
+        "macroInstances": 11,
+        "macroPinBits": 1007,
+        "topPortBits": 1214
+      }
+    ]
+  },
+  "mapping": {
+    "libertySha256": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1",
+    "scope": "same Nangate45 typical, standard-cell area excludes macros, fixed map is separate diagnostic",
+    "rows": [
+      {
+        "arm": "chipgate-fixed",
+        "logicCells": 173438,
+        "areaUm2": 273816.144,
+        "mappingSeconds": 3.330354299978353,
+        "mappedCutSha256": "4ae769555de730cef1041a90e598f7f4138ed10b1fcefb3d5d434ccdf6838071",
+        "rejoinedSha256": "a5c9e2088a28cd6666291316881bb09d1e7c096c106e4493de2a4bb102864f85"
+      },
+      {
+        "arm": "chipgate-abc",
+        "logicCells": 111250,
+        "areaUm2": 174976.396,
+        "mappingSeconds": 132.4635576000437,
+        "mappedCutSha256": "6e4f4e3f22eb5f713ce980746c1945811b960cf99f0fb74ff401cbcc6ef0b0c7",
+        "rejoinedSha256": "28faf831228be573a96d0224581e3ecb5b7e2e39f6924d2eb8f9574b598381a3"
+      },
+      {
+        "arm": "yosys-abc",
+        "logicCells": 97602,
+        "areaUm2": 160187.594,
+        "mappingSeconds": 96.0804242999875,
+        "mappedCutSha256": "1e5e2baa929e53285c3a6fb6a86db62087986a0b5ac4b8e5c4f0c0a124d55185",
+        "rejoinedSha256": "f2d0327189a9ac66241397b32da09b2502ea410e618a5b2b7c440dcb94a14d86"
+      }
+    ]
+  },
+  "electricalRepair": [
+    {
+      "arm": "chipgate-abc",
+      "before": 1401,
+      "after": 11,
+      "areaBefore": 174976.39599998933,
+      "areaAfter": 178486.79800003,
+      "buffers": 4098,
+      "resized": 433,
+      "repairedSha256": "5bdc476321e504a88d84e47e7475c063df0f23187c11bfb2a0977805565fc1ab"
+    },
+    {
+      "arm": "yosys-abc",
+      "before": 1381,
+      "after": 6,
+      "areaBefore": 160187.59399999873,
+      "areaAfter": 163719.01000004038,
+      "buffers": 4203,
+      "resized": 306,
+      "repairedSha256": "08affd80553b76c5d85aba85707681c81e12aef6e4663c10b20efc3ed3587d5e"
+    }
+  ],
+  "timing": {
+    "scope": "independent OpenSTA selected group worst slack, ideal clock, zero wire RC; not full coverage",
+    "clockPeriodsNs": {
+      "core": 10,
+      "apb": 20,
+      "clic_cut": 10
+    },
+    "rows": [
+      {
+        "arm": "chipgate-abc-x11-input",
+        "netlistSha256": "c934af2aace40cef588f3404a85e924e209e46b90aada01c72455c0d21c1e335",
+        "checkedPinsAndPorts": 439160,
+        "groupSlackPs": {
+          "core_max": {
+            "**async_default**": -22794.02351,
+            "core": -2027.9200099999998
+          },
+          "core_min": {
+            "**async_default**": -5099.59555,
+            "core": 59.41801
+          },
+          "apb_max": {
+            "**async_default**": 17853.13606,
+            "apb": 18418.28728
+          },
+          "apb_min": {
+            "**async_default**": -370.88478000000003,
+            "apb": 85.11334
+          },
+          "clic_cut_max": {
+            "clic_cut": 7715.450760000001
+          },
+          "clic_cut_min": {
+            "clic_cut": 85.61041
+          }
+        }
+      },
+      {
+        "arm": "chipgate-abc-x11-repaired",
+        "netlistSha256": "5bdc476321e504a88d84e47e7475c063df0f23187c11bfb2a0977805565fc1ab",
+        "checkedPinsAndPorts": 447356,
+        "groupSlackPs": {
+          "core_max": {
+            "**async_default**": -22794.02351,
+            "core": 7110.63576
+          },
+          "core_min": {
+            "**async_default**": -5099.59555,
+            "core": 59.41801
+          },
+          "apb_max": {
+            "**async_default**": 17853.13606,
+            "apb": 18916.706090000003
+          },
+          "apb_min": {
+            "**async_default**": -370.88478000000003,
+            "apb": 85.11334
+          },
+          "clic_cut_max": {
+            "clic_cut": 8398.352620000001
+          },
+          "clic_cut_min": {
+            "clic_cut": 85.61041
+          }
+        }
+      },
+      {
+        "arm": "yosys-abc-x11-input",
+        "netlistSha256": "793ba239b5f5ed1274612c37d5924840ce1ba4a6c80f31d331cbf88882a2ed64",
+        "checkedPinsAndPorts": 391054,
+        "groupSlackPs": {
+          "core_max": {
+            "**async_default**": -22136.63292,
+            "core": 2377.00081
+          },
+          "core_min": {
+            "**async_default**": -4998.08407,
+            "core": 59.41801
+          },
+          "apb_max": {
+            "**async_default**": 17858.32214,
+            "apb": 18775.09117
+          },
+          "apb_min": {
+            "**async_default**": -370.08387,
+            "apb": 85.11334
+          },
+          "clic_cut_max": {
+            "clic_cut": 6153.75376
+          },
+          "clic_cut_min": {
+            "clic_cut": 101.57918000000001
+          }
+        }
+      },
+      {
+        "arm": "yosys-abc-x11-repaired",
+        "netlistSha256": "08affd80553b76c5d85aba85707681c81e12aef6e4663c10b20efc3ed3587d5e",
+        "checkedPinsAndPorts": 399460,
+        "groupSlackPs": {
+          "core_max": {
+            "**async_default**": -22136.63292,
+            "core": 5887.45737
+          },
+          "core_min": {
+            "**async_default**": -4998.08407,
+            "core": 59.41801
+          },
+          "apb_max": {
+            "**async_default**": 17858.32214,
+            "apb": 18790.76385
+          },
+          "apb_min": {
+            "**async_default**": -370.08387,
+            "apb": 85.11334
+          },
+          "clic_cut_max": {
+            "clic_cut": 8345.23201
+          },
+          "clic_cut_min": {
+            "clic_cut": 101.57918000000001
+          }
+        }
+      }
+    ]
+  },
+  "formal": {
+    "scope": "source-preserving reference only; known-value one-step; distinct from standard optimized reference; strict clock/reset",
+    "physicalStates": 12292,
+    "observableOutputs": 1275,
+    "structural": 1440,
+    "nativeSAT": 8623,
+    "independentSupplemental": 3504,
+    "knownCounterexamples": 0,
+    "unresolved": 0,
+    "sourceXReplay": 60,
+    "miterGraphSha256": "e0e5437463caa2d8fd79009a5d30439440a923dc52d0a95d5a45806ee6a32ad6",
+    "goalTreeSha256": "15c7335c9541841b7a2e0ec284554a031fabac42f1b10fed44dca33b5f26606a"
+  },
+  "simulations": [
+    {
+      "program": "integer",
+      "arm": "rtl",
+      "exit": 0,
+      "seconds": 7.1240384000120685,
+      "retired": 25,
+      "traceExact": true,
+      "retireTraceSha256": "e91f9ce47c24f58987466199be1dd01261619d275de0d431cba3949504f5f8a8",
+      "simulatorImageSha256": "66b3eb0b016e91a115303a080fb7f9d5da78c49ab04a0b2597a8d635a3572696",
+      "casePatSha256": "11a04d05763f209d4a12996cecdaf338b8bcb0915d103b72d684e9bc9a90e10b"
+    },
+    {
+      "program": "integer",
+      "arm": "chipgate-generic",
+      "exit": 0,
+      "seconds": 10.51230060000671,
+      "retired": 25,
+      "traceExact": true,
+      "retireTraceSha256": "e91f9ce47c24f58987466199be1dd01261619d275de0d431cba3949504f5f8a8",
+      "simulatorImageSha256": "8095b5871e593ced7d7de3aafd3e3c968942a70e59048bc59b3742020bdb4771",
+      "casePatSha256": "11a04d05763f209d4a12996cecdaf338b8bcb0915d103b72d684e9bc9a90e10b"
+    },
+    {
+      "program": "integer",
+      "arm": "yosys-generic",
+      "exit": 0,
+      "seconds": 8.182467799982987,
+      "retired": 25,
+      "traceExact": true,
+      "retireTraceSha256": "e91f9ce47c24f58987466199be1dd01261619d275de0d431cba3949504f5f8a8",
+      "simulatorImageSha256": "a3b0ebac1fa5387bb66c123a5a1cba350fd22b18a936b6ead76348a7de8b7006",
+      "casePatSha256": "11a04d05763f209d4a12996cecdaf338b8bcb0915d103b72d684e9bc9a90e10b"
+    },
+    {
+      "program": "integer",
+      "arm": "chipgate-repaired",
+      "exit": 0,
+      "seconds": 29.64618150005117,
+      "retired": 25,
+      "traceExact": true,
+      "retireTraceSha256": "e91f9ce47c24f58987466199be1dd01261619d275de0d431cba3949504f5f8a8",
+      "simulatorImageSha256": "15e1290a46f8a607a7de829463aa91d8f269e884c052b6e1841c79b391f362c2",
+      "casePatSha256": "11a04d05763f209d4a12996cecdaf338b8bcb0915d103b72d684e9bc9a90e10b"
+    },
+    {
+      "program": "integer",
+      "arm": "yosys-repaired",
+      "exit": 0,
+      "seconds": 27.887929999968037,
+      "retired": 25,
+      "traceExact": true,
+      "retireTraceSha256": "e91f9ce47c24f58987466199be1dd01261619d275de0d431cba3949504f5f8a8",
+      "simulatorImageSha256": "f8b9473ab5840a576f657fdbf2459fc229b4f1fc4e4b7739e3e28f66ef5b0f71",
+      "casePatSha256": "11a04d05763f209d4a12996cecdaf338b8bcb0915d103b72d684e9bc9a90e10b"
+    },
+    {
+      "program": "fp",
+      "arm": "rtl",
+      "exit": 0,
+      "seconds": 6.1794166000327095,
+      "retired": 39,
+      "traceExact": true,
+      "retireTraceSha256": "7154969ad504a8a312535d455cec80948dd7daf2d8fc33c964e4cfe64f67edcc",
+      "simulatorImageSha256": "66b3eb0b016e91a115303a080fb7f9d5da78c49ab04a0b2597a8d635a3572696",
+      "casePatSha256": "c3c595645a5a65dd61d082d920e0a248af386936587d718bd73db73c5bea56ba"
+    },
+    {
+      "program": "fp",
+      "arm": "chipgate-generic",
+      "exit": 0,
+      "seconds": 9.744765699957497,
+      "retired": 39,
+      "traceExact": true,
+      "retireTraceSha256": "7154969ad504a8a312535d455cec80948dd7daf2d8fc33c964e4cfe64f67edcc",
+      "simulatorImageSha256": "8095b5871e593ced7d7de3aafd3e3c968942a70e59048bc59b3742020bdb4771",
+      "casePatSha256": "c3c595645a5a65dd61d082d920e0a248af386936587d718bd73db73c5bea56ba"
+    },
+    {
+      "program": "fp",
+      "arm": "yosys-generic",
+      "exit": 0,
+      "seconds": 8.21591610001633,
+      "retired": 39,
+      "traceExact": true,
+      "retireTraceSha256": "7154969ad504a8a312535d455cec80948dd7daf2d8fc33c964e4cfe64f67edcc",
+      "simulatorImageSha256": "a3b0ebac1fa5387bb66c123a5a1cba350fd22b18a936b6ead76348a7de8b7006",
+      "casePatSha256": "c3c595645a5a65dd61d082d920e0a248af386936587d718bd73db73c5bea56ba"
+    },
+    {
+      "program": "fp",
+      "arm": "chipgate-repaired",
+      "exit": 0,
+      "seconds": 29.801448000012897,
+      "retired": 39,
+      "traceExact": true,
+      "retireTraceSha256": "7154969ad504a8a312535d455cec80948dd7daf2d8fc33c964e4cfe64f67edcc",
+      "simulatorImageSha256": "15e1290a46f8a607a7de829463aa91d8f269e884c052b6e1841c79b391f362c2",
+      "casePatSha256": "c3c595645a5a65dd61d082d920e0a248af386936587d718bd73db73c5bea56ba"
+    },
+    {
+      "program": "fp",
+      "arm": "yosys-repaired",
+      "exit": 0,
+      "seconds": 28.31840089999605,
+      "retired": 39,
+      "traceExact": true,
+      "retireTraceSha256": "7154969ad504a8a312535d455cec80948dd7daf2d8fc33c964e4cfe64f67edcc",
+      "simulatorImageSha256": "f8b9473ab5840a576f657fdbf2459fc229b4f1fc4e4b7739e3e28f66ef5b0f71",
+      "casePatSha256": "c3c595645a5a65dd61d082d920e0a248af386936587d718bd73db73c5bea56ba"
+    }
+  ]
+}

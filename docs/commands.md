@@ -78,3 +78,17 @@ Abnormal child/route exits may differ. Use stage-specific diagnostics, observed 
 Use `project pdk --status` first. If user provides Liberty, inspect with `project pdk --inspect --lib pdk/CELL.lib`, then explicitly select corner with `project pdk --select --lib pdk/CELL.lib --corner LABEL`. Otherwise ask which of nangate45, sky130, asap7 to select using `project pdk --select --reference NAME`. Preserve project-bound PDK/config and SDC hashes. Bound project map/analyze routes do not silently override libraries. Pre-layout estimates with zero RC and ideal clock are not physical signoff.
 
 See [actual help](../spec/cli/help.txt) for arguments and profile limits, [MCP status](../mcp/README.md), and [qualification](../qualification/README.md). [Archived v1 evidence](../qualification/historical/command-v1/README.md) is not a compatible command surface.
+
+### Experimental timing-aware mapping (new source candidate)
+
+Only when the installed Native CLI advertises this option:
+
+    tangramic run sta --map --netlist GENERIC.json --top TOP --lib LIB.lib --sdc TIMING.sdc --mapping-policy timing-aware-experiment-v1 --out MAPPED.json
+
+For an explicitly PDK-selected project, omit --lib and use its selection.
+Single Nangate45 Liberty only; fixed mapping remains the default.
+A candidate stage may roll back, and its candidate statistics do not represent
+the selected graph. Inspect final bound metrics and unchecked items and rerun
+independent functional and timing evidence. The prior pinned version in
+[spec/cli](../spec/cli/) is not changed by this source-candidate experiment.
+No physical signoff or release approval is implied.

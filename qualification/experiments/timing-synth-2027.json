@@ -1,0 +1,182 @@
+{
+  "schemaVersion": 1,
+  "date": "2027-01-01",
+  "scope": "Native source-candidate experiment, same frozen Aquila RTL, 10 ns Nangate45 typical zero-RC illustrative scenario; not current release or physical signoff",
+  "feature": "arrival-compressor-experiment",
+  "defaultEnabled": false,
+  "sameMapperPolicy": "timing-aware-experiment-v1",
+  "sameMapperSha256": "4b59e9a96b4f60f133c74aef78b481bb1ab7b66b31a4fe186ccbf21202c0ae6f",
+  "libertySha256": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1",
+  "sdcSha256": "d4ed2390761e5d0ffd358a8f6496c8d087a717ff1b20f1fb21459fd2de176ffa",
+  "baselineEngineSha256": "abfb1a53430ab40e3ff8b93d2d1982e0ab0a73722ca29fa6a4ed7da1e6b640c3",
+  "candidateEngineSha256": "db13bc8dc1452a498290461cca9d9e01c3cb1d884a441dd1529c5afd9f88502a",
+  "unchangedRtlAndConstraints": true,
+  "weightedDepthProxy": [
+    {
+      "case": "baseline",
+      "sha256": "fac4f26c906fb18b420381b966affbf483b23204dd35d6bb7bc3bf8cc50a43aa",
+      "genericCells": 87520,
+      "sequentialCells": 12834,
+      "weightedDepthMax": 288,
+      "weightedDepthP99": 265
+    },
+    {
+      "case": "arrival",
+      "sha256": "fc02e5f98c9213496ccb027507b5cc47e4c83b0e5ada15845a2bf898865497e7",
+      "genericCells": 88119,
+      "sequentialCells": 12834,
+      "weightedDepthMax": 232,
+      "weightedDepthP99": 220
+    }
+  ],
+  "mappedAreaUm2": {
+    "baseline": 169651.342,
+    "candidate": 170381.778,
+    "percentChange": 0.430551265547896
+  },
+  "independentSta": {
+    "scope": "same exact source/PDK/SDC and mapper, re-synthesized graph may renumber endpoints; independent scope only",
+    "baselineMappedSha256": "2cc2991dd2920eea960faa892e7c37466f270e0f1b094922da92bdaa5974342c",
+    "candidateMappedSha256": "77fd7f7bee9562bd4b3fff69d7b06cb7ba1a6c45a9bd2d5d76321e02374d424b",
+    "baselineGroups": {
+      "max_delay/setup:**async_default**": {
+        "evaluatedEndpoints": 4514,
+        "violations": 0,
+        "worstSlackPs": 7955.79624,
+        "wnsPs": 0,
+        "tnsPs": 0
+      },
+      "max_delay/setup:core": {
+        "evaluatedEndpoints": 13058,
+        "violations": 0,
+        "worstSlackPs": 229.88988,
+        "wnsPs": 0,
+        "tnsPs": 0
+      },
+      "min_delay/hold:**async_default**": {
+        "evaluatedEndpoints": 4514,
+        "violations": 0,
+        "worstSlackPs": 196.43673,
+        "wnsPs": 0,
+        "tnsPs": 0
+      },
+      "min_delay/hold:core": {
+        "evaluatedEndpoints": 13058,
+        "violations": 0,
+        "worstSlackPs": 20.578860000000002,
+        "wnsPs": 0,
+        "tnsPs": 0
+      }
+    },
+    "candidateGroups": {
+      "max_delay/setup:**async_default**": {
+        "evaluatedEndpoints": 4514,
+        "violations": 0,
+        "worstSlackPs": 7955.79624,
+        "wnsPs": 0,
+        "tnsPs": 0
+      },
+      "max_delay/setup:core": {
+        "evaluatedEndpoints": 13058,
+        "violations": 0,
+        "worstSlackPs": 2344.18797,
+        "wnsPs": 0,
+        "tnsPs": 0
+      },
+      "min_delay/hold:**async_default**": {
+        "evaluatedEndpoints": 4514,
+        "violations": 0,
+        "worstSlackPs": 196.43673,
+        "wnsPs": 0,
+        "tnsPs": 0
+      },
+      "min_delay/hold:core": {
+        "evaluatedEndpoints": 13058,
+        "violations": 0,
+        "worstSlackPs": 20.578860000000002,
+        "wnsPs": 0,
+        "tnsPs": 0
+      }
+    },
+    "endpointGroupCountsEqual": true,
+    "setupSlackImprovementPs": 2114.29809,
+    "functionalPass384": true
+  },
+  "candidateIndependence": {
+    "openStaSha256": "9630070fdbcfd2a92a9d0dc6b6e5480f7be8e216b720f1fb32f447fb4cedc2ff",
+    "yosysSha256": "c5e15f3fbb122dbea30a0b7d5bfb2dc2ec726d3e3d86068f7cbb46c2190da062",
+    "oracleSha256": "b4f73a7370f9f713bf06cc4cfa39396e68d76b7b4a5246050b1d9cd761f77162",
+    "commands": [
+      {
+        "step": "structural",
+        "exit": 0,
+        "seconds": 2.861,
+        "logSha256": "a9400b9788edc6aaf9b43f61bee08b6dcaba56ca1ce2163b2a5cadc274b472a9"
+      },
+      {
+        "step": "opensta",
+        "exit": 0,
+        "seconds": 18.354,
+        "logSha256": "15575b72a2d70509808ac6dc927384f6a80de25d3d75c493e45a5c7c12ba1cc6"
+      },
+      {
+        "step": "functional",
+        "exit": 0,
+        "seconds": 3.783,
+        "logSha256": "c96b6482f1dd25a5306ae04a4b1e98feec02a4a5a6deec5f93d6531ec5bc3246"
+      },
+      {
+        "step": "iverilog-compile",
+        "exit": 0,
+        "seconds": 78.267,
+        "logSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "step": "iverilog-run",
+        "exit": 0,
+        "seconds": 37.183,
+        "logSha256": "542f9ad9963ac1d568b313a1482289d06ef936e496cae5f809217b66d81b5721"
+      }
+    ],
+    "structuralSha256": "5c7d916bf361608731926b1ebe42ae51952e3c825596d6ddab47b7eac93acd4c"
+  },
+  "functionalChecks": {
+    "arithmeticWidths": [
+      4,
+      5,
+      8,
+      16,
+      32,
+      64
+    ],
+    "sampleVectorsPerWidth": 512,
+    "arithmeticAssertions": 9216,
+    "yosysSatWidths": [
+      4,
+      5
+    ],
+    "deliberateMutantRejected": true,
+    "RustTestsPassed": 5,
+    "AquilaKnownInputSamples": 384,
+    "historicalNativeCohort": {
+      "cases": 103,
+      "statusCounts": {
+        "expected-explicit-rejection-not-pass": 5,
+        "failed-or-unchecked": 2,
+        "passed-bounded-direct": 96
+      },
+      "allFramesAndErrorsExact": true,
+      "oldReportSha256": "66e8ee7adc39407c9e051a27679955e9d824f41349578a3b60257d03953993b3",
+      "newReportSha256": "8934ab0cd4f6636b54dd1e66ad1d715776fbd20fd59b03741b2559da6a05ecea"
+    }
+  },
+  "limits": {
+    "otherChecksUnchecked": 35448,
+    "powerMeasured": false,
+    "productionReady": false,
+    "signoffEligible": false,
+    "formalProofOfFullSoC": false,
+    "webWasmQualified": false,
+    "releaseBundleReplaced": false
+  }
+}

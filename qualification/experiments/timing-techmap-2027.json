@@ -1,0 +1,345 @@
+{
+  "schemaVersion": 1,
+  "date": "2027-01-01",
+  "scope": "distinct Native source-candidate experimental Nangate45 typical ideal-clock zero-RC same-generic/SDC case; not production qualification",
+  "genericSha256": "fac4f26c906fb18b420381b966affbf483b23204dd35d6bb7bc3bf8cc50a43aa",
+  "libertySha256": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1",
+  "sdcSha256": "d4ed2390761e5d0ffd358a8f6496c8d087a717ff1b20f1fb21459fd2de176ffa",
+  "clockPeriodNs": 10,
+  "unchangedRtl": true,
+  "unchangedConstraints": true,
+  "stages": [
+    {
+      "stage": "fixed-X1",
+      "cellAreaUm2": 171667.09,
+      "cellCount": 87520,
+      "mappedSha256": "f68a9039feb8664869e48d748a4e1b2bb7a84134e89b8eb41e9ca945afcacb7c",
+      "chipgateCompleteSetupHoldEach": 617,
+      "openStaSetup": {
+        "evaluatedEndpoints": 13058,
+        "violations": 1667,
+        "worstSlackPs": -2058.76303,
+        "tnsPs": -2065391.31042
+      },
+      "openStaHold": {
+        "evaluatedEndpoints": 13058,
+        "violations": 223,
+        "worstSlackPs": -51.03961,
+        "tnsPs": -9659.70382
+      },
+      "scope": "exact fixed graph identity-linked prior independent OpenSTA"
+    },
+    {
+      "stage": "load-buffer",
+      "cellAreaUm2": 174736.996,
+      "cellCount": 91367,
+      "mappedSha256": "0a879bf67057768e2fb11765f114b5aec50cf6a08b7ed6ab4d96527f2285ed62",
+      "chipgateCompleteSetupHoldEach": 11272,
+      "openStaSetup": {
+        "evaluatedEndpoints": 13058,
+        "violations": 0,
+        "worstSlackPs": 230.12793000000002,
+        "wnsPs": 0,
+        "tnsPs": 0
+      },
+      "openStaHold": {
+        "evaluatedEndpoints": 13058,
+        "violations": 223,
+        "worstSlackPs": -51.039609999999996,
+        "wnsPs": -51.039609999999996,
+        "tnsPs": -9659.70382
+      },
+      "oracle": {
+        "functionalPass": true,
+        "acceptedSamples": 384,
+        "structuralSha256": "db4062555d73bf5f399dc9db861fe7a6557be696b8ceb867149ee22cc139a146",
+        "openStaLogSha256": "582fa3f682d1e976766bb47cbc4f332f3ab203a0c39f563af71ec642f2503326",
+        "gateRunLogSha256": "542f9ad9963ac1d568b313a1482289d06ef936e496cae5f809217b66d81b5721"
+      }
+    },
+    {
+      "stage": "slack-area",
+      "cellAreaUm2": 172550.476,
+      "cellCount": 88679,
+      "mappedSha256": "ac261e706ab563c1ecfc21f0adf176132059667d265ee76219796545517e126c",
+      "chipgateCompleteSetupHoldEach": 11272,
+      "openStaSetup": {
+        "evaluatedEndpoints": 13058,
+        "violations": 0,
+        "worstSlackPs": 230.12793000000002,
+        "wnsPs": 0,
+        "tnsPs": 0
+      },
+      "openStaHold": {
+        "evaluatedEndpoints": 13058,
+        "violations": 223,
+        "worstSlackPs": -51.039609999999996,
+        "wnsPs": -51.039609999999996,
+        "tnsPs": -9659.70382
+      },
+      "oracle": {
+        "functionalPass": true,
+        "acceptedSamples": 384,
+        "structuralSha256": "48969b9c17921ff4fa223dcecd249bf6f4e0bc289df10602bc42b2f66c92bf92",
+        "openStaLogSha256": "c9ca5ec0d8d34ee4562bc8b3f2bda6e2a49bc08ff04b7135ae6063a3fb125239",
+        "gateRunLogSha256": "542f9ad9963ac1d568b313a1482289d06ef936e496cae5f809217b66d81b5721"
+      }
+    },
+    {
+      "stage": "output-hold",
+      "cellAreaUm2": 173074.762,
+      "cellCount": 89336,
+      "mappedSha256": "a7b1d56b2c3fec21707bfc41b32a58339bc2affcc6e01c3442c1e1bef56591f2",
+      "chipgateCompleteSetupHoldEach": 11272,
+      "openStaSetup": {
+        "evaluatedEndpoints": 13058,
+        "violations": 0,
+        "worstSlackPs": 230.12793000000002,
+        "wnsPs": 0,
+        "tnsPs": 0
+      },
+      "openStaHold": {
+        "evaluatedEndpoints": 13058,
+        "violations": 0,
+        "worstSlackPs": 20.67897,
+        "wnsPs": 0,
+        "tnsPs": 0
+      },
+      "oracle": {
+        "functionalPass": true,
+        "acceptedSamples": 384,
+        "structuralSha256": "141979b57b7b26f5b9543a6c348f874b2674cbee72c9e09a83e27fcf6440c260",
+        "openStaLogSha256": "102e3ee1b1a29e86f24760a40eddbd7fcd637fef0ce1937cb0531a5d7120eb6a",
+        "gateRunLogSha256": "542f9ad9963ac1d568b313a1482289d06ef936e496cae5f809217b66d81b5721"
+      }
+    },
+    {
+      "stage": "shared-output-load",
+      "cellAreaUm2": 173078.752,
+      "cellCount": 89341,
+      "mappedSha256": "f293d35fabcd74845a7e4fc9c0f5b1e0c2a8441a3ce9d962296cb60f48beae90",
+      "chipgateCompleteSetupHoldEach": 13058,
+      "openStaSetup": {
+        "evaluatedEndpoints": 13058,
+        "violations": 0,
+        "worstSlackPs": 230.12793000000002,
+        "wnsPs": 0,
+        "tnsPs": 0
+      },
+      "openStaHold": {
+        "evaluatedEndpoints": 13058,
+        "violations": 0,
+        "worstSlackPs": 20.67897,
+        "wnsPs": 0,
+        "tnsPs": 0
+      },
+      "oracle": {
+        "functionalPass": true,
+        "acceptedSamples": 384,
+        "structuralSha256": "e05b17a21ab00e81defecfce38b3c3f5501879367de3ea69cd0c58baae014aa9",
+        "openStaLogSha256": "60d3e9dd5b6a255c7ace2af24ca6f1dc1697377e2dc73cd8e67ffa6bb732e350",
+        "gateRunLogSha256": "542f9ad9963ac1d568b313a1482289d06ef936e496cae5f809217b66d81b5721"
+      }
+    },
+    {
+      "stage": "boolean-topology",
+      "cellAreaUm2": 169651.342,
+      "cellCount": 85398,
+      "mappedSha256": "2cc2991dd2920eea960faa892e7c37466f270e0f1b094922da92bdaa5974342c",
+      "chipgateCompleteSetupHoldEach": 13058,
+      "openStaSetup": {
+        "evaluatedEndpoints": 13058,
+        "violations": 0,
+        "worstSlackPs": 229.88988,
+        "wnsPs": 0,
+        "tnsPs": 0
+      },
+      "openStaHold": {
+        "evaluatedEndpoints": 13058,
+        "violations": 0,
+        "worstSlackPs": 20.578860000000002,
+        "wnsPs": 0,
+        "tnsPs": 0
+      },
+      "oracle": {
+        "functionalPass": true,
+        "acceptedSamples": 384,
+        "structuralSha256": "b27eb143aa1eee09a8b6dd59ff0463b441201f3c1c360309ae5979eaf7bda9d1",
+        "openStaLogSha256": "cc2192b4d53100ec10eeebef3f6301b5f6214187725611881e534bb3ed15534a",
+        "gateRunLogSha256": "542f9ad9963ac1d568b313a1482289d06ef936e496cae5f809217b66d81b5721"
+      }
+    }
+  ],
+  "abcQuick": {
+    "policy": "strash; &get -n; &nf; &put",
+    "cellAreaUm2": 150281.222,
+    "setupViolations": 1253,
+    "holdViolations": 223,
+    "timingTargetAttempt": "timed out after 300 seconds"
+  },
+  "finalTruthAudit": {
+    "rewrites": 2352,
+    "assignments": 23420,
+    "removedCells": 3943,
+    "DffPreserved": 12834,
+    "existingBuffersPreserved": 4509,
+    "mutantRejected": true
+  },
+  "finalIndependentEndpointGroups": 35144,
+  "finalElectricalViolations": 0,
+  "finalTimingModelDiagnostics": 0,
+  "finalUncheckedChecks": 35448,
+  "qualification": "unchecked",
+  "productionReady": false,
+  "signoffEligible": false,
+  "powerMeasured": false,
+  "defaultMappingChanged": false,
+  "handoffReady": false,
+  "limitations": [
+    "single illustrative Liberty/SDC scenario, ideal clocks, zero RC",
+    "bounded two-state local proof and sampled functional oracle, not full sequential proof",
+    "reset assertion, pulse width and reset transitions outside profile",
+    "no physical signoff, no power measurement, no general ABC superiority"
+  ],
+  "nativeSourceCandidate": {
+    "binarySha256": "4b59e9a96b4f60f133c74aef78b481bb1ab7b66b31a4fe186ccbf21202c0ae6f",
+    "bytes": 13085696,
+    "commandPolicy": "timing-aware-experiment-v1",
+    "actualAdHocMappedSha256": "fb4f7466fe6e5b19a02df74c63a6a229ec6d124fe31d307b8f18123729b61328",
+    "independentGraphSha256": "2cc2991dd2920eea960faa892e7c37466f270e0f1b094922da92bdaa5974342c",
+    "exactModuleGraphMatch": true,
+    "defaultFixedGraphUnchanged": true,
+    "explicitFixedBytesEqualDefault": true,
+    "actualPolicyStageDecisions": [
+      {
+        "stage": "load-repair",
+        "decision": "candidate"
+      },
+      {
+        "stage": "slack-area",
+        "decision": "candidate"
+      },
+      {
+        "stage": "output-hold",
+        "decision": "candidate"
+      },
+      {
+        "stage": "shared-output-load",
+        "decision": "candidate"
+      },
+      {
+        "stage": "boolean-topology",
+        "decision": "candidate"
+      }
+    ],
+    "final": {
+      "analysisStatus": "incomplete",
+      "boundMetrics": {
+        "hold": {
+          "evaluated": 13058,
+          "expected": 13058,
+          "missing": 0,
+          "tnsPs": 0.0,
+          "violated": 0,
+          "wnsPs": 0.0,
+          "worstSlackPs": 20.57883658719315
+        },
+        "recovery": {
+          "evaluated": 4514,
+          "expected": 4514,
+          "missing": 0,
+          "tnsPs": 0.0,
+          "violated": 0,
+          "wnsPs": 0.0,
+          "worstSlackPs": 7955.796468423326
+        },
+        "removal": {
+          "evaluated": 4514,
+          "expected": 4514,
+          "missing": 0,
+          "tnsPs": 0.0,
+          "violated": 0,
+          "wnsPs": 0.0,
+          "worstSlackPs": 196.43671546935266
+        },
+        "setup": {
+          "evaluated": 13058,
+          "expected": 13058,
+          "missing": 0,
+          "tnsPs": 0.0,
+          "violated": 0,
+          "wnsPs": 0.0,
+          "worstSlackPs": 229.8889118985862
+        }
+      },
+      "cellCount": 85398,
+      "diagnosticCount": 0,
+      "electricalViolationCount": 0,
+      "eligibleForHandoff": false,
+      "setupHoldCoverageComplete": true,
+      "uncheckedCheckCount": 35448
+    },
+    "nonAquilaControls": [
+      {
+        "case": "const-data",
+        "exactIndependentlyTestedModules": true,
+        "stages": [
+          [
+            "load-repair",
+            "rollback"
+          ],
+          [
+            "slack-area",
+            "rollback"
+          ],
+          [
+            "output-hold",
+            "rollback"
+          ],
+          [
+            "shared-output-load",
+            "rollback"
+          ],
+          [
+            "boolean-topology",
+            "candidate"
+          ]
+        ]
+      },
+      {
+        "case": "ordinary",
+        "exactIndependentlyTestedModules": true,
+        "stages": [
+          [
+            "load-repair",
+            "rollback"
+          ],
+          [
+            "slack-area",
+            "rollback"
+          ],
+          [
+            "output-hold",
+            "rollback"
+          ],
+          [
+            "shared-output-load",
+            "rollback"
+          ],
+          [
+            "boolean-topology",
+            "rollback"
+          ]
+        ]
+      }
+    ],
+    "projectModePdkBinding": "project-pdk-config-match-self-attested",
+    "projectModeQualified": false,
+    "oldReleaseReplaced": false
+  },
+  "libraryRegressionTests": {
+    "passed": 90,
+    "failed": 0,
+    "realLibertyTestsIncluded": 12
+  }
+}
