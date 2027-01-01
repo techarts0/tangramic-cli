@@ -15,6 +15,8 @@ The command is `tangramic`. Current command contract v2 uses `run`, `project`, `
 - [Reproducible examples](examples/README.md), [qualification and limitations](qualification/README.md)
 - [Aquila-P24 case study](cases/aquila-p24/README.md)
 - [OpenE906 external stress benchmark](cases/opene906/README.md)
+- [OpenC906 external stress benchmark and STA calibration](cases/openc906/README.md)
+- [Tangramic RTL Coding Standard](skill/references/tangramic_rtl_standard.md)
 
 ## Engineering loop
 

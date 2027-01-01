@@ -28,3 +28,5 @@ Native experiment on a frozen generic graph. It is not a replacement of the
 pinned current release's executable receipts or evidence of physical signoff.
 
 [Arrival-aware synthesis experiment](experiments/timing-synth-2027.json) holds mapping policy, RTL, Liberty and SDC fixed and changes only the generic synthesis structure. Independent OpenSTA and gate simulation establish the bounded Aquila result; this source candidate does not replace the pinned release.
+
+[OpenC906 external benchmark and STA calibration](../cases/openc906/README.md) records independent same-graph OpenSTA checks, Native selected-domain diagnostics and explicitly incomplete coverage; source-candidate evidence only. [RTL coding standard](../skill/references/tangramic_rtl_standard.md) documents stable review rules, not blanket executable rule qualification.

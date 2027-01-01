@@ -19,6 +19,16 @@
       "sha256": "102e13faf843edad039590124ff5dfdc4d53815d24344bd7e41df37249001dec"
     },
     {
+      "path": "cases/openc906/evidence.json",
+      "bytes": 17678,
+      "sha256": "571019c2ad92ab0ecb28330457640b09a6ae6ef3d48d4718f81bfd3005216133"
+    },
+    {
+      "path": "cases/openc906/README.md",
+      "bytes": 5252,
+      "sha256": "02f86b5492063d4d284d1b1ef85d691aa7bdc7573e60783b75a1b82a0a6f6d27"
+    },
+    {
       "path": "cases/opene906/evidence.json",
       "bytes": 12982,
       "sha256": "6ad147223426152b8b2b8766767706813a031837d539361b3bf1e5f5f06ccf98"
@@ -410,13 +420,13 @@
     },
     {
       "path": "qualification/README.md",
-      "bytes": 3622,
-      "sha256": "0ca51b3fd4bce1639deca81265ad4bfcd9662de73da0605cc7d29e814395652c"
+      "bytes": 4027,
+      "sha256": "ff74bb9cacff0a985b31c8154b7e70aa8493ad154766c7f0a551771cce054dbf"
     },
     {
       "path": "README.md",
-      "bytes": 3369,
-      "sha256": "97138e0dad259dd056e9728c2835a2c43178eab7ae8eba116be0ee44da55ee23"
+      "bytes": 3534,
+      "sha256": "6da7e81f630e6ef5f70d265abe02ffb0a50ace8848938326dd58d16771fadfd7"
     },
     {
       "path": "release-notes/README.md",
@@ -424,9 +434,14 @@
       "sha256": "aa5e52b33e8155a8cad306fba2d4c8230b4266c43da4e71286a7512e3d70e394"
     },
     {
+      "path": "skill/references/tangramic_rtl_standard.md",
+      "bytes": 22458,
+      "sha256": "51ca5b7fe47ee18bb2db56acf26be5fb0239bfdb9f2209b74652368b4b47b725"
+    },
+    {
       "path": "skill/SKILL.md",
-      "bytes": 8969,
-      "sha256": "0b6e75d74f48b8b2acd1e37f51ac1851ae01242905b4488adc83c6edc004759c"
+      "bytes": 9502,
+      "sha256": "03937bed4a293794613bd6e11a22ce69290fc5add8f14870fff690fc74d99775"
     },
     {
       "path": "spec/cli/agent-list.json",

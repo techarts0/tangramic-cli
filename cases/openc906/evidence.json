@@ -1,0 +1,486 @@
+{
+  "schema": "tangramic-external-benchmark-evidence-v1",
+  "case": "OpenC906",
+  "date": "2027-01-02",
+  "stage": "X28 frozen exploratory Native candidate",
+  "productionReady": false,
+  "qualificationComplete": false,
+  "physicalSignoff": false,
+  "wholeSequentialEquivalence": false,
+  "macroFunctionalEquivalence": false,
+  "source": {
+    "repository": "https://github.com/XUANTIE-RV/openc906",
+    "commit": "b0c06eb1f8b3bae663bd8b87eac89ff48e68a57f",
+    "files": 247,
+    "sourceBytes": 5972112,
+    "filelistSha256": "cf5f791d204ea648922dacd5482ca4aea607b8b3adea812763b649f50e405f64",
+    "sourceUnchanged": true
+  },
+  "macroBoundary": {
+    "explicitOpaqueInstances": 18,
+    "pinBits": 2854,
+    "topPortBits": 1624,
+    "macroAreaTimingFunctionExcluded": true
+  },
+  "synthesis": {
+    "chipgate": {
+      "cells": 381271,
+      "dff": 29806,
+      "seconds": 249.714,
+      "sampledTreePeakWorkingSetBytes": 1435066368
+    },
+    "yosys": {
+      "cells": 359424,
+      "dff": 29070,
+      "seconds": 257.839,
+      "sampledTreePeakWorkingSetBytes": 1488576512
+    }
+  },
+  "formal": {
+    "stateBitsMatched": 29806,
+    "goals": 78297,
+    "proved": 74093,
+    "counterexamples": 0,
+    "unchecked": 4204
+  },
+  "functionalSmoke": {
+    "originalRtlOnly": true,
+    "observedRetireCount": 58880,
+    "observedPassLoopPc": "0x68",
+    "observedFailPath": false,
+    "externalPassMarkerObserved": false,
+    "scope": "partial progress; timeout; no full smoke or candidate gate PASS"
+  },
+  "mapping": {
+    "scope": "same common ABC Nangate45 mapping objective, macro area excluded; not a standalone optimized mapper comparison",
+    "chipgate": {
+      "mappedCells": 258327,
+      "areaUm2": 422408.798,
+      "seconds": 228.943,
+      "initialInternalCapExceedances": 3242
+    },
+    "yosys": {
+      "mappedCells": 225100,
+      "areaUm2": 382634.084,
+      "seconds": 175.99,
+      "initialInternalCapExceedances": 3052
+    }
+  },
+  "sameLoadRepair": {
+    "chipgate": {
+      "initialResidualCapViolationCount": 12,
+      "ordinaryResidualCount": 3,
+      "finalResidualCount": 1,
+      "resetBuffersAdded": 1592,
+      "areaUm2": 434783.91600052954,
+      "exactRoundtripPinsAndPorts": 1061203,
+      "normalSetupWorstPs": 4900.000099999999,
+      "normalHoldWorstPs": 59.78246,
+      "asyncMaxWorstPs": 9705.82485,
+      "asyncMinWorstPs": -78.01032,
+      "selectedForProduction": false
+    },
+    "yosys": {
+      "initialResidualCapViolationCount": 9,
+      "ordinaryResidualCount": 4,
+      "finalResidualCount": 2,
+      "resetBuffersAdded": 1547,
+      "areaUm2": 394592.9120002865,
+      "exactRoundtripPinsAndPorts": 946073,
+      "normalSetupWorstPs": 4900.000099999999,
+      "normalHoldWorstPs": 59.78246,
+      "asyncMaxWorstPs": 9705.82485,
+      "asyncMinWorstPs": -76.6819,
+      "selectedForProduction": false
+    }
+  },
+  "nativeScopedSta": {
+    "chipgate": {
+      "domains": {
+        "apb": {
+          "status": "incomplete",
+          "setup": {
+            "evaluated": 904,
+            "expected": 918,
+            "missing": 14,
+            "tnsPs": 0.0,
+            "violated": 0,
+            "wnsPs": 0.0,
+            "worstSlackPs": 18901.518113406662
+          },
+          "hold": {
+            "evaluated": 904,
+            "expected": 918,
+            "missing": 14,
+            "tnsPs": 0.0,
+            "violated": 0,
+            "wnsPs": 0.0,
+            "worstSlackPs": 78.59474657916226
+          },
+          "recovery": {
+            "evaluated": 883,
+            "expected": 884,
+            "missing": 1,
+            "tnsPs": 0.0,
+            "violated": 0,
+            "wnsPs": 0.0,
+            "worstSlackPs": 19777.17489976863
+          },
+          "removal": {
+            "evaluated": 883,
+            "expected": 884,
+            "missing": 1,
+            "tnsPs": 0.0,
+            "violated": 0,
+            "wnsPs": 0.0,
+            "worstSlackPs": 22.299760851353227
+          },
+          "missingEndpointCauseCounts": {
+            "hold": {
+              "constant_output": 2,
+              "only_foreign_launch_reachable": 12
+            },
+            "recovery": {
+              "only_foreign_launch_reachable": 1
+            },
+            "removal": {
+              "only_foreign_launch_reachable": 1
+            },
+            "scope": "overlapping root-cause counts for incompletely evaluated selected-domain endpoints; not independent path counts",
+            "setup": {
+              "constant_output": 2,
+              "only_foreign_launch_reachable": 12
+            }
+          },
+          "directIdealClockOutputAliases": 0,
+          "resetReleaseContract": "unqualified; same-domain structural Liberty recovery/removal paths are diagnostics only"
+        },
+        "core": {
+          "status": "incomplete",
+          "setup": {
+            "evaluated": 17903,
+            "expected": 27382,
+            "missing": 9479,
+            "tnsPs": 0.0,
+            "violated": 0,
+            "wnsPs": 0.0,
+            "worstSlackPs": 4900.0
+          },
+          "hold": {
+            "evaluated": 17903,
+            "expected": 27382,
+            "missing": 9479,
+            "tnsPs": 0.0,
+            "violated": 0,
+            "wnsPs": 0.0,
+            "worstSlackPs": 59.78246402581472
+          },
+          "recovery": {
+            "evaluated": 11079,
+            "expected": 11079,
+            "missing": 0,
+            "tnsPs": 0.0,
+            "violated": 0,
+            "wnsPs": 0.0,
+            "worstSlackPs": 9705.8414938175
+          },
+          "removal": {
+            "evaluated": 11079,
+            "expected": 11079,
+            "missing": 0,
+            "tnsPs": -295.0712334742592,
+            "violated": 4,
+            "wnsPs": -78.01030467249598,
+            "worstSlackPs": -78.01030467249598
+          },
+          "missingEndpointCauseCounts": {
+            "hold": {
+              "constant_output": 43,
+              "liberty_propagation_outside_model": 9422,
+              "only_foreign_launch_reachable": 14
+            },
+            "recovery": {},
+            "removal": {},
+            "scope": "overlapping root-cause counts for incompletely evaluated selected-domain endpoints; not independent path counts",
+            "setup": {
+              "constant_output": 43,
+              "liberty_propagation_outside_model": 9422,
+              "only_foreign_launch_reachable": 14
+            }
+          },
+          "directIdealClockOutputAliases": 17,
+          "resetReleaseContract": "unqualified; same-domain structural Liberty recovery/removal paths are diagnostics only"
+        },
+        "plic_cut": {
+          "status": "incomplete",
+          "setup": {
+            "evaluated": 3935,
+            "expected": 4113,
+            "missing": 178,
+            "tnsPs": 0.0,
+            "violated": 0,
+            "wnsPs": 0.0,
+            "worstSlackPs": 17855.66032116867
+          },
+          "hold": {
+            "evaluated": 3935,
+            "expected": 4113,
+            "missing": 178,
+            "tnsPs": 0.0,
+            "violated": 0,
+            "wnsPs": 0.0,
+            "worstSlackPs": 79.60117085432373
+          },
+          "recovery": {
+            "evaluated": 0,
+            "expected": 4113,
+            "missing": 4113,
+            "tnsPs": null,
+            "violated": 0,
+            "wnsPs": null,
+            "worstSlackPs": null
+          },
+          "removal": {
+            "evaluated": 0,
+            "expected": 4113,
+            "missing": 4113,
+            "tnsPs": null,
+            "violated": 0,
+            "wnsPs": null,
+            "worstSlackPs": null
+          },
+          "missingEndpointCauseCounts": {
+            "hold": {
+              "constant_output": 20,
+              "only_foreign_launch_reachable": 158
+            },
+            "recovery": {
+              "only_foreign_launch_reachable": 4113
+            },
+            "removal": {
+              "only_foreign_launch_reachable": 4113
+            },
+            "scope": "overlapping root-cause counts for incompletely evaluated selected-domain endpoints; not independent path counts",
+            "setup": {
+              "constant_output": 20,
+              "only_foreign_launch_reachable": 158
+            }
+          },
+          "directIdealClockOutputAliases": 0,
+          "resetReleaseContract": "unqualified; same-domain structural Liberty recovery/removal paths are diagnostics only"
+        }
+      },
+      "scope": "selected-domain structural diagnostic, not cross-domain, generated clock or reset-release qualification"
+    },
+    "yosys": {
+      "domains": {
+        "apb": {
+          "status": "incomplete",
+          "setup": {
+            "evaluated": 902,
+            "expected": 916,
+            "missing": 14,
+            "tnsPs": 0.0,
+            "violated": 0,
+            "wnsPs": 0.0,
+            "worstSlackPs": 18691.94668472982
+          },
+          "hold": {
+            "evaluated": 902,
+            "expected": 916,
+            "missing": 14,
+            "tnsPs": 0.0,
+            "violated": 0,
+            "wnsPs": 0.0,
+            "worstSlackPs": 79.6521619639045
+          },
+          "recovery": {
+            "evaluated": 881,
+            "expected": 882,
+            "missing": 1,
+            "tnsPs": 0.0,
+            "violated": 0,
+            "wnsPs": 0.0,
+            "worstSlackPs": 19781.892803366234
+          },
+          "removal": {
+            "evaluated": 881,
+            "expected": 882,
+            "missing": 1,
+            "tnsPs": 0.0,
+            "violated": 0,
+            "wnsPs": 0.0,
+            "worstSlackPs": 19.892387070076666
+          },
+          "missingEndpointCauseCounts": {
+            "hold": {
+              "constant_output": 2,
+              "only_foreign_launch_reachable": 12
+            },
+            "recovery": {
+              "only_foreign_launch_reachable": 1
+            },
+            "removal": {
+              "only_foreign_launch_reachable": 1
+            },
+            "scope": "overlapping root-cause counts for incompletely evaluated selected-domain endpoints; not independent path counts",
+            "setup": {
+              "constant_output": 2,
+              "only_foreign_launch_reachable": 12
+            }
+          },
+          "directIdealClockOutputAliases": 0,
+          "resetReleaseContract": "unqualified; same-domain structural Liberty recovery/removal paths are diagnostics only"
+        },
+        "core": {
+          "status": "incomplete",
+          "setup": {
+            "evaluated": 17543,
+            "expected": 26923,
+            "missing": 9380,
+            "tnsPs": 0.0,
+            "violated": 0,
+            "wnsPs": 0.0,
+            "worstSlackPs": 4900.0
+          },
+          "hold": {
+            "evaluated": 17543,
+            "expected": 26923,
+            "missing": 9380,
+            "tnsPs": 0.0,
+            "violated": 0,
+            "wnsPs": 0.0,
+            "worstSlackPs": 59.78246402581472
+          },
+          "recovery": {
+            "evaluated": 10903,
+            "expected": 10903,
+            "missing": 0,
+            "tnsPs": 0.0,
+            "violated": 0,
+            "wnsPs": 0.0,
+            "worstSlackPs": 9705.8414938175
+          },
+          "removal": {
+            "evaluated": 10903,
+            "expected": 10903,
+            "missing": 0,
+            "tnsPs": -294.10085692731843,
+            "violated": 4,
+            "wnsPs": -77.68684582351571,
+            "worstSlackPs": -77.68684582351571
+          },
+          "missingEndpointCauseCounts": {
+            "hold": {
+              "constant_output": 68,
+              "liberty_propagation_outside_model": 9298,
+              "only_foreign_launch_reachable": 14
+            },
+            "recovery": {},
+            "removal": {},
+            "scope": "overlapping root-cause counts for incompletely evaluated selected-domain endpoints; not independent path counts",
+            "setup": {
+              "constant_output": 68,
+              "liberty_propagation_outside_model": 9298,
+              "only_foreign_launch_reachable": 14
+            }
+          },
+          "directIdealClockOutputAliases": 17,
+          "resetReleaseContract": "unqualified; same-domain structural Liberty recovery/removal paths are diagnostics only"
+        },
+        "plic_cut": {
+          "status": "incomplete",
+          "setup": {
+            "evaluated": 3782,
+            "expected": 3838,
+            "missing": 56,
+            "tnsPs": 0.0,
+            "violated": 0,
+            "wnsPs": 0.0,
+            "worstSlackPs": 18342.68914795662
+          },
+          "hold": {
+            "evaluated": 3782,
+            "expected": 3838,
+            "missing": 56,
+            "tnsPs": 0.0,
+            "violated": 0,
+            "wnsPs": 0.0,
+            "worstSlackPs": 79.60117085432373
+          },
+          "recovery": {
+            "evaluated": 0,
+            "expected": 3838,
+            "missing": 3838,
+            "tnsPs": null,
+            "violated": 0,
+            "wnsPs": null,
+            "worstSlackPs": null
+          },
+          "removal": {
+            "evaluated": 0,
+            "expected": 3838,
+            "missing": 3838,
+            "tnsPs": null,
+            "violated": 0,
+            "wnsPs": null,
+            "worstSlackPs": null
+          },
+          "missingEndpointCauseCounts": {
+            "hold": {
+              "constant_output": 1,
+              "only_foreign_launch_reachable": 55
+            },
+            "recovery": {
+              "only_foreign_launch_reachable": 3838
+            },
+            "removal": {
+              "only_foreign_launch_reachable": 3838
+            },
+            "scope": "overlapping root-cause counts for incompletely evaluated selected-domain endpoints; not independent path counts",
+            "setup": {
+              "constant_output": 1,
+              "only_foreign_launch_reachable": 55
+            }
+          },
+          "directIdealClockOutputAliases": 0,
+          "resetReleaseContract": "unqualified; same-domain structural Liberty recovery/removal paths are diagnostics only"
+        }
+      },
+      "scope": "selected-domain structural diagnostic, not cross-domain, generated clock or reset-release qualification"
+    }
+  },
+  "constraints": {
+    "scope": "illustrative independent primary-clock diagnostics, zero wire RC, not upstream physical signoff",
+    "corePeriodPs": 10000,
+    "apbPeriodPs": 20000,
+    "plicCutPeriodPs": 20000,
+    "sdcSha256": "41ca6346520143ca78423d55b1ed132f7ee7c93b77f3bc73197ef15cc82993b6",
+    "libertySha256": "31f0adbe92de4cea7d5c1ae13e0002807cae991dfb2c78a7d30773290300ca9a"
+  },
+  "receiptSha256": {
+    "c906-x1-intake.json": "59cda3d5f16eb1addaee76d302889537c7f5b3b36198f0c8d9a73f6921596cae",
+    "c906-x2-synthesis.json": "513dc291a9ba55330d865ae0726a25e6660ae73ef86c602c2213e34592f7a5b4",
+    "c906-x9-candidate.json": "bf11eba0339b93104fe414ad399d28d28605e361873e2beca0912a42e1ea0d7a",
+    "c906-x10-candidate.json": "b828d7f819397c63ef794c4680e78b71f226495ae4d292b386678368547f2b97",
+    "c906-x11-state-census.json": "8450be9c42a4bd87685b3c56fe4be2c836db58aac79d833f288abf10186579d6",
+    "c906-x12-cec.json": "dc889b1f903f3db25b790deecd243a98fc1f1519921b293a4e50e7dd9ae3d845",
+    "c906-x14-cec-residual.json": "423f3ed09b712976e27052cc3332b65f874a586cf203cfc382205fb940149a14",
+    "c906-x13-common-mapping.json": "760eee02876c34436f9da4a89ac8eb3408f40a973008a5d8d69628a3f2d2b866",
+    "c906-x18-native-sta.json": "25ee2d5fa95cc35e9838d8679dedd90bed52b5c915ab9398196190e0572c8c7c",
+    "c906-x16-opensta-chipgate-abc.json": "7261961ee4471816251beefe9ad0e37c031027180e25d0709d6229028e0a7899",
+    "c906-x16-opensta-yosys-abc.json": "3920bd8bd8a6e9aca46a486c1790318c41c9c6a89096d425743248b941591aa0",
+    "c906-x20-electrical.json": "6c5513372d9102fae9e6cd3dd922f56262c67fbea3d34f488d0b4f0ab42e581d",
+    "c906-x21-opensta-chipgate-abc-repaired.json": "59533bc5d3d2e37588dcd3c0c51470f77d5368b2785d60e4e444aef53b42a321",
+    "c906-x21-opensta-yosys-abc-repaired.json": "134f8678357bc3c0bf39025b00a7b1e04e2b51457a08be859a4f18c357cb480b",
+    "c906-x22-verilator-smoke.json": "8fd9f91628eed3557cf24fcd2fc603da340e18c0be4527497082f395739bbc6d",
+    "c906-x23-watchdog-smoke.json": "a7a5649d1fbc102510dfc5fd9d6f0b91c107fcafaaafc0970a81039da259786d",
+    "c906-x24-techmap-residual.json": "b72b03811c90c22f7c7e5efa6226227b834f7659883b47637cd29876f2fa6d28",
+    "c906-x25-opensta-chipgate-abc-repaired-reset-leaves.json": "c00b668f371b28c2a3a6b44c0b24f9be7b86065ac09dd817155edcb7b0e8f7bb",
+    "c906-x25-opensta-yosys-abc-repaired-reset-leaves.json": "7c0b080320db23c473d107b62bc3d3f0f0abb9b3992f47cf8c0e8d6a7251df0b",
+    "c906-x26-native-sta.json": "f73cfd43266ea200ef3723a60e9ccc3bee9b3a45be6bc020276556c03bf1e366",
+    "c906-x27-scoped-sta.json": "db190297bf51b63b31e29e5008cb92939597c5261db3a27c67c1dd3f6f3ad0e2",
+    "c906-x28-sta-coverage-ledger.json": "0b45d92159ed7c2830781b732060e1c34724227bf6ee3926df1a18720db18a5f"
+  },
+  "scope": "Source-candidate experiment, not the pinned public CLI release. No engine code, original third-party RTL, binaries, graphs, raw logs, or PDK redistributed."
+}

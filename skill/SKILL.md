@@ -7,6 +7,10 @@ description: Design, verify and deliver digital IC RTL using Tangramic templates
 
 Use the single executable `tangramic` (Windows: `tangramic.exe`). Command contract v2 accepts only run, project, list, auth and global discovery flags; no legacy spellings. Authenticated actions are explicit (`auth login`, `project push`, `project evidence --submit`). The documented Windows Native preview is Deno-free; legacy Deno MCP is historical and not supported by this candidate. Inspect actual `--help`, `--qualification-info`, `list command --all`, `list capability --all` and stage-specific results before claiming verification.
 
+## RTL coding standard
+
+For new synthesizable RTL and design review, read the [Tangramic RTL Coding Standard](references/tangramic_rtl_standard.md). Preserve stable rule IDs and distinguish manual review, partial tool checks and qualified evidence. Do not change protocol, state, latency or constraints to silence diagnostics. Use observed timing, functional and formal results, including explicit unknowns.
+
 ## Workflow
 
 1. Discover components with `list library --all` and templates with `list template --all`. Prefer existing components. For enabled registers prefer the existing tangram_dff enable interface or clear shared-enable RTL rather than duplicating a feedback MUX primitive. Verify exact reset/state semantics; downstream mapping QoR may differ.
