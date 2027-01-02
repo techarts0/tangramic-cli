@@ -18,6 +18,7 @@ The command is `tangramic`. Current command contract v2 uses `run`, `project`, `
 - [OpenC906 external stress benchmark and STA calibration](cases/openc906/README.md)
 - [OpenC910 compact-graph ASAP7 stress benchmark](cases/openc910/README.md)
 - [PicoRV32 compatibility and crossed-mapping benchmark](cases/picorv32/README.md)
+- [Ibex modern SystemVerilog compatibility and timing diagnostics](cases/ibex/README.md)
 - [Tangramic RTL Coding Standard](skill/references/tangramic_rtl_standard.md)
 
 ## Engineering loop

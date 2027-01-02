@@ -1,0 +1,223 @@
+{
+  "schema": "tangramic-external-formal-diagnostic-v1",
+  "date": "2027-01-02",
+  "productionReady": false,
+  "qualificationComplete": false,
+  "wholeSequentialEquivalence": false,
+  "physicalSignoff": false,
+  "method": "Exact current-state Q and physical I/O correspondence, D/clock/reset and top-output observations, binary same-graph transition proof. Independent source-preserving reference known-region policy is distinct from mapped gate CEC. No arbitrary unreachable-state waivers.",
+  "receiptDigests": {
+    "small-formal-f1.json": "85d44b19c149be7bae909a988657605dc6f1be8dcaf01e5506a0126e82c47e93",
+    "small-formal-f2.json": "98e00d7d69854ba3c1c93fc93da2ce6deecfb644cd8f0e4e8d91fe8e64267dd3",
+    "small-formal-f3.json": "04db03d2ea8b93afa8736046af945b125454948f63497953d1a640494079ebde",
+    "small-formal-f4.json": "4bf35367ab7b702fff9427e05624edaa71ca59e434fd44eee9935488fd1d5f1d",
+    "small-formal-f5.json": "44b6c5d779f7ae454b6eceb4f487faf18c719cfbb03309a178271ad3a3f5a57d",
+    "small-formal-f6.json": "54ce576c916a38b29e946c2ce465188b37ae59124deafd68a6462822877545e2",
+    "small-formal-f7.json": "ac17d8e5248d21210234f6870d8d7a2841883111b9a85ae43ebb2ecaa1e3bd4f",
+    "small-formal-f8.json": "f38b5174495e999203c1e7a3a2c4c09bf9e36977c31a858db06aad064d2b7626",
+    "small-formal-f9.json": "30b54aaeca09b87b0b4c6e6dabc3de387b215b8c48d2e02182b30b2a9da67bcd",
+    "small-formal-f10.json": "1ef59f18373d1ce415d73bf1ba92524b80c80917050499add2d4af1385971778",
+    "small-formal-f11.json": "3a5e6e4c67ab1ae5f5f7443b171daa202dc2ac254d05afd75862c13ec2d7fc91",
+    "small-formal-f12.json": "727477d9212b3213fac448a55a45a4ad4d81fb649317ba918b5fc0eff000a2ed",
+    "small-formal-f13.json": "e98cad70cc7255aca20028be97c2760158a698a54f70627ff20046881656a8cd",
+    "small-formal-f14.json": "a3de954d4fea877e5bf2ec0b8a4a79575d7bb814cbea23e4f245776e83b6c38c",
+    "small-formal-f15.json": "ce8ef6e4e650d7505ce8f83703d96e4ce0df1886a257df25f2595fff99a544c8",
+    "small-formal-f16.json": "4b747dbdff654f6b7b3dcf70615924d93fee32da3c0f3bb0dc48eea6b4007170",
+    "small-formal-f17.json": "5dee8a0a0e4485c8aa54914c664ee2272e572499e98b627707d1b43e280000b1",
+    "small-formal-f18.json": "5c2ade0e07bc58d2dffbb655a2459c7dddcd17a282e2bdc520f7ba1b625ef598",
+    "small-formal-f19.json": "d73c9025fb3510dbbf84c07c508d36862080b12b10f2cd707fd7f4eeac751a66"
+  },
+  "case": "Ibex",
+  "scope": "Same audited small-configuration diagnostic variant and one opaque clock-gate boundary on both sides. Not strict original-source admission or latch qualification. Common ABC Nangate45 mapping of frozen Chipgate generic graph.",
+  "nativeMappedCutpoint": {
+    "binding": {
+      "exact": 2061,
+      "explicitSourceSlice": 0,
+      "preservedPhysicalBits": 2061
+    },
+    "status": "unchecked",
+    "goals": 6359,
+    "structural": 4230,
+    "sat": 0,
+    "counterexamples": 0,
+    "unchecked": 2129,
+    "timedOut": 2129,
+    "referenceMayXGoals": 0,
+    "goalStatusCounts": {
+      "unchecked-partition-timeout": 480,
+      "proved-structural": 4230,
+      "unchecked-total-timeout": 1649
+    },
+    "completePhysicalCutpointCoverage": false,
+    "fullSequentialEquivalence": false,
+    "reportSHA256": "e3ec50f7e38afc4be4c6c441b1ddc2a0c997250bcc61da2b35edb0ba4fc957ff",
+    "referenceGraphSHA256": "645a15d7c97c13f1000a3978e05f32e4c8e89a85dd0cfa2be3ffaa26e3e5fefb",
+    "implementationGraphSHA256": "1b778195ff32ea0af3f324fa475a3755a9edce0897e1f7c467c70a86cf3d55f3",
+    "worker": {
+      "stage": "ibex-map-compare",
+      "exit": 1,
+      "seconds": 121.12474550004117,
+      "sampledTreePeakConcurrentWorkingSetBytes": 214536192,
+      "sampledTreePeakConcurrentPrivateCommitBytes": 220688384,
+      "memoryAborted": false,
+      "logSHA256": "c827fd51de6d49b90a89f81def365d6b2ed8edcbc8275ad05e0aa51a4f711a34"
+    }
+  },
+  "independentSourceReference": {
+    "binding": {
+      "exact": 1962,
+      "explicitSourceSlice": 99,
+      "preservedPhysicalBits": 2061
+    },
+    "status": "unchecked",
+    "goals": 6359,
+    "structural": 4231,
+    "sat": 0,
+    "counterexamples": 0,
+    "unchecked": 2128,
+    "timedOut": 1664,
+    "referenceMayXGoals": 2124,
+    "goalStatusCounts": {
+      "unchecked-partition-timeout": 480,
+      "proved-structural": 4231,
+      "unchecked-support-budget": 464,
+      "unchecked-total-timeout": 1184
+    },
+    "completePhysicalCutpointCoverage": false,
+    "fullSequentialEquivalence": false,
+    "reportSHA256": "dcae9cd8fc9e8c9e97af2b9da846467c104842c61bcaf605c162c9f5009b9dc4",
+    "referenceGraphSHA256": "1fe70c1a588ddeef2d74232fd02b496647ce25f6b198724b0fe245a70d063aae",
+    "implementationGraphSHA256": "1b778195ff32ea0af3f324fa475a3755a9edce0897e1f7c467c70a86cf3d55f3",
+    "worker": {
+      "stage": "ibex-source-compare",
+      "exit": 1,
+      "seconds": 121.52408810000634,
+      "sampledTreePeakConcurrentWorkingSetBytes": 265457664,
+      "sampledTreePeakConcurrentPrivateCommitBytes": 273199104,
+      "memoryAborted": false,
+      "logSHA256": "ba108f930d6831732be408c1ed6a4a89b1a931f104894692563822a77e863f93"
+    }
+  },
+  "sourceStateBindingCalibration": {
+    "calibrationBits": 123,
+    "slangArrayPhysicalOrder": [
+      1,
+      0
+    ],
+    "exactBindings": 1962,
+    "sourceSlices": 99,
+    "constantAsyncLoadCounts": {
+      "0": 1763,
+      "1": 7
+    },
+    "constantLoadControl": "proved",
+    "wrongResetValueRefused": true
+  },
+  "mappedLibertyNormalization": {
+    "samePhysicalCellStateAliases": 163,
+    "resetInverterPolarityRewrites": 1770,
+    "singleStateLibertyKinds": [
+      "DFFR_X1",
+      "DFFS_X1",
+      "DFF_X1"
+    ],
+    "normalizationWitnessSHA256": "edfe54786e03b4856edce777bda530653c4be09598648addb0e6e779929aed62"
+  },
+  "independentYosysMiter": [
+    {
+      "variant": "positive",
+      "status": "timeout",
+      "stage": "ibex-positive",
+      "exit": null,
+      "seconds": 90.34831849997863,
+      "sampledTreePeakConcurrentWorkingSetBytes": 949977088,
+      "sampledTreePeakConcurrentPrivateCommitBytes": 1068670976,
+      "memoryAborted": false,
+      "logSHA256": "4f026a2cb62031ff3c540eca8bd8bc44f136fac7c2791f4ea80d0e0a51c157a5"
+    },
+    {
+      "variant": "mutant",
+      "status": "counterexample",
+      "stage": "ibex-mutant",
+      "exit": 1,
+      "seconds": 16.82630399998743,
+      "sampledTreePeakConcurrentWorkingSetBytes": 940814336,
+      "sampledTreePeakConcurrentPrivateCommitBytes": 1065222144,
+      "memoryAborted": false,
+      "logSHA256": "112755b56de1bd8e1bfab88e8b175e785fcbb59b62273ab628c51a049a94776c"
+    }
+  ],
+  "independentYosysBinaryMiter": "timeout",
+  "sharedGraphNative": {
+    "goals": 6359,
+    "f14": {
+      "proved-structural": 4131,
+      "proved-sat": 239,
+      "unchecked-timeout": 1989
+    },
+    "f15": {
+      "proved-structural": 4131,
+      "proved-sat": 263,
+      "unchecked-timeout": 1965
+    },
+    "uniqueUnion": {
+      "proved-structural": 4131,
+      "proved-sat": 287,
+      "unchecked-timeout": 1941
+    },
+    "f15Seconds": 194.72223539999686,
+    "f15Workers": 4,
+    "f15Batches": 279,
+    "f15Memory": "not measured as aggregate process tree"
+  },
+  "independentABC": [
+    {
+      "stage": "f17",
+      "variant": "positive",
+      "status": "proved",
+      "seconds": 24.79438149998896,
+      "sampledTreePeakConcurrentWorkingSetBytes": 75919360,
+      "logSHA256": "ecd3ff8fd889d18438923a6e0f5408c944c3faa069ed361391c0b3e3443eac2a"
+    },
+    {
+      "stage": "f17",
+      "variant": "mutant",
+      "status": "counterexample",
+      "seconds": 1.075101399968844,
+      "sampledTreePeakConcurrentWorkingSetBytes": 38268928,
+      "logSHA256": "80f2c9244887a6b0f418aea1e3e0c5d2fd1c9d742eebc06d88e1cc04c756307a",
+      "disagreeOutput": "cg_cut_0_D"
+    },
+    {
+      "stage": "f18",
+      "variant": "positive",
+      "status": "proved",
+      "seconds": 20.29938400001265,
+      "sampledTreePeakConcurrentWorkingSetBytes": 73355264,
+      "logSHA256": "653ad5abc89b08b56a5b1896726417ef74b7eb17c87fd111a539bb2a21a71915"
+    },
+    {
+      "stage": "f18",
+      "variant": "mutant",
+      "status": "counterexample",
+      "seconds": 0.8101426000357606,
+      "sampledTreePeakConcurrentWorkingSetBytes": 35930112,
+      "logSHA256": "07da9cbdd50112e429ffd573a48688f166f5fcb138e2cd06a6e22a60469c47ba",
+      "disagreeOutput": "o7",
+      "mutatedTargetExact": true
+    }
+  ],
+  "nativeFixedMapperCompositional": {
+    "cells": 24563,
+    "provedInstances": 24563,
+    "localKinds": 8,
+    "genericSHA256": "1b778195ff32ea0af3f324fa475a3755a9edce0897e1f7c467c70a86cf3d55f3",
+    "mappedSHA256": "d1c6125804be31deba3f07c0c3ac98a3d6e44a779cd29c4dfb4b7f626321ec10",
+    "scope": "Exact per-instance pin/edge identity; independent Liberty local cell equivalence, sampled digital async semantics. Not optimized compact mapper."
+  },
+  "outstanding": [
+    "Strict Native common-ABC map cutpoint proof incomplete despite independent ABC full binary CEC; no counterexamples observed in completed Native goals.",
+    "Independent RTL-source reference Native proof incomplete, 2128 unchecked including 1664 timeouts and 464 support-budget limitations; no completed-source counterexamples is not proof.",
+    "Full source/latch/clock macro equivalence, gate timing and release qualification remain open."
+  ]
+}

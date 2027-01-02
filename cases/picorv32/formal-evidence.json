@@ -1,0 +1,195 @@
+{
+  "schema": "tangramic-external-formal-diagnostic-v1",
+  "date": "2027-01-02",
+  "productionReady": false,
+  "qualificationComplete": false,
+  "wholeSequentialEquivalence": false,
+  "physicalSignoff": false,
+  "method": "Exact current-state Q and physical I/O correspondence, D/clock/reset and top-output observations, binary same-graph transition proof. Independent source-preserving reference known-region policy is distinct from mapped gate CEC. No arbitrary unreachable-state waivers.",
+  "receiptDigests": {
+    "small-formal-f1.json": "85d44b19c149be7bae909a988657605dc6f1be8dcaf01e5506a0126e82c47e93",
+    "small-formal-f2.json": "98e00d7d69854ba3c1c93fc93da2ce6deecfb644cd8f0e4e8d91fe8e64267dd3",
+    "small-formal-f3.json": "04db03d2ea8b93afa8736046af945b125454948f63497953d1a640494079ebde",
+    "small-formal-f4.json": "4bf35367ab7b702fff9427e05624edaa71ca59e434fd44eee9935488fd1d5f1d",
+    "small-formal-f5.json": "44b6c5d779f7ae454b6eceb4f487faf18c719cfbb03309a178271ad3a3f5a57d",
+    "small-formal-f6.json": "54ce576c916a38b29e946c2ce465188b37ae59124deafd68a6462822877545e2",
+    "small-formal-f7.json": "ac17d8e5248d21210234f6870d8d7a2841883111b9a85ae43ebb2ecaa1e3bd4f",
+    "small-formal-f8.json": "f38b5174495e999203c1e7a3a2c4c09bf9e36977c31a858db06aad064d2b7626",
+    "small-formal-f9.json": "30b54aaeca09b87b0b4c6e6dabc3de387b215b8c48d2e02182b30b2a9da67bcd",
+    "small-formal-f10.json": "1ef59f18373d1ce415d73bf1ba92524b80c80917050499add2d4af1385971778",
+    "small-formal-f11.json": "3a5e6e4c67ab1ae5f5f7443b171daa202dc2ac254d05afd75862c13ec2d7fc91",
+    "small-formal-f12.json": "727477d9212b3213fac448a55a45a4ad4d81fb649317ba918b5fc0eff000a2ed",
+    "small-formal-f13.json": "e98cad70cc7255aca20028be97c2760158a698a54f70627ff20046881656a8cd",
+    "small-formal-f14.json": "a3de954d4fea877e5bf2ec0b8a4a79575d7bb814cbea23e4f245776e83b6c38c",
+    "small-formal-f15.json": "ce8ef6e4e650d7505ce8f83703d96e4ce0df1886a257df25f2595fff99a544c8",
+    "small-formal-f16.json": "4b747dbdff654f6b7b3dcf70615924d93fee32da3c0f3bb0dc48eea6b4007170",
+    "small-formal-f17.json": "5dee8a0a0e4485c8aa54914c664ee2272e572499e98b627707d1b43e280000b1",
+    "small-formal-f18.json": "5c2ade0e07bc58d2dffbb655a2459c7dddcd17a282e2bdc520f7ba1b625ef598",
+    "small-formal-f19.json": "d73c9025fb3510dbbf84c07c508d36862080b12b10f2cd707fd7f4eeac751a66"
+  },
+  "case": "PicoRV32",
+  "scope": "Exact default original RTL synthesis baseline, no macro cuts. Common ABC map of the frozen Chipgate generic graph with actual ASAP7 Liberty functions. Native optimized compact mapping is not fully formally qualified by this test.",
+  "nativeMappedCutpoint": {
+    "binding": {
+      "exact": 1727,
+      "explicitSourceSlice": 0,
+      "preservedPhysicalBits": 1727
+    },
+    "status": "proved-physical-cutpoint",
+    "goals": 3761,
+    "structural": 2107,
+    "sat": 1654,
+    "counterexamples": 0,
+    "unchecked": 0,
+    "timedOut": 0,
+    "referenceMayXGoals": 0,
+    "goalStatusCounts": {
+      "proved-sat": 1654,
+      "proved-structural": 2107
+    },
+    "completePhysicalCutpointCoverage": true,
+    "fullSequentialEquivalence": false,
+    "reportSHA256": "e802b2dc83cc7f7ada2278aa7a8c6a8fcee34a63705b236b0148bd20f0dd8e99",
+    "referenceGraphSHA256": "81f6fd779cd8165addefdf1565ce2643029e0146eac87e3eec6d9f6ef48f88c4",
+    "implementationGraphSHA256": "3edfca7a24043c767fe4f73c11247e5878165020c66226f4b0efdebbea41735f",
+    "worker": {
+      "stage": "pico-map-compare",
+      "exit": 0,
+      "seconds": 9.133346499991603,
+      "sampledTreePeakConcurrentWorkingSetBytes": 190119936,
+      "sampledTreePeakConcurrentPrivateCommitBytes": 185581568,
+      "memoryAborted": false,
+      "logSHA256": "68f80118ec0105a0396758183cab388e4033643b4af3be7ffa8d5da6c2c0fec0"
+    }
+  },
+  "independentSourceReference": {
+    "binding": {
+      "exact": 1727,
+      "explicitSourceSlice": 0,
+      "preservedPhysicalBits": 1727
+    },
+    "status": "counterexample",
+    "goals": 3761,
+    "structural": 2216,
+    "sat": 1372,
+    "counterexamples": 173,
+    "unchecked": 0,
+    "timedOut": 0,
+    "referenceMayXGoals": 1368,
+    "goalStatusCounts": {
+      "counterexample": 173,
+      "proved-structural": 2216,
+      "proved-sat": 1372
+    },
+    "completePhysicalCutpointCoverage": false,
+    "fullSequentialEquivalence": false,
+    "reportSHA256": "0eca27dbad07a65483b8d9d680c1f254e17ac5bdb70b73f914c39ca72adb35e1",
+    "referenceGraphSHA256": "c99991c708692592b72c0e8fda03ff8589289fbbefda94925bbbfafba9e3cca1",
+    "implementationGraphSHA256": "3edfca7a24043c767fe4f73c11247e5878165020c66226f4b0efdebbea41735f",
+    "worker": {
+      "stage": "pico-source-compare",
+      "exit": 1,
+      "seconds": 7.786714799993206,
+      "sampledTreePeakConcurrentWorkingSetBytes": 102440960,
+      "sampledTreePeakConcurrentPrivateCommitBytes": 97611776,
+      "memoryAborted": false,
+      "logSHA256": "b7e50f1d1dd27a6605fda1e74d6af6860375ec584206778081b09936f3abb250"
+    }
+  },
+  "independentSourceCounterexampleReplay": {
+    "counterexamples": 173,
+    "knownMismatchReplays": 173,
+    "multipleFlagWitnesses": 139,
+    "families": {
+      "state:picorv32.alu_out_q": 32,
+      "state:picorv32.cpu_state": 3,
+      "state:picorv32.decoded_imm": 32,
+      "state:picorv32.decoder_trigger": 1,
+      "state:picorv32.latched_branch": 1,
+      "state:picorv32.latched_store": 1,
+      "state:picorv32.mem_do_rinst": 1,
+      "state:picorv32.mem_wordsize": 1,
+      "state:picorv32.reg_op1": 32,
+      "state:picorv32.reg_op2": 32,
+      "state:picorv32.reg_out": 32,
+      "state:picorv32.reg_sh": 5
+    },
+    "formalReportSHA256": "0eca27dbad07a65483b8d9d680c1f254e17ac5bdb70b73f914c39ca72adb35e1"
+  },
+  "independentYosysMiter": [
+    {
+      "variant": "positive",
+      "status": "proved",
+      "stage": "pico-positive",
+      "exit": 0,
+      "seconds": 69.60542610002449,
+      "sampledTreePeakConcurrentWorkingSetBytes": 791367680,
+      "sampledTreePeakConcurrentPrivateCommitBytes": 932642816,
+      "memoryAborted": false,
+      "logSHA256": "7a1fe6a315ae68efa7b8aa06bc2110a6ea594c83e7a4daba791f1388cb3ccbc4"
+    },
+    {
+      "variant": "mutant",
+      "status": "counterexample",
+      "stage": "pico-mutant",
+      "exit": 1,
+      "seconds": 14.229466199991293,
+      "sampledTreePeakConcurrentWorkingSetBytes": 792346624,
+      "sampledTreePeakConcurrentPrivateCommitBytes": 933654528,
+      "memoryAborted": false,
+      "logSHA256": "31a128a3f1c05169fde5c4e20d87b451032e32eb02848a9d82f965744401e1db"
+    }
+  ],
+  "independentYosysBinaryMiter": "proved",
+  "sharedGraph": {
+    "statusCounts": {
+      "proved-structural": 2047,
+      "proved-sat": 1714
+    },
+    "control": "counterexample",
+    "graphSHA256": "71d7ac78a60413be76449b23caa7bf6e9f2b6d536bc2ba4b39bcd51cfe256a7a",
+    "goalDetailsSHA256": "7e0208d4d5db3042a00d3a9e97cffd8f6209f98e5ef2376f166195ad307773bf"
+  },
+  "independentABC": [
+    {
+      "stage": "f17",
+      "variant": "positive",
+      "status": "blocked",
+      "seconds": 0.10134930000640452,
+      "sampledTreePeakConcurrentWorkingSetBytes": 7745536,
+      "logSHA256": "c975aba012ca62c9aab62515f03fa0b8731c566c7fabd046ae0656207894ae9d"
+    },
+    {
+      "stage": "f17",
+      "variant": "mutant",
+      "status": "blocked",
+      "seconds": 0.11104850005358458,
+      "sampledTreePeakConcurrentWorkingSetBytes": 8495104,
+      "logSHA256": "546db2962c71edf0b0c62c56943e3d5de7890db6510e0457ca8458024cb91e82"
+    },
+    {
+      "stage": "f18",
+      "variant": "positive",
+      "status": "proved",
+      "seconds": 3.991222899989225,
+      "sampledTreePeakConcurrentWorkingSetBytes": 44892160,
+      "logSHA256": "ab3643ea822bbc57e0bd8c84d2b3c5277ff2181fdba8070c4fda68b50965e636"
+    },
+    {
+      "stage": "f18",
+      "variant": "mutant",
+      "status": "counterexample",
+      "seconds": 0.5576753999921493,
+      "sampledTreePeakConcurrentWorkingSetBytes": 25825280,
+      "logSHA256": "9c35dd738b8b7f573fb0e3399daafb97f40a2c52c6112a678bb02093ccd1a0ff",
+      "disagreeOutput": "o1",
+      "mutatedTargetExact": true
+    }
+  ],
+  "boundedProtocolEvidenceRetained": true,
+  "outstanding": [
+    "173 real known-value arbitrary-state source-reference divergences; 139 witnesses have multiple instruction decode flags. Reachability and legal defined region not established for all witnesses.",
+    "Earlier protocol-observable 6-step proof and 12-step timeout remain unchanged.",
+    "Full RTL-to-generic sequential and four-state relations, Native compact mapped equivalence and release qualification remain open."
+  ]
+}

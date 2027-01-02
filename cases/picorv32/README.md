@@ -43,3 +43,9 @@ On the identical frozen Native physical graph, single ideal clock 1,000 ps/10 ps
 | Same-domain hold worst | +70.808107 | +70.808110 | 0.000003 |
 
 Both ordinary worst endpoints matched. Strict characterized-only Native checks covered 30 directions with 3,348 unchecked; separately labelled low/high-side linear extrapolation examined 3,378 directions (zero unchecked within that selected scope), 296 setup-risk directions and zero observed hold-risk directions. This is **not** full timing coverage, placement/signoff or timing closure; physical interconnect, clock-tree, I/O and broader timing modes are excluded. These are estimates, not certified frequency predictions.
+
+## Formal follow-up (F19)
+
+[Structured Formal evidence](formal-evidence.json). All 1,727 physical state bits matched between the frozen Native generic graph and its common-ABC ASAP7 physical map after independent Liberty normalization. Chipgate proved 3,761/3,761 cutpoint goals (2,107 structural, 1,654 SAT, zero counterexamples/timeouts) in 9.13s. Independent Yosys SAT and alias-safe ABC CEC also proved the binary transition relation; a one-bit D-input mutant failed both. ABC CEC took 3.99s (solver wall time). These are same-input mapping checks, not full RTL or Native compact-mapper qualification.
+
+The **independent source-preserving RTL reference remains unresolved**: 2,216 structural and 1,372 SAT goals passed, while 173 arbitrary-state differences independently replayed as known-value mismatches across 12 state families. 139 witnesses contain multiple asserted instruction decode flags; their reachability has not been established. Neither these differences nor the earlier raw-port/BMC limitations are waived. No whole sequential/four-state equivalence claim.

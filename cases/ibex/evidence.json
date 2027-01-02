@@ -1,0 +1,557 @@
+{
+  "schema": "tangramic-external-benchmark-evidence-v1",
+  "case": "Ibex",
+  "date": "2027-01-02",
+  "stage": "I28 experimental Native configured-closure and diagnostic common clock cut",
+  "productionReady": false,
+  "qualificationComplete": false,
+  "physicalSignoff": false,
+  "wholeSequentialEquivalence": false,
+  "source": {
+    "repository": "https://github.com/lowRISC/ibex",
+    "commit": "8dab66b514ab57f9705cfbaaf70d272fa27c58cc",
+    "license": "Apache-2.0",
+    "licenseSHA256": "3ddf9be5c28fe27dad143a5dc76eea25222ad1dd68934a047064e56ed2fa40c5",
+    "upstreamCheckoutUnmodified": true,
+    "configuration": {
+      "BaseIsa": "ibex_pkg::BaseIsaRV32I",
+      "RV32E": "0",
+      "RV32M": "ibex_pkg::RV32MFast",
+      "RV32B": "ibex_pkg::RV32BNone",
+      "RV32ZC": "ibex_pkg::RV32Zca",
+      "RegFile": "ibex_pkg::RegFileFF",
+      "BranchTargetALU": "0",
+      "WritebackStage": "0",
+      "ICache": "0",
+      "ICacheECC": "0",
+      "ICacheScramble": "0",
+      "BranchPredictor": "0",
+      "DbgTriggerEn": "0",
+      "DbgHwBreakNum": "1",
+      "SecureIbex": "0",
+      "PMPEnable": "0",
+      "PMPGranularity": "0",
+      "PMPNumRegions": "4",
+      "MHPMCounterNum": "0",
+      "MHPMCounterWidth": "40"
+    },
+    "fullSourceFiles": 155,
+    "fullIncludeFiles": 11,
+    "configuredFiles": 33,
+    "omittedInactiveFiles": 122,
+    "independentNormalizedInventoryEntries": 2422,
+    "elaboratedInstances": 39,
+    "fullSourceStandaloneSlangZeroErrorsAndWarnings": true
+  },
+  "admission": {
+    "strictOriginalYosys": "BLOCKED: nonconstant declaration initialization in ibex_top.sv line 732",
+    "strictFullSourceNative": "BLOCKED: inactive library memory initializer",
+    "strictConfiguredNative": "BLOCKED: same nonconstant unused initializer after aggregate parameter forwarding fix",
+    "sameDiagnosticWithoutClockCutNative": "BLOCKED: intentional clock-gating latch",
+    "diagnosticVariant": {
+      "deadInitializerOnly": true,
+      "originalSourceSHA256": "0db4bb16c22e1181a2b496c9cd68279fba3de72c2aef505d9c501dfd97622269",
+      "derivedMemberSHA256": "42ed1c594bc92484a94d63643123a93bce75b93ef304af0a9b9334946e268df9",
+      "astSymbolOccurrences": 1,
+      "initializerKinds": {
+        "BinaryOp": 12,
+        "NamedValue": 13,
+        "UnaryOp": 6
+      },
+      "inventoryEqual": true
+    },
+    "nativeConfigEnums": {
+      "BaseIsa": {
+        "symbol": "ibex_pkg::BaseIsaRV32I",
+        "value": "0",
+        "enumType": "ibex_pkg::base_isa_e"
+      },
+      "RV32M": {
+        "symbol": "ibex_pkg::RV32MFast",
+        "value": "2",
+        "enumType": "ibex_pkg::rv32m_e"
+      },
+      "RV32B": {
+        "symbol": "ibex_pkg::RV32BNone",
+        "value": "0",
+        "enumType": "ibex_pkg::rv32b_e"
+      },
+      "RV32ZC": {
+        "symbol": "ibex_pkg::RV32Zca",
+        "value": "0",
+        "enumType": "ibex_pkg::rv32zc_e"
+      },
+      "RegFile": {
+        "symbol": "ibex_pkg::RegFileFF",
+        "value": "0",
+        "enumType": "ibex_pkg::regfile_e"
+      }
+    },
+    "nativeTargetedRegressions": 21,
+    "picoFrozenGenericByteIdentical": true,
+    "wholeOriginalSourceAdmission": false,
+    "hierarchicalAggregateInterfaceStillBlocked": true
+  },
+  "genericDiagnostic": {
+    "scope": "Same 33-file configured closure, same audited one-dead-initializer variant, same one opaque clock gate; top ports and four macro pins identical",
+    "macro": {
+      "instance": "ibex_top.core_clock_gate_i",
+      "module": "prim_clock_gating",
+      "ports": {
+        "clk_i": {
+          "direction": "input",
+          "width": 1
+        },
+        "en_i": {
+          "direction": "input",
+          "width": 1
+        },
+        "test_en_i": {
+          "direction": "input",
+          "width": 1
+        },
+        "clk_o": {
+          "direction": "output",
+          "width": 1
+        }
+      }
+    },
+    "rows": [
+      {
+        "arm": "native",
+        "seconds": 4.740159900044091,
+        "genericCells": 24563,
+        "dffs": 2061,
+        "latches": 0,
+        "sampledTreePeakConcurrentWorkingSetBytes": 103010304,
+        "netlistSHA256": "4cfadd3e4ef7ca47f0c3361e80557caf10c56c41f026f6397e626bcdc2ca1952"
+      },
+      {
+        "arm": "yosys",
+        "seconds": 8.140036800003145,
+        "genericCells": 17927,
+        "dffs": 1998,
+        "latches": 0,
+        "sampledTreePeakConcurrentWorkingSetBytes": 92143616,
+        "netlistSHA256": "78e860b85ec3dad23ec14c90b01c8e51cb7ec29df5b8d31c513817fcd43d9dea"
+      }
+    ]
+  },
+  "directedSmoke": {
+    "scope": "One RV32I program with wait states; original RTL/2 diagnostic generic/3 physical mapped/2 repaired maps all exact observed trace; actual clock macro model restored, test_en=1, clock-gating function not qualified",
+    "traceExact": true,
+    "instructionRequests": 9,
+    "dataTransactions": 3,
+    "completionCycle": 14,
+    "writes": [
+      12,
+      15
+    ],
+    "trace": [
+      "IF 1 00000080",
+      "IF 3 00000084",
+      "IF 4 00000088",
+      "IF 5 0000008c",
+      "IF 7 00000090",
+      "IF 8 00000094",
+      "MEM 8 1 00000100 f 0000000c",
+      "IF 9 00000098",
+      "IF 11 0000009c",
+      "MEM 11 0 00000100 f 00000000",
+      "IF 13 000000a0",
+      "MEM 14 1 00000104 f 0000000f",
+      "PASS cycle=14 stores=2 values=12,15"
+    ],
+    "mappedTraceExact": true,
+    "repairedTraceExact": true
+  },
+  "commonMapping": {
+    "pdk": "Nangate45",
+    "libertySHA256": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1",
+    "abcTargetPs": 10000,
+    "macroAreaExcluded": true,
+    "rows": [
+      {
+        "arm": "native",
+        "cells": 16636,
+        "area": 27878.13,
+        "unknown": {},
+        "mappedCutSHA256": "f65184a531739b122b3b01f338b6e779ff12eeca64a7ba015ba23f5b35e33202"
+      },
+      {
+        "arm": "yosys",
+        "cells": 14266,
+        "area": 25794.286,
+        "unknown": {},
+        "mappedCutSHA256": "c0e1281750035cab1e056be6de0eb08eb9a7a0d0672e2b8924421dcfd211d94c"
+      }
+    ],
+    "nativeFixedBaseline": {
+      "cells": 24563,
+      "area": 43334.060000000005,
+      "exactPinBinding": true,
+      "mappedCutSHA256": "d1c6125804be31deba3f07c0c3ac98a3d6e44a779cd29c4dfb4b7f626321ec10"
+    },
+    "fixedIsNotOptimizedCompactMapping": true
+  },
+  "rawSameGraphTiming": {
+    "scope": "10 ns ideal root and gated core clocks, zero wire, 30ps clock transition, 2fF output load, no I/O arrival/required, same-domain only; missing coverage retained",
+    "rows": [
+      {
+        "arm": "native-abc",
+        "inputSHA256": "f65184a531739b122b3b01f338b6e779ff12eeca64a7ba015ba23f5b35e33202",
+        "openSTA": {
+          "setup": {
+            "slackPs": 2646.6274,
+            "endpoint": "_34109_ (rising edge-triggered flip-flop clocked by core)"
+          },
+          "hold": {
+            "slackPs": 102.10170000000001,
+            "endpoint": "_33079_ (rising edge-triggered flip-flop clocked by core)"
+          }
+        },
+        "nativeStrictProjection": {
+          "setup": {
+            "evaluated": 1,
+            "expected": 2060,
+            "missing": 2059,
+            "tnsPs": 0.0,
+            "violated": 0,
+            "wnsPs": 0.0,
+            "worstSlackPs": 9742.237259817972
+          },
+          "hold": {
+            "evaluated": 1,
+            "expected": 2060,
+            "missing": 2059,
+            "tnsPs": 0.0,
+            "violated": 0,
+            "wnsPs": 0.0,
+            "worstSlackPs": 113.4516497123664
+          },
+          "recovery": {
+            "evaluated": 0,
+            "expected": 1769,
+            "missing": 1769,
+            "tnsPs": null,
+            "violated": 0,
+            "wnsPs": null,
+            "worstSlackPs": null
+          },
+          "removal": {
+            "evaluated": 0,
+            "expected": 1769,
+            "missing": 1769,
+            "tnsPs": null,
+            "violated": 0,
+            "wnsPs": null,
+            "worstSlackPs": null
+          }
+        }
+      },
+      {
+        "arm": "yosys-abc",
+        "inputSHA256": "c0e1281750035cab1e056be6de0eb08eb9a7a0d0672e2b8924421dcfd211d94c",
+        "openSTA": {
+          "setup": {
+            "slackPs": 896.6055,
+            "endpoint": "_27937_ (rising edge-triggered flip-flop clocked by core)"
+          },
+          "hold": {
+            "slackPs": 95.6981,
+            "endpoint": "_26654_ (rising edge-triggered flip-flop clocked by core)"
+          }
+        },
+        "nativeStrictProjection": {
+          "setup": {
+            "evaluated": 1,
+            "expected": 1997,
+            "missing": 1996,
+            "tnsPs": 0.0,
+            "violated": 0,
+            "wnsPs": 0.0,
+            "worstSlackPs": 9746.287324645455
+          },
+          "hold": {
+            "evaluated": 1,
+            "expected": 1997,
+            "missing": 1996,
+            "tnsPs": 0.0,
+            "violated": 0,
+            "wnsPs": 0.0,
+            "worstSlackPs": 113.97506350581621
+          },
+          "recovery": {
+            "evaluated": 0,
+            "expected": 1724,
+            "missing": 1724,
+            "tnsPs": null,
+            "violated": 0,
+            "wnsPs": null,
+            "worstSlackPs": null
+          },
+          "removal": {
+            "evaluated": 0,
+            "expected": 1724,
+            "missing": 1724,
+            "tnsPs": null,
+            "violated": 0,
+            "wnsPs": null,
+            "worstSlackPs": null
+          }
+        }
+      },
+      {
+        "arm": "native-fixed",
+        "inputSHA256": "d1c6125804be31deba3f07c0c3ac98a3d6e44a779cd29c4dfb4b7f626321ec10",
+        "openSTA": {
+          "setup": {
+            "slackPs": 298.7219,
+            "endpoint": "_47140_ (rising edge-triggered flip-flop clocked by core)"
+          },
+          "hold": {
+            "slackPs": 114.2555,
+            "endpoint": "_47339_ (rising edge-triggered flip-flop clocked by core)"
+          }
+        },
+        "nativeStrictProjection": {
+          "setup": {
+            "evaluated": 0,
+            "expected": 2060,
+            "missing": 2060,
+            "tnsPs": null,
+            "violated": 0,
+            "wnsPs": null,
+            "worstSlackPs": null
+          },
+          "hold": {
+            "evaluated": 0,
+            "expected": 2060,
+            "missing": 2060,
+            "tnsPs": null,
+            "violated": 0,
+            "wnsPs": null,
+            "worstSlackPs": null
+          },
+          "recovery": {
+            "evaluated": 0,
+            "expected": 1769,
+            "missing": 1769,
+            "tnsPs": null,
+            "violated": 0,
+            "wnsPs": null,
+            "worstSlackPs": null
+          },
+          "removal": {
+            "evaluated": 0,
+            "expected": 1769,
+            "missing": 1769,
+            "tnsPs": null,
+            "violated": 0,
+            "wnsPs": null,
+            "worstSlackPs": null
+          }
+        }
+      }
+    ]
+  },
+  "calibratedLoadRepair": {
+    "scope": "Same bounded ordinary internal load repair, protected clock/reset/port boundary; add illustrative core I/O delay 0.1ns and input transition 30ps. Distinct timing scenario from raw mapping. No physical closure.",
+    "rows": [
+      {
+        "arm": "native-abc",
+        "beforeCapViolations": 255,
+        "afterCapViolations": 1,
+        "addedCells": 670,
+        "recoverable": true,
+        "nativeStrictProjection": {
+          "setup": {
+            "evaluated": 2112,
+            "expected": 2524,
+            "missing": 412,
+            "tnsPs": 0.0,
+            "violated": 0,
+            "wnsPs": 0.0,
+            "worstSlackPs": 3953.918830540417
+          },
+          "hold": {
+            "evaluated": 2112,
+            "expected": 2524,
+            "missing": 412,
+            "tnsPs": 0.0,
+            "violated": 0,
+            "wnsPs": 0.0,
+            "worstSlackPs": 100.23880379438134
+          },
+          "recovery": {
+            "evaluated": 1769,
+            "expected": 1769,
+            "missing": 0,
+            "tnsPs": 0.0,
+            "violated": 0,
+            "wnsPs": 0.0,
+            "worstSlackPs": 9950.854275665528
+          },
+          "removal": {
+            "evaluated": 1769,
+            "expected": 1769,
+            "missing": 0,
+            "tnsPs": -221099.82445262044,
+            "violated": 1769,
+            "wnsPs": -125.20112044547523,
+            "worstSlackPs": -125.20112044547523
+          }
+        },
+        "nativeMissingCauses": {
+          "hold": {
+            "constant_output": 204,
+            "liberty_propagation_outside_model": 208
+          },
+          "recovery": {},
+          "removal": {},
+          "scope": "overlapping root-cause counts for incompletely evaluated selected-domain endpoints; not independent path counts",
+          "setup": {
+            "constant_output": 204,
+            "liberty_propagation_outside_model": 208
+          }
+        },
+        "openSTACoreChecks": {
+          "recovery": {
+            "slackPs": 9950.854299999999,
+            "endpoint": "_34212_ (recovery check against rising-edge clock core)",
+            "group": "**async_default**"
+          },
+          "setup": {
+            "slackPs": 3822.3145,
+            "endpoint": "_35260_ (rising edge-triggered flip-flop clocked by core)",
+            "group": "core"
+          },
+          "removal": {
+            "slackPs": -125.20110000000001,
+            "endpoint": "_33681_ (removal check against rising-edge clock core)",
+            "group": "**async_default**"
+          },
+          "hold": {
+            "slackPs": 100.19699999999999,
+            "endpoint": "_33848_ (rising edge-triggered flip-flop clocked by core)",
+            "group": "core"
+          }
+        },
+        "mappedGraphSHA256": "0275140d9493f3d798d436428232e07a6bfbc5641b9667a525b974be84f79220"
+      },
+      {
+        "arm": "yosys-abc",
+        "beforeCapViolations": 213,
+        "afterCapViolations": 1,
+        "addedCells": 715,
+        "recoverable": true,
+        "nativeStrictProjection": {
+          "setup": {
+            "evaluated": 2067,
+            "expected": 2461,
+            "missing": 394,
+            "tnsPs": 0.0,
+            "violated": 0,
+            "wnsPs": 0.0,
+            "worstSlackPs": 6909.427110020225
+          },
+          "hold": {
+            "evaluated": 2067,
+            "expected": 2461,
+            "missing": 394,
+            "tnsPs": 0.0,
+            "violated": 0,
+            "wnsPs": 0.0,
+            "worstSlackPs": 94.89673996073762
+          },
+          "recovery": {
+            "evaluated": 1724,
+            "expected": 1724,
+            "missing": 0,
+            "tnsPs": 0.0,
+            "violated": 0,
+            "wnsPs": 0.0,
+            "worstSlackPs": 9950.854275665528
+          },
+          "removal": {
+            "evaluated": 1724,
+            "expected": 1724,
+            "missing": 0,
+            "tnsPs": -215520.19654906346,
+            "violated": 1724,
+            "wnsPs": -125.20112044547523,
+            "worstSlackPs": -125.20112044547523
+          }
+        },
+        "nativeMissingCauses": {
+          "hold": {
+            "constant_output": 206,
+            "liberty_propagation_outside_model": 188
+          },
+          "recovery": {},
+          "removal": {},
+          "scope": "overlapping root-cause counts for incompletely evaluated selected-domain endpoints; not independent path counts",
+          "setup": {
+            "constant_output": 206,
+            "liberty_propagation_outside_model": 188
+          }
+        },
+        "openSTACoreChecks": {
+          "recovery": {
+            "slackPs": 9950.854299999999,
+            "endpoint": "_26993_ (recovery check against rising-edge clock core)",
+            "group": "**async_default**"
+          },
+          "setup": {
+            "slackPs": 6888.0109999999995,
+            "endpoint": "_28519_ (rising edge-triggered flip-flop clocked by core)",
+            "group": "core"
+          },
+          "removal": {
+            "slackPs": -125.20110000000001,
+            "endpoint": "_26994_ (removal check against rising-edge clock core)",
+            "group": "**async_default**"
+          },
+          "hold": {
+            "slackPs": 95.69890000000001,
+            "endpoint": "_27369_ (rising edge-triggered flip-flop clocked by core)",
+            "group": "core"
+          }
+        },
+        "mappedGraphSHA256": "f83c44a9ab16de34152da7dccfec99119aa7aa7e279060c11d816f46e9e07311"
+      }
+    ]
+  },
+  "outstanding": [
+    "General reachable-source admission for inactive library simulation initialization",
+    "Typed package-qualified enum CLI parameters",
+    "Typed aggregate logical partition pins and generalized aggregate override values",
+    "Native intentional level-sensitive clock-gate latch support (or qualified technology abstraction)",
+    "Independent complete sequential/state proof, ordinary STA missing coverage and reset-removal contract, modern optimized Nangate45 map"
+  ],
+  "internalReceiptSHA256": {
+    "ibex-i2-admission.json": "abfe6c50a793d01603451ea33cf1d6e8ea2bf8afb22e65da4e69e8b611766354",
+    "ibex-i4-admission.json": "603db0d63a2714a58891b9bac93e139830d1728670ab1bd2f6b78a82f3581929",
+    "ibex-i6-configured-closure.json": "3fdecbe7579b38033ec9c0650ca23eb12295716c91eda7b6f5884a6db0c9f352",
+    "ibex-i8-reference-diagnostic.json": "24b2c70727a1246a65fa27c2b1860946c5f90c559581f1e48f86449c6b7b5d31",
+    "ibex-i9-native.json": "4fb97485d0cc051fbd4c983500623c725e6e2ee6521dafa1a251df6b72947d50",
+    "ibex-i10-native.json": "d39d8b791d5b71122996f29690b196df16fab7ccf0da89398f62695988af6e22",
+    "ibex-i11-native.json": "fdfdd00f511238d019faca7e936b0b597d60b5c7cb26b88948b75375233617a0",
+    "ibex-i12-flat-native.json": "c743509f33fd55429c0e48cb3c59d92446bb5fd06d5af3ccb0875ea9209742bd",
+    "ibex-i13-flat-native.json": "5390a4143a44caddb7f5390ebc168d310a1464f8ead2aef1dbb3ab36c5fa9ec2",
+    "ibex-i14-common-diagnostic.json": "70916c5dfbc853f1cdd1615baa6f3f73ce1b44f0e254fd5f4c3fe4daffc3e313",
+    "ibex-i15-common-clock-cut.json": "fa5fc6556d048bc079861f768ad8ff1b5c7c41102f4a20c943bb1e943b87d09b",
+    "ibex-i17-directed-smoke.json": "e6cea71909633caa071b4a9811bb9d1e9afa4d574eae9bb54bfd4852cc6428f8",
+    "ibex-i17-trace-crosscheck.json": "e8cd84bfaf2f47f7a70da8ff1762299b8b0330ec60e2a3fc40cb25af64447cf4",
+    "ibex-i18-common-abc.json": "ea0ea714a986b586fd506681e35208d073839b8b2f954228cad88c1a4852ffa2",
+    "ibex-i19-native-fixed-map.json": "49ffb4e952f0152203c3d3151334eeaeb9d1d027e32c96e3fd74c5383364a00c",
+    "ibex-i20-same-graph-sta.json": "6905b05cdd75b2b2dccad26a5ccafbc4f580de0dc4493a327105133c3590da41",
+    "ibex-i22-resume-sta.json": "e63f5d4be7f7bde22e11b8ddd7e106c4f7742133bea39f000ff5718046b6c2e3",
+    "ibex-i21-mapped-smoke.json": "0739807174253658252f2c10567415bfe4cab53f1fe28eab0c5819a1acccf87d",
+    "ibex-i24-bounded-load-repair.json": "3b3c12074be7aaa53593d4180d9fa4dfb9f5de534a7f2efee4c039845908c868",
+    "ibex-i25-calibrated-sta.json": "17eb3f1aa2e49fbd90f2cfc07b48b503a912af8a26c771f4f424bb8d5506cd91",
+    "ibex-i26-calibrated-groups.json": "cf2081a3e2ae4f0c5001b9e3b1092cb821ff2d939f976d5b265b1c7c3bf2927b",
+    "ibex-i27-repaired-smoke.json": "5fc13dbf0b50170299449a5b90828b51f8ac2671c9ae403bb789615ab9e882db",
+    "ibex-i28-pico-regression.json": "42d2e7117e38c5bb6602785f44397ac64c2b16f4fed374b3ffd4dcaff549da0c"
+  }
+}

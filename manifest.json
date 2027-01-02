@@ -19,6 +19,21 @@
       "sha256": "102e13faf843edad039590124ff5dfdc4d53815d24344bd7e41df37249001dec"
     },
     {
+      "path": "cases/ibex/evidence.json",
+      "bytes": 19904,
+      "sha256": "e7dc4e7b8b33e70cf45f5d91e87cdb2c01bb6def84c01cecba75bc23a4507e55"
+    },
+    {
+      "path": "cases/ibex/formal-evidence.json",
+      "bytes": 9474,
+      "sha256": "bb4ca0f9bd36a481863cba56fb5e63687a48aa2ba166ef3d0f7712629d0dff8a"
+    },
+    {
+      "path": "cases/ibex/README.md",
+      "bytes": 8585,
+      "sha256": "29b5ce141dd8f5ebbe294fbcdea35d0306e3284acf24a2e6bb533004cbc06e8d"
+    },
+    {
       "path": "cases/openc906/evidence.json",
       "bytes": 17678,
       "sha256": "571019c2ad92ab0ecb28330457640b09a6ae6ef3d48d4718f81bfd3005216133"
@@ -54,9 +69,14 @@
       "sha256": "989ce163cfd25692fa7851ab561e61e296251573e747bdf2322218ed58e8daef"
     },
     {
+      "path": "cases/picorv32/formal-evidence.json",
+      "bytes": 8752,
+      "sha256": "1de4ef5b63676dad7feb1a24c7594c177ec9e498cb764aedf15c569ac56b1537"
+    },
+    {
       "path": "cases/picorv32/README.md",
-      "bytes": 5499,
-      "sha256": "d464d4b598ea0bd0c9d7cc14c18582c35c6f3d71eb8016a7e8aeee7df9f4e714"
+      "bytes": 6627,
+      "sha256": "255a25ef4485c1b943d68cc1dc81966a584203cd40a8fbbe4112e18d025e9b32"
     },
     {
       "path": "docs/commands.md",
@@ -445,8 +465,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 3693,
-      "sha256": "61d53766ed27dc9a5ac78dacd4fd41fab2a38c08fc302df3abadfa9b7694f0fa"
+      "bytes": 3782,
+      "sha256": "28d83246eeb0a2f554d5f6670cffd0f24bfdf407db30358251ee29b2b9649ee4"
     },
     {
       "path": "release-notes/README.md",
