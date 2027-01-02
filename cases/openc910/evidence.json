@@ -1,0 +1,373 @@
+{
+  "schema": "tangramic-external-benchmark-evidence-v1",
+  "case": "OpenC910",
+  "date": "2027-01-02",
+  "stage": "X76 opt-in experimental Native compact graph candidate, independent same-graph timing cross-check",
+  "productionReady": false,
+  "qualificationComplete": false,
+  "physicalSignoff": false,
+  "wholeSequentialEquivalence": false,
+  "macroFunctionalEquivalence": false,
+  "source": {
+    "repository": "https://github.com/XUANTIE-RV/openc910",
+    "commit": "b91c90914c19f114d35c8f6b73408eb241ed847c",
+    "files": 485,
+    "sourceBytes": 20583384,
+    "filelistSha256": "f83f70466b07b308e0f504e868b9327d63735888d03aa2ef0e051c74f42a7966",
+    "sourceUnchanged": true
+  },
+  "macroBoundary": {
+    "opaqueInstances": 89,
+    "sramInstances": 82,
+    "clockMacroInstances": 7,
+    "pinBits": 15421,
+    "topPortBits": 1336,
+    "macroAreaFunctionTimingExcluded": true
+  },
+  "genericSynthesis": {
+    "chipgate": {
+      "cellsIncludingMacros": 3757550,
+      "dff": 253491,
+      "seconds": 267.4483583000256,
+      "sampledPeakWorkingSetBytes": 4195430400,
+      "graphSha256": "a5d70b27193661a1bfbc3e968298a1dd4a5529ddbdd7a92f5ab7465b450de8a5",
+      "genericCellsExcludingMacros": 3757461,
+      "nonDffGenericCells": 3503970
+    },
+    "yosys": {
+      "seconds": 350.41497409995645,
+      "sampledConcurrentProcessTreePeakWorkingSetBytes": 2800926720,
+      "abcMappingSeconds": 141.85851739998907,
+      "genericCellsExcludingMacros": 3890041,
+      "nonDffGenericCells": 3642661,
+      "dff": 247380,
+      "genericCountRunSeconds": 338.1808151000296,
+      "genericCountGraphSha256": "fc0315ca2bc9d5c96190a3b8420d0306b534d2fd86dc8888cafba5254d04a67a"
+    }
+  },
+  "compactMapping": {
+    "technology": "ASAP7 pinned Liberty views, macro area excluded",
+    "chipgate": {
+      "fixedAreaUnits": 591008.843823841,
+      "cutAreaUnits": 386010.26764996914,
+      "strashRemovedLogicCells": 314363,
+      "strashExactAliases": 314363,
+      "phaseTruthRows": 28665654,
+      "phaseUntouchedBoundaryPins": 1218814,
+      "loadRepairWitnessChecks": 1328603,
+      "mappedCellsIncludingMacros": 2767018,
+      "dff": 253491,
+      "areaUnits": 367895.27375241474,
+      "capViolations": 345,
+      "capPartialLowerBoundViolations": 0,
+      "timingDiagnostic": {
+        "sameDomainChecksKnown": 501928,
+        "sameDomainChecksUnchecked": 1746,
+        "setupRiskDirections": 253360,
+        "holdRiskDirections": 0,
+        "worstSetupBoundPs": -13123.700529026268,
+        "worstHoldBoundPs": 43.13147705986784
+      }
+    },
+    "yosysAbc": {
+      "mappedCellsIncludingMacros": 2543019,
+      "dff": 247380,
+      "areaUnits": 277856.38169859344,
+      "capViolations": 293,
+      "capPartialLowerBoundViolations": 24,
+      "timingDiagnostic": {
+        "sameDomainChecksKnown": 489932,
+        "sameDomainChecksUnchecked": 1542,
+        "setupRiskDirections": 180457,
+        "holdRiskDirections": 0,
+        "worstSetupBoundPs": -10244.370847382093,
+        "worstHoldBoundPs": 46.77394261624025
+      }
+    }
+  },
+  "independentFormal": {
+    "selectedCombLeaves": 24,
+    "strictBinaryProved": 18,
+    "strictCounterexamples": 6,
+    "goldDefinedRefinementProvedForStrictCounterexamples": 6,
+    "knownReferenceCounterexamplesObservedInSelectedCases": 0,
+    "eligiblePairs": 44,
+    "matchedPairs": 93,
+    "wholeDesignProof": false,
+    "otherBoundedTest": "8-cycle original-source reset miter, one subhierarchy, 17 outputs; not whole RTL"
+  },
+  "timingScope": {
+    "periodPs": 1000,
+    "idealClockSlewPs": 10,
+    "outputLoadFf": 1,
+    "zeroWire": true,
+    "estimatedLowAndHighTableExtrapolation": true,
+    "sameIdealClockAndPhysicalEdgeOnly": true,
+    "macroTimingExcluded": true,
+    "coverageIncomplete": true,
+    "externalWholeOpenStaResult": "X19 earlier hierarchical export timeout 600 s; X76 same frozen Chipgate flat graph linked and reported all four nonempty ideal domains (see finalSameGraphTimingCrosscheck)",
+    "independentSmallFixtureCalibrationMaxDifferencePs": 2e-05
+  },
+  "crossPdkControls": {
+    "syntheticAigAndPhaseAndRealNangate45Sky130CutPassed": 3,
+    "fullOtherPdkQualification": false
+  },
+  "receiptDigests": {
+    "c910-x1-intake.json": "33b46cbd2ac85845b3145cb7e11b6e5abaad6d096ed2df9a9a9df46ba1a6707d",
+    "c910-x12-yosys-asap7-checkpoint.json": "e80b07a9f62e17e1dcbc251f473818ad5735e1eb570541366ec17e067f0b8a79",
+    "c910-x62-abc-feedback-full-side-receipt.json": "a9da4251eb4ea1080459e56449b28f622627a536a3727c2e44176ec34daa2115",
+    "c910-x72-c910-comb-leaf-cec.json": "5909565a3cb9e51834acaf5b1a702c0f0bd8de1f65160ca2bf6f19b1bda7b9a3",
+    "c910-x73-gold-defined-refinement.json": "a2662b5ebb4351b7e1d11831e3c974f500d3bbfe13cb458c97022316766b7bc9",
+    "c910-x74-closeout-receipt.json": "8e0db87fe8beebdd7e9e1b978d88640b8425e37c30c578f95822fa0943acfb06",
+    "c910-x9-yosys-hierarchy.json": "275857759932dcb4b7d04e80ea66936ef7d0b4edbad6e29efdf11fe6c00af46d",
+    "c910-x45-c910-compact-receipt.json": "9fee880aaf45c28fb1b3695f50bb21ed706c03a4a22f25d34a4a156e6ca1aa93",
+    "c910-x75-final-area-audit.json": "bed9287bdc0e5ed4bdb2a08a9e7c41b30d215cf605503778aa0b40126143d65a",
+    "c910-x75-final-sta-crosscheck.json": "efdc71d7ef67159d91a25a1ca51831368ba93c6231ea0bd8397ea6685edcca80",
+    "c910-x76-opensta-clock-leaf.json": "3fb30fbb36657a4779b72322a989c3036e34231b1f43360f0c89acbbe0a71056",
+    "c910-x64-sram-hypothetical.json": "d4f4a694b50f272a5c0b5991c919902ba805ea043a20dae3693cbb7ba58a3536"
+  },
+  "areaAttribution": {
+    "scope": "Measured aggregate accounting, not causal separation of synthesis versus mapping. Yosys generic counts from X9 and timing from X12 separate same-source noabc/noshare/nofsm hierarchy runs; counts exclude opaque macro instances and include DFFs. Final mapped count/mix symmetric decomposition. Cell type rows compare final Native vs raw ABC, whose repair contribution is accounted separately.",
+    "genericCellDeltaPercent": -3.408190299279623,
+    "nonDffGenericDeltaPercent": -3.8074089244099274,
+    "mappedCellDeltaPercent": 8.808697054185522,
+    "mappedMeanCellAreaDeltaPercent": 21.685890002847263,
+    "mappedStandardCells": {
+      "chipgate": 2766929,
+      "abc": 2542930
+    },
+    "meanMappedCellArea": {
+      "chipgate": 0.13296158801053976,
+      "abc": 0.10926623292760455
+    },
+    "finalAreaDelta": 90038.8920538213,
+    "finalAreaDeltaPercent": 32.4048314108875,
+    "symmetricCellCountContribution": 27129.394831161695,
+    "symmetricCountSharePercent": 30.130751514517673,
+    "symmetricAverageAreaContribution": 62909.497222659615,
+    "symmetricMixSharePercent": 69.86924848548234,
+    "dffAreaDelta": 2315.070719999989,
+    "dffAreaDeltaSharePercent": 2.5711897016859573,
+    "abcRepairArea": 936.9399585934589,
+    "leadingPositiveCellContributions": [
+      {
+        "cell": "AO22x1_ASAP7_75t_R",
+        "chipgate": 1187844,
+        "abcBeforeRepair": 11449,
+        "unitArea": 0.13122,
+        "delta": 154366.5519
+      },
+      {
+        "cell": "XOR2xp5_ASAP7_75t_R",
+        "chipgate": 152525,
+        "abcBeforeRepair": 32143,
+        "unitArea": 0.13122,
+        "delta": 15796.52604
+      },
+      {
+        "cell": "AND2x2_ASAP7_75t_R",
+        "chipgate": 213803,
+        "abcBeforeRepair": 62782,
+        "unitArea": 0.08748,
+        "delta": 13211.31708
+      },
+      {
+        "cell": "AO21x1_ASAP7_75t_R",
+        "chipgate": 155381,
+        "abcBeforeRepair": 27639,
+        "unitArea": 0.08748,
+        "delta": 11174.87016
+      },
+      {
+        "cell": "OR2x2_ASAP7_75t_R",
+        "chipgate": 119033,
+        "abcBeforeRepair": 19103,
+        "unitArea": 0.08748,
+        "delta": 8741.876400000001
+      },
+      {
+        "cell": "OR4x1_ASAP7_75t_R",
+        "chipgate": 92908,
+        "abcBeforeRepair": 15897,
+        "unitArea": 0.10206,
+        "delta": 7859.74266
+      }
+    ],
+    "leadingNegativeCellContributions": [
+      {
+        "cell": "AOI21xp33_ASAP7_75t_R",
+        "chipgate": 2600,
+        "abcBeforeRepair": 94768,
+        "unitArea": 0.0729,
+        "delta": -6719.047200000001
+      },
+      {
+        "cell": "INVx1_ASAP7_75t_R",
+        "chipgate": 127838,
+        "abcBeforeRepair": 293809,
+        "unitArea": 0.04374,
+        "delta": -7259.57154
+      },
+      {
+        "cell": "XNOR2xp5_ASAP7_75t_R",
+        "chipgate": 7853,
+        "abcBeforeRepair": 65152,
+        "unitArea": 0.13122,
+        "delta": -7518.77478
+      },
+      {
+        "cell": "AOI222xp33_ASAP7_75t_R",
+        "chipgate": 0,
+        "abcBeforeRepair": 52874,
+        "unitArea": 0.1458,
+        "delta": -7709.029200000001
+      },
+      {
+        "cell": "NAND2xp33_ASAP7_75t_R",
+        "chipgate": 9903,
+        "abcBeforeRepair": 251269,
+        "unitArea": 0.05832,
+        "delta": -14076.465119999999
+      },
+      {
+        "cell": "OAI21xp33_ASAP7_75t_R",
+        "chipgate": 207,
+        "abcBeforeRepair": 229827,
+        "unitArea": 0.0729,
+        "delta": -16739.298000000003
+      }
+    ]
+  },
+  "finalSameGraphTimingCrosscheck": {
+    "scope": "Full frozen mapped graph linked in both engines; compare worst same-domain same rising clock-edge ordinary setup/hold summaries, not every endpoint nor necessarily identical endpoint/path. Same synthetic SRAM interface Liberty, ideal clocks, zero wire. BUFGCE independent opaque no-arc leaf zero input cap; Native unknown input loads. No true macro characterisation, clock-tree/generated clock relationships, full I/O or async qualification. Native low/high table extrapolation interval bounds are diagnostic.",
+    "completedFullGraphRun": true,
+    "openStaVersion": "2.0.17",
+    "netlistSHA256": "bb9887a976c65e467aa63749bb315c38bb0e26888fa46b0d92f0f82fab694aa4",
+    "netlistBytes": 283236945,
+    "mappedCellsIncludingMacros": 2767018,
+    "hypotheticalSramLibSHA256": "bb78902cf0b8f1787d148e130de3e76abc2c0acba4e2aa423f61e8f4ef894209",
+    "openStaSeconds": 287.30286509997677,
+    "openStaPeakResidentKiB": 5513812,
+    "chipgateWholeHarnessSeconds": 90.12,
+    "chipgateSyntheticTimingKernelSeconds": 24.098382,
+    "openStaLogSHA256": "8e22c45e5afeb637237bdb4819d956645c58c17b901da4647a8c1c8c9adbb34d",
+    "nativeLogSHA256": "827fa22ab5b26685a34397dbc26f5384f00dd4ec3440bda4435916d57422765e",
+    "emptyClockDomainIndices": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "nonemptyClockDomainRows": [
+      {
+        "clockDomain": "c0",
+        "directAnchoredDffs": 70599,
+        "nativeSameDomainDirectionsKnown": 140312,
+        "nativeSameDomainDirectionsUnchecked": 798,
+        "nativeMacroDirectionsKnown": 0,
+        "nativeMacroDirectionsUnchecked": 0,
+        "setup": {
+          "chipgateBoundPs": -3728.1579464201204,
+          "openStaWorstPs": -3728.00684,
+          "absoluteDeltaPs": 0.15110642012041353,
+          "sameEndpointCell": true
+        },
+        "hold": {
+          "chipgateBoundPs": 43.13147705986784,
+          "openStaWorstPs": 43.13148,
+          "absoluteDeltaPs": 2.940132162621012e-06,
+          "sameEndpointCell": true
+        },
+        "chipgateHypotheticalSramSetupBoundPs": null,
+        "chipgateHypotheticalSramHoldBoundPs": null
+      },
+      {
+        "clockDomain": "c1",
+        "directAnchoredDffs": 3837,
+        "nativeSameDomainDirectionsKnown": 6716,
+        "nativeSameDomainDirectionsUnchecked": 0,
+        "nativeMacroDirectionsKnown": 0,
+        "nativeMacroDirectionsUnchecked": 0,
+        "setup": {
+          "chipgateBoundPs": -2044.296230146658,
+          "openStaWorstPs": -2044.29944,
+          "absoluteDeltaPs": 0.0032098533420139574,
+          "sameEndpointCell": true
+        },
+        "hold": {
+          "chipgateBoundPs": 46.77394261624025,
+          "openStaWorstPs": 46.77394,
+          "absoluteDeltaPs": 2.6162402448903777e-06,
+          "sameEndpointCell": true
+        },
+        "chipgateHypotheticalSramSetupBoundPs": null,
+        "chipgateHypotheticalSramHoldBoundPs": null
+      },
+      {
+        "clockDomain": "c6",
+        "directAnchoredDffs": 89488,
+        "nativeSameDomainDirectionsKnown": 178668,
+        "nativeSameDomainDirectionsUnchecked": 0,
+        "nativeMacroDirectionsKnown": 6154,
+        "nativeMacroDirectionsUnchecked": 0,
+        "setup": {
+          "chipgateBoundPs": -13123.700529026268,
+          "openStaWorstPs": -13080.73145,
+          "absoluteDeltaPs": 42.969079026268446,
+          "sameEndpointCell": false
+        },
+        "hold": {
+          "chipgateBoundPs": 50.629494022543746,
+          "openStaWorstPs": 50.62949,
+          "absoluteDeltaPs": 4.022543748760654e-06,
+          "sameEndpointCell": false
+        },
+        "chipgateHypotheticalSramSetupBoundPs": -11308.926633019068,
+        "chipgateHypotheticalSramHoldBoundPs": 69.069731939434
+      },
+      {
+        "clockDomain": "c7",
+        "directAnchoredDffs": 89488,
+        "nativeSameDomainDirectionsKnown": 178668,
+        "nativeSameDomainDirectionsUnchecked": 0,
+        "nativeMacroDirectionsKnown": 6154,
+        "nativeMacroDirectionsUnchecked": 0,
+        "setup": {
+          "chipgateBoundPs": -13123.700529026268,
+          "openStaWorstPs": -13080.73145,
+          "absoluteDeltaPs": 42.969079026268446,
+          "sameEndpointCell": false
+        },
+        "hold": {
+          "chipgateBoundPs": 50.629494022543746,
+          "openStaWorstPs": 50.62949,
+          "absoluteDeltaPs": 4.022543748760654e-06,
+          "sameEndpointCell": true
+        },
+        "chipgateHypotheticalSramSetupBoundPs": -11308.926633019068,
+        "chipgateHypotheticalSramHoldBoundPs": 69.069731939434
+      }
+    ],
+    "nativeSyntheticMacroAnchored": 82,
+    "nativeSyntheticMacroUnanchored": 0,
+    "nativeSyntheticMacroDirectionsKnown": 12308,
+    "nativeSyntheticMacroDirectionsUnchecked": 0,
+    "nativeFFDirectionsKnown": 504364,
+    "nativeFFDirectionsUnchecked": 798,
+    "maximumSetupAbsoluteDeltaPs": 42.969079026268446,
+    "maximumHoldAbsoluteDeltaPs": 4.022543748760654e-06,
+    "maximumSetupRelativeDeltaPercent": 0.32849140883683875,
+    "openStaSeparateAsyncObservations": [
+      {
+        "kind": "recovery",
+        "slackPs": -354977.21875
+      },
+      {
+        "kind": "removal",
+        "slackPs": 51.03965
+      }
+    ],
+    "wholeDesignTimingClosure": false,
+    "allEndpointEquivalenceProved": false
+  }
+}
