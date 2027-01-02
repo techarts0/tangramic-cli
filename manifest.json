@@ -49,6 +49,16 @@
       "sha256": "d2c6cd52b4d52a635943cc28d846a2735697039f4a07c80966d864475dc288bb"
     },
     {
+      "path": "cases/picorv32/evidence.json",
+      "bytes": 8204,
+      "sha256": "989ce163cfd25692fa7851ab561e61e296251573e747bdf2322218ed58e8daef"
+    },
+    {
+      "path": "cases/picorv32/README.md",
+      "bytes": 5499,
+      "sha256": "d464d4b598ea0bd0c9d7cc14c18582c35c6f3d71eb8016a7e8aeee7df9f4e714"
+    },
+    {
       "path": "docs/commands.md",
       "bytes": 6702,
       "sha256": "789e3af8222e0917160776356d29faff1d4a7c311ce0c33da8e651bc4c74112c"
@@ -435,8 +445,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 3610,
-      "sha256": "0115a8c6f717e9fa3aca50e5cdee0d7ad2c48e06d4fd55f14fce34837f1a628f"
+      "bytes": 3693,
+      "sha256": "61d53766ed27dc9a5ac78dacd4fd41fab2a38c08fc302df3abadfa9b7694f0fa"
     },
     {
       "path": "release-notes/README.md",

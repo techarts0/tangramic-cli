@@ -1,0 +1,206 @@
+{
+  "schema": "tangramic-external-benchmark-evidence-v1",
+  "case": "PicoRV32",
+  "date": "2027-01-02",
+  "stage": "P7 opt-in experimental Native hierarchy and compact map",
+  "productionReady": false,
+  "qualificationComplete": false,
+  "physicalSignoff": false,
+  "wholeSequentialEquivalence": false,
+  "source": {
+    "repository": "https://github.com/YosysHQ/picorv32",
+    "commit": "ef203c2b0a3fb793280f5114941416c425c5b461",
+    "sourceSha256": "fd142889e8178ef67f1cff17cb2d18b3adae56fcae2badf7cbcc4c4f5ac7960e",
+    "license": "ISC",
+    "licenseSHA256": "469f6264d9c56452736ade78938592c520fff2fd9f2d29b067151d6aad25256f",
+    "sourceUnchanged": true,
+    "configuration": "default RV32I, dual-port 32-register file, counters and 64-bit counters enabled, optional M/IRQ/compressed disabled, no macro cuts"
+  },
+  "genericSynthesis": {
+    "chipgate": {
+      "seconds": 1.0965108000091277,
+      "genericCells": 11067,
+      "dffs": 1727,
+      "sampledTreePeakConcurrentWorkingSetBytes": 48615424,
+      "sampledTreePeakConcurrentPrivateCommitBytes": 45109248,
+      "netlistSHA256": "3edfca7a24043c767fe4f73c11247e5878165020c66226f4b0efdebbea41735f"
+    },
+    "yosys": {
+      "seconds": 1.4955704000312835,
+      "genericCells": 8077,
+      "dffs": 1597,
+      "sampledTreePeakConcurrentWorkingSetBytes": 44040192,
+      "sampledTreePeakConcurrentPrivateCommitBytes": 32886784,
+      "netlistSHA256": "f411b017437ebca64d7b240c4bce10ac014faeb8f6956655aa4105dedcc27ec1"
+    },
+    "samePortContract": true,
+    "yosysOptions": "-noabc -noshare -nofsm"
+  },
+  "compatibility": {
+    "packedAsciiDirectLiteral": "8/8 current string/init regressions; independently checked Icarus 4 literal vectors",
+    "parameterGuardedZeroFill": "inactive branch only; true override and runtime condition rejected",
+    "fullCase": "exact bare statement attribute, explicit synthesis-only opt-in, strict default unchanged; 9/9 hierarchy regression including 768 defined arm values, unannotated/false/partial-write latches preserved",
+    "actualSelectorIndependentSatQueries": [
+      {
+        "case": "preserve_0",
+        "status": "unsat"
+      },
+      {
+        "case": "preserve_1",
+        "status": "unsat"
+      },
+      {
+        "case": "preserve_2",
+        "status": "unsat"
+      },
+      {
+        "case": "establish_after_reset_fetch",
+        "status": "unsat"
+      }
+    ]
+  },
+  "functional": {
+    "originalGenericAndPhysicalMapsTraceExact": true,
+    "cycles": 42,
+    "busTransactions": 14,
+    "writes": 2,
+    "resultWords": [
+      12,
+      15
+    ],
+    "scope": "one directed RV32I arithmetic/branch/load/store/EBREAK program with memory wait states; not full ISA coverage"
+  },
+  "formal": {
+    "rawDefinedReferenceBoundedStatus": "counterexample",
+    "counterexample": "At time step 3 lower two bits of inactive mem_addr: Yosys defined 00, Native X. Retained, not raw-port equivalence.",
+    "protocolObservableDefinedReferenceBmc": [
+      {
+        "steps": 6,
+        "status": "proved",
+        "seconds": 18.48034320003353
+      },
+      {
+        "steps": 12,
+        "status": "timeout",
+        "seconds": 90.32966590003343
+      }
+    ],
+    "payloadMasks": {
+      "mem_instr": "mem_valid",
+      "mem_addr": "mem_valid",
+      "mem_wstrb": "mem_valid",
+      "mem_wdata": "mem_valid && (|mem_wstrb)",
+      "mem_la_addr": "mem_la_read || mem_la_write",
+      "mem_la_wdata": "mem_la_write",
+      "mem_la_wstrb": "mem_la_write",
+      "pcpi_insn": "pcpi_valid",
+      "pcpi_rs1": "pcpi_valid",
+      "pcpi_rs2": "pcpi_valid",
+      "trace_data": "trace_valid"
+    },
+    "unchangedControlComparison": true,
+    "wholeSequentialProof": false
+  },
+  "mapping": {
+    "technology": "same pinned ASAP7 as prior C910, library area units",
+    "abcTargetPeriodPs": 1000,
+    "rows": [
+      {
+        "name": "chipgate",
+        "mappedCells": 10213,
+        "areaUnits": 1634.6512799998006,
+        "loadRepairApplied": true,
+        "physicalTraceExact": true,
+        "openSta": {
+          "seconds": 15.378709300013725,
+          "success": true,
+          "slacks": {
+            "setup": -546.03955,
+            "hold": 70.80811
+          },
+          "logSHA256": "6cb7a56a2302721d0b54865cd05130aa3760702ee9ce45603bec72b643775370"
+        },
+        "verilogSHA256": "41d70bdb0297b178d12fba4098be6f1f409f793ae16d722d75a22afb212a3b7c"
+      },
+      {
+        "name": "yosys-abc",
+        "mappedCells": 10108,
+        "areaUnits": 1204.39548,
+        "loadRepairApplied": false,
+        "physicalTraceExact": true,
+        "openSta": {
+          "seconds": 4.27573759999359,
+          "success": true,
+          "slacks": {
+            "setup": -334.39496,
+            "hold": 69.38685
+          },
+          "logSHA256": "a79a40f8e98e3d09ef71900f597dad50d41e4f39604afecafcc43a6a8b29a8d1"
+        },
+        "verilogSHA256": "8e76c28b58a3b51ebcb6801e317927b5dd49df13bd5bfa98757a1a62ae857475"
+      },
+      {
+        "name": "native-abc",
+        "mappedCells": 8890,
+        "areaUnits": 1183.15242,
+        "loadRepairApplied": false,
+        "physicalTraceExact": true,
+        "openSta": {
+          "seconds": 4.259455399995204,
+          "success": true,
+          "slacks": {
+            "setup": -566.31189,
+            "hold": 67.91416
+          },
+          "logSHA256": "1e9f195c63099d5b478230a9897e5d75f2db56a04ffb3dd4defbd6d4e196bece"
+        },
+        "verilogSHA256": "1ccf566e3388e60806c639ff8b14334c57e26b69e0a701b6c940b9794a94c3b5"
+      }
+    ],
+    "commonAbcNativeAreaDeltaPercent": -1.7637943975013948,
+    "commonAbcNativeMappedCountDeltaPercent": -12.04986149584487,
+    "nativeMap": {
+      "strashRemoved": 153,
+      "phaseTruthRows": 105334,
+      "capViolations": 0,
+      "unknownSinkPins": 0,
+      "nativeDffs": 1727,
+      "mapKernelPlusIntakeSeconds": 0.8460785
+    },
+    "scope": "Only the direct Chipgate arm received Native electrical feedback. Same ABC mapping comparison is controlled across generic graphs; direct vs ABC is exploratory, not equal optimized/repair timing policy."
+  },
+  "timingCrosscheck": {
+    "periodPs": 1000,
+    "idealClockSlewPs": 10,
+    "outputLoadFf": 1,
+    "zeroWire": true,
+    "sameDomainSameRisingEdgeOnly": true,
+    "nativeStrictKnownDirections": 30,
+    "nativeStrictUncheckedDirections": 3348,
+    "nativeEstimatedKnownDirections": 3378,
+    "nativeEstimatedUncheckedDirections": 0,
+    "estimatedSetupRiskDirections": 296,
+    "estimatedHoldRiskDirections": 0,
+    "nativeSetupBoundPs": -546.0130965719353,
+    "nativeHoldBoundPs": 70.80810725039287,
+    "openStaSetupPs": -546.03955,
+    "openStaHoldPs": 70.80811,
+    "sameWorstEndpoints": true,
+    "setupAbsDeltaPs": 0.026453428064655782,
+    "holdAbsDeltaPs": 2.7496071339783157e-06,
+    "timingClosure": false,
+    "scope": "Native uses separate low/high-side linear extrapolation estimates; strict coverage incomplete, no wire, clock tree or external IO constraints, not signoff WNS."
+  },
+  "receiptDigests": {
+    "pico-p1-synthesis.json": "c462cb8a5780a912eec95ea6558a78ca921019c4a301ff5941b6824e611c30ef",
+    "pico-p2-synthesis.json": "1e34307bf9d3f9e8b7bca7e52f138562bb7ebc03a18b926dea6e0768c08e1506",
+    "pico-p3-synthesis.json": "8e1e64ea63a53d5992a88b617310dec1665f9055e5b918f0a2f6844c108ce753",
+    "pico-p4-synthesis.json": "c52884f53ef4331205e31963ef4fe4f0721240393e4f4415fe23bc51994c6d6d",
+    "pico-p4-fullcase-domain-proof.json": "220c407a0568684202de690a5cd760b44b11775045a0e4bdd6ea2794d43fc2c7",
+    "pico-smoke-receipt.json": "be86fd1adb4e273e6d8427501d88239fd5825b8703570030ade704ba4e7d67d7",
+    "pico-p5-formal.json": "bcbff3777261568b1acd7b7f76269f80c36e856a49cb6f4f356022c789fb6980",
+    "pico-p6-protocol-formal.json": "c4337a6f8fbdece96709dd59c7f63d524afee34971b4b62580d9d3edadf95147",
+    "pico-p5-common-abc.json": "33e7747b47628d7ad9dd4be6320d8af3fbb3aa797b04576893c35e00a2e7c42f",
+    "pico-p7-mapped-crosscheck.json": "ea66c7b36a0b2ceacabc6638acba887308901e822559648360bd89d8f48222f5"
+  }
+}
